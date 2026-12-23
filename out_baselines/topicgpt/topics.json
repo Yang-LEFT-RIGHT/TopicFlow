@@ -1,0 +1,182 @@
+[
+ {
+  "topic_id": 0,
+  "name": "History",
+  "description": "Mentions events and developments in the past, including the period following the Kennedy assassination and its impact on an agency.",
+  "size": 1639
+ },
+ {
+  "topic_id": 1,
+  "name": "Transportation",
+  "description": "Mentions the procurement, manufacturing, and delivery of high-speed train sets and related rail technology.",
+  "size": 1668
+ },
+ {
+  "topic_id": 2,
+  "name": "Demographics",
+  "description": "Mentions statistical characteristics of human populations, including household composition and family structures.",
+  "size": 1516
+ },
+ {
+  "topic_id": 3,
+  "name": "Education",
+  "description": "Mentions the upgrade of a college to a state university, student protests over degree value, and university administration.",
+  "size": 1899
+ },
+ {
+  "topic_id": 4,
+  "name": "Military",
+  "description": "Mentions defence activities and wartime precautions, including air raid shelters and civilian protection during World War Two.",
+  "size": 1861
+ },
+ {
+  "topic_id": 5,
+  "name": "Science",
+  "description": "Mentions the study and conservation of the Shoshone pupfish, including habitat management, population surveys, and invasive species control.",
+  "size": 2852
+ },
+ {
+  "topic_id": 6,
+  "name": "Media",
+  "description": "Mentions the production and distribution of news and information through publications such as newspapers.",
+  "size": 1026
+ },
+ {
+  "topic_id": 7,
+  "name": "Crime",
+  "description": "Mentions criminal offenses, investigations, arrests, and evidence related to a murder case.",
+  "size": 932
+ },
+ {
+  "topic_id": 8,
+  "name": "Tourism",
+  "description": "Mentions leisure travel destinations, attractions, and visitor-oriented establishments such as bars and nightlife venues.",
+  "size": 418
+ },
+ {
+  "topic_id": 9,
+  "name": "Sports",
+  "description": "Mentions the organization of competitive leagues and divisions, including regional and lower-tier classifications.",
+  "size": 3780
+ },
+ {
+  "topic_id": 10,
+  "name": "Religion",
+  "description": "Mentions religious beliefs, practices, and institutions, including interactions among religions and persecution of religious practitioners.",
+  "size": 1927
+ },
+ {
+  "topic_id": 11,
+  "name": "Literature",
+  "description": "Mentions the writing, drafting, and publication of a novel and its relationship to other literary works.",
+  "size": 1187
+ },
+ {
+  "topic_id": 12,
+  "name": "Film",
+  "description": "Mentions a narrative sequence involving characters, a standoff, and a plot to take down secret banks, characteristic of a film or television storyline.",
+  "size": 2060
+ },
+ {
+  "topic_id": 13,
+  "name": "Comics",
+  "description": "Mentions comic books and comic book characters.",
+  "size": 245
+ },
+ {
+  "topic_id": 14,
+  "name": "Language",
+  "description": "Mentions the Ute language, its classification within the Uto-Aztecan family, and language education efforts.",
+  "size": 921
+ },
+ {
+  "topic_id": 15,
+  "name": "Agriculture",
+  "description": "Mentions agricultural goods produced in Benguet passing through the city for processing and distribution.",
+  "size": 513
+ },
+ {
+  "topic_id": 16,
+  "name": "Trade",
+  "description": "Mentions the exchange of capital, goods, and services, including advertising revenue and commercial influence on media.",
+  "size": 323
+ },
+ {
+  "topic_id": 17,
+  "name": "Architecture",
+  "description": "Mentions the design and style of a building's frontage, including classical elements like a pediment and columns.",
+  "size": 770
+ },
+ {
+  "topic_id": 18,
+  "name": "Law",
+  "description": "Mentions legal authorities, law enforcement, and regulatory actions such as arrests, taxes, and raids.",
+  "size": 847
+ },
+ {
+  "topic_id": 19,
+  "name": "Music",
+  "description": "Mentions the creation and performance of musical soundtracks, including instrumentation, vocals, and cultural influences.",
+  "size": 2068
+ },
+ {
+  "topic_id": 20,
+  "name": "Business",
+  "description": "Mentions the operations and activities of a company, including advertising, event management, and charitable initiatives.",
+  "size": 858
+ },
+ {
+  "topic_id": 21,
+  "name": "Art",
+  "description": "Mentions the creation and production of artistic works, including printmaking and artists' organizations.",
+  "size": 645
+ },
+ {
+  "topic_id": 22,
+  "name": "Politics",
+  "description": "Mentions the historical success rate of the U.S. in exporting democracy abroad and American intervention efforts to encourage democracy in foreign nations.",
+  "size": 2489
+ },
+ {
+  "topic_id": 23,
+  "name": "Employment",
+  "description": "Mentions the job market, tenure-track positions, and career prospects for music theorists.",
+  "size": 272
+ },
+ {
+  "topic_id": 24,
+  "name": "Health",
+  "description": "Mentions the organization and provision of medical services, including general practitioners and deputising services.",
+  "size": 1262
+ },
+ {
+  "topic_id": 25,
+  "name": "Finance",
+  "description": "Mentions insolvency legislation, debt restructuring, and financial rehabilitation of businesses.",
+  "size": 520
+ },
+ {
+  "topic_id": 26,
+  "name": "Sexuality",
+  "description": "Mentions the sexualized presentation of bodies, including imitation of a sex doll.",
+  "size": 166
+ },
+ {
+  "topic_id": 27,
+  "name": "Fashion",
+  "description": "Mentions clothing, runway shows, and the presentation of garments and models.",
+  "size": 191
+ },
+ {
+  "topic_id": 28,
+  "name": "Games",
+  "description": "Mentions video games, including gameplay mechanics, skill checks, and branching narrative outcomes.",
+  "size": 508
+ },
+ {
+  "topic_id": 29,
+  "name": "Psychology",
+  "description": "Mentions psychological theories and clinical approaches to behavior and development.",
+  "size": 147
+ }
+]

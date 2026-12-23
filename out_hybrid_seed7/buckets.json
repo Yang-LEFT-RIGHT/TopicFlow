@@ -1,0 +1,332 @@
+[
+  {
+    "bucket": 1,
+    "n_docs": 1923,
+    "terms": [
+      {
+        "term": "born",
+        "doc_ratio": 0.157
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.081
+      },
+      {
+        "term": "mother",
+        "doc_ratio": 0.051
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.05
+      },
+      {
+        "term": "moved",
+        "doc_ratio": 0.039
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.03
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "century",
+        "doc_ratio": 0.024
+      },
+      {
+        "term": "degree",
+        "doc_ratio": 0.024
+      },
+      {
+        "term": "education",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "daughter",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "development",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "graduate",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.012
+      }
+    ]
+  },
+  {
+    "bucket": 2,
+    "n_docs": 1547,
+    "terms": [
+      {
+        "term": "century",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "held",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "won",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "water",
+        "doc_ratio": 0.012
+      }
+    ]
+  },
+  {
+    "bucket": 3,
+    "n_docs": 1574,
+    "terms": [
+      {
+        "term": "population",
+        "doc_ratio": 0.031
+      },
+      {
+        "term": "age",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "held",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "song",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "music",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "won",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "older",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "album",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "house",
+        "doc_ratio": 0.01
+      }
+    ]
+  },
+  {
+    "bucket": 4,
+    "n_docs": 1737,
+    "terms": [
+      {
+        "term": "film",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "held",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "died",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "positive",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "event",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "rating",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "score",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.01
+      }
+    ]
+  },
+  {
+    "bucket": 5,
+    "n_docs": 2576,
+    "terms": [
+      {
+        "term": "died",
+        "doc_ratio": 0.042
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.036
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.028
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "daughter",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "children",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "wife",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "rating",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "held",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "road",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "won",
+        "doc_ratio": 0.012
+      }
+    ]
+  }
+]

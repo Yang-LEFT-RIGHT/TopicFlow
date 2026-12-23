@@ -1,0 +1,11 @@
+{
+ "method": "bertseg",
+ "model": "cache/roberta-base",
+ "k": 1,
+ "thr": 0.1,
+ "boundary_f1": 0.4686,
+ "pk": 0.5203,
+ "windowdiff": 0.5761,
+ "ari": 0.3713,
+ "mean_stages": 3.4
+}

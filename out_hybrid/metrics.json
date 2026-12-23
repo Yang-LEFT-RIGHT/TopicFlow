@@ -1,0 +1,10 @@
+{
+ "method": "llm_zero_shot_candidates+our_dp",
+ "n_docs": 2000,
+ "peff": 2.0,
+ "boundary_f1": 0.738,
+ "pk": 0.346,
+ "windowdiff": 0.3765,
+ "ari": 0.6127,
+ "mean_stages": 4.72
+}

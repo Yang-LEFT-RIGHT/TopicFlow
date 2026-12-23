@@ -1,0 +1,9618 @@
+[
+ {
+  "topic_id": 0,
+  "words": [
+   "film",
+   "films",
+   "reviews",
+   "movie",
+   "scenes",
+   "cast",
+   "filming",
+   "rating",
+   "episode",
+   "episodes"
+  ],
+  "size": 1102
+ },
+ {
+  "topic_id": 1,
+  "words": [
+   "born",
+   "university",
+   "died",
+   "married",
+   "father",
+   "economics",
+   "buried",
+   "romilly",
+   "attended",
+   "school"
+  ],
+  "size": 935
+ },
+ {
+  "topic_id": 2,
+  "words": [
+   "album",
+   "song",
+   "band",
+   "albums",
+   "songs",
+   "video",
+   "single",
+   "bands",
+   "billboard",
+   "music"
+  ],
+  "size": 796
+ },
+ {
+  "topic_id": 3,
+  "words": [
+   "cello",
+   "music",
+   "string",
+   "strings",
+   "instrument",
+   "cellos",
+   "musical",
+   "chords",
+   "instruments",
+   "bow"
+  ],
+  "size": 302
+ },
+ {
+  "topic_id": 4,
+  "words": [
+   "art",
+   "painting",
+   "gallery",
+   "exhibition",
+   "museum",
+   "manet",
+   "palmer",
+   "work",
+   "artists",
+   "staples"
+  ],
+  "size": 448
+ },
+ {
+  "topic_id": 5,
+  "words": [
+   "school",
+   "schools",
+   "students",
+   "elementary",
+   "high",
+   "grade",
+   "northport",
+   "grades",
+   "huntington",
+   "middle"
+  ],
+  "size": 374
+ },
+ {
+  "topic_id": 6,
+  "words": [
+   "match",
+   "wrestlemania",
+   "wwe",
+   "smackdown",
+   "raw",
+   "gable",
+   "reigns",
+   "tag",
+   "championship",
+   "rumble"
+  ],
+  "size": 199
+ },
+ {
+  "topic_id": 7,
+  "words": [
+   "police",
+   "queensland",
+   "commissioner",
+   "officers",
+   "kent",
+   "constable",
+   "officer",
+   "policing",
+   "brisbane",
+   "crime"
+  ],
+  "size": 222
+ },
+ {
+  "topic_id": 8,
+  "words": [
+   "railway",
+   "line",
+   "station",
+   "grinstead",
+   "junction",
+   "trains",
+   "southsea",
+   "bletchley",
+   "oxford",
+   "bridges"
+  ],
+  "size": 256
+ },
+ {
+  "topic_id": 9,
+  "words": [
+   "comanche",
+   "texas",
+   "comanches",
+   "kiowa",
+   "plains",
+   "spanish",
+   "mexico",
+   "beckwourth",
+   "ute",
+   "fort"
+  ],
+  "size": 195
+ },
+ {
+  "topic_id": 10,
+  "words": [
+   "species",
+   "genus",
+   "thuja",
+   "florets",
+   "tawa",
+   "chrysanthemum",
+   "plant",
+   "leaf",
+   "mentha",
+   "hypericum"
+  ],
+  "size": 188
+ },
+ {
+  "topic_id": 11,
+  "words": [
+   "picchu",
+   "machu",
+   "inca",
+   "tiwanaku",
+   "chachapoyas",
+   "bingham",
+   "site",
+   "sak",
+   "tzi",
+   "peru"
+  ],
+  "size": 157
+ },
+ {
+  "topic_id": 12,
+  "words": [
+   "church",
+   "netley",
+   "abbey",
+   "basilica",
+   "chapel",
+   "altar",
+   "st",
+   "monks",
+   "century",
+   "nave"
+  ],
+  "size": 239
+ },
+ {
+  "topic_id": 13,
+  "words": [
+   "verb",
+   "verbs",
+   "nouns",
+   "noun",
+   "pronouns",
+   "plural",
+   "suffix",
+   "present",
+   "breton",
+   "karitiana"
+  ],
+  "size": 201
+ },
+ {
+  "topic_id": 14,
+  "words": [
+   "nations",
+   "foreign",
+   "united",
+   "states",
+   "world",
+   "policy",
+   "countries",
+   "international",
+   "war",
+   "aid"
+  ],
+  "size": 182
+ },
+ {
+  "topic_id": 15,
+  "words": [
+   "nbl",
+   "teams",
+   "36ers",
+   "stanley",
+   "cup",
+   "nhl",
+   "adelaide",
+   "cap",
+   "perth",
+   "season"
+  ],
+  "size": 181
+ },
+ {
+  "topic_id": 16,
+  "words": [
+   "laura",
+   "ned",
+   "betty",
+   "joe",
+   "tells",
+   "coffin",
+   "gloria",
+   "randy",
+   "humphrey",
+   "jack"
+  ],
+  "size": 432
+ },
+ {
+  "topic_id": 17,
+  "words": [
+   "kangoo",
+   "rear",
+   "axle",
+   "f150",
+   "engine",
+   "mack",
+   "wheels",
+   "axles",
+   "ford",
+   "suspension"
+  ],
+  "size": 152
+ },
+ {
+  "topic_id": 18,
+  "words": [
+   "species",
+   "refuge",
+   "lake",
+   "wildlife",
+   "protected",
+   "wilderness",
+   "mingo",
+   "area",
+   "waterfowl",
+   "endangered"
+  ],
+  "size": 269
+ },
+ {
+  "topic_id": 19,
+  "words": [
+   "albiruni",
+   "salman",
+   "ali",
+   "alji",
+   "biruni",
+   "ibn",
+   "arabic",
+   "muhammad",
+   "birunis",
+   "astronomy"
+  ],
+  "size": 131
+ },
+ {
+  "topic_id": 20,
+  "words": [
+   "signals",
+   "battalion",
+   "intercept",
+   "evaluation",
+   "wleit",
+   "luftflotte",
+   "radar",
+   "intelligence",
+   "units",
+   "df"
+  ],
+  "size": 132
+ },
+ {
+  "topic_id": 21,
+  "words": [
+   "pictures",
+   "camera",
+   "stereoscopic",
+   "prizma",
+   "images",
+   "motion",
+   "disc",
+   "muybridge",
+   "stroboscopic",
+   "photographic"
+  ],
+  "size": 122
+ },
+ {
+  "topic_id": 22,
+  "words": [
+   "women",
+   "myanmar",
+   "marriage",
+   "samesex",
+   "violence",
+   "montana",
+   "rape",
+   "castes",
+   "sexual",
+   "gender"
+  ],
+  "size": 138
+ },
+ {
+  "topic_id": 23,
+  "words": [
+   "mlb",
+   "baseball",
+   "expansion",
+   "franchise",
+   "league",
+   "stadium",
+   "sacramento",
+   "orlando",
+   "vancouver",
+   "tampa"
+  ],
+  "size": 151
+ },
+ {
+  "topic_id": 24,
+  "words": [
+   "babu",
+   "devi",
+   "bunny",
+   "gopi",
+   "sachi",
+   "kaali",
+   "wodeyar",
+   "pushpa",
+   "saravanan",
+   "yeman"
+  ],
+  "size": 145
+ },
+ {
+  "topic_id": 25,
+  "words": [
+   "bauska",
+   "latvian",
+   "sucha",
+   "city",
+   "castle",
+   "courland",
+   "riga",
+   "mmele",
+   "bauskas",
+   "plague"
+  ],
+  "size": 109
+ },
+ {
+  "topic_id": 26,
+  "words": [
+   "black",
+   "feminist",
+   "feminism",
+   "women",
+   "feminists",
+   "eillam",
+   "deacons",
+   "vernon",
+   "movement",
+   "suffrage"
+  ],
+  "size": 156
+ },
+ {
+  "topic_id": 27,
+  "words": [
+   "surnames",
+   "portuguese",
+   "names",
+   "surname",
+   "almeida",
+   "portugal",
+   "melo",
+   "brazil",
+   "santos",
+   "brazilian"
+  ],
+  "size": 105
+ },
+ {
+  "topic_id": 28,
+  "words": [
+   "tymoshenko",
+   "ukraine",
+   "nusenkis",
+   "energo",
+   "lutsenko",
+   "criminal",
+   "2010",
+   "donetskstal",
+   "danylyshyn",
+   "zarechnaya"
+  ],
+  "size": 126
+ },
+ {
+  "topic_id": 29,
+  "words": [
+   "rsf",
+   "fasher",
+   "el",
+   "sudan",
+   "darfur",
+   "saf",
+   "civilians",
+   "sudanese",
+   "juba",
+   "shouk"
+  ],
+  "size": 113
+ },
+ {
+  "topic_id": 30,
+  "words": [
+   "elders",
+   "brundtland",
+   "gro",
+   "tutu",
+   "annan",
+   "carter",
+   "kofi",
+   "peace",
+   "desmond",
+   "leaders"
+  ],
+  "size": 109
+ },
+ {
+  "topic_id": 31,
+  "words": [
+   "bird",
+   "krebs",
+   "haque",
+   "fingerprint",
+   "guys",
+   "birds",
+   "urea",
+   "brain",
+   "electrode",
+   "urine"
+  ],
+  "size": 136
+ },
+ {
+  "topic_id": 32,
+  "words": [
+   "stakes",
+   "lengths",
+   "racecourse",
+   "ensign",
+   "prix",
+   "favourite",
+   "lemberg",
+   "filly",
+   "ville",
+   "dunette"
+  ],
+  "size": 104
+ },
+ {
+  "topic_id": 33,
+  "words": [
+   "singular",
+   "pronoun",
+   "antecedent",
+   "generic",
+   "plural",
+   "pronouns",
+   "usage",
+   "use",
+   "genderneutral",
+   "english"
+  ],
+  "size": 106
+ },
+ {
+  "topic_id": 34,
+  "words": [
+   "roy",
+   "republicans",
+   "roys",
+   "cruz",
+   "vote",
+   "capitol",
+   "house",
+   "voted",
+   "congress",
+   "republican"
+  ],
+  "size": 95
+ },
+ {
+  "topic_id": 35,
+  "words": [
+   "gilbert",
+   "carte",
+   "sullivan",
+   "opera",
+   "operas",
+   "doyly",
+   "jury",
+   "company",
+   "trial",
+   "savoy"
+  ],
+  "size": 107
+ },
+ {
+  "topic_id": 36,
+  "words": [
+   "tropical",
+   "storm",
+   "typhoon",
+   "cyclone",
+   "utc",
+   "damages",
+   "hurricane",
+   "depression",
+   "landfall",
+   "typhoons"
+  ],
+  "size": 104
+ },
+ {
+  "topic_id": 37,
+  "words": [
+   "ensemble",
+   "models",
+   "model",
+   "discriminative",
+   "classifier",
+   "data",
+   "classifiers",
+   "probability",
+   "learning",
+   "generative"
+  ],
+  "size": 132
+ },
+ {
+  "topic_id": 38,
+  "words": [
+   "crowley",
+   "magic",
+   "magical",
+   "magician",
+   "parsons",
+   "magick",
+   "liber",
+   "bertelsen",
+   "occult",
+   "aleister"
+  ],
+  "size": 109
+ },
+ {
+  "topic_id": 39,
+  "words": [
+   "nepal",
+   "relief",
+   "rescue",
+   "condolences",
+   "earthquake",
+   "kathmandu",
+   "sent",
+   "aid",
+   "nepalese",
+   "tents"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 40,
+  "words": [
+   "bankruptcy",
+   "debtor",
+   "creditors",
+   "insolvency",
+   "debts",
+   "debt",
+   "debtors",
+   "trustee",
+   "bankrupt",
+   "chapter"
+  ],
+  "size": 93
+ },
+ {
+  "topic_id": 41,
+  "words": [
+   "cornwall",
+   "cornish",
+   "fm",
+   "radio",
+   "bbc",
+   "plymouth",
+   "transmitters",
+   "dab",
+   "newspapers",
+   "itv"
+  ],
+  "size": 99
+ },
+ {
+  "topic_id": 42,
+  "words": [
+   "kernel",
+   "kernels",
+   "memory",
+   "operating",
+   "topview",
+   "ibm",
+   "hardware",
+   "microkernel",
+   "monolithic",
+   "device"
+  ],
+  "size": 110
+ },
+ {
+  "topic_id": 43,
+  "words": [
+   "xian",
+   "shaodong",
+   "yuan",
+   "billion",
+   "peninsula",
+   "wa",
+   "dynasty",
+   "shandong",
+   "china",
+   "hunan"
+  ],
+  "size": 90
+ },
+ {
+  "topic_id": 44,
+  "words": [
+   "quayle",
+   "quayles",
+   "indiana",
+   "bush",
+   "republican",
+   "vice",
+   "senate",
+   "presidential",
+   "election",
+   "nomination"
+  ],
+  "size": 81
+ },
+ {
+  "topic_id": 45,
+  "words": [
+   "zhuge",
+   "emperor",
+   "ke",
+   "consort",
+   "sun",
+   "wu",
+   "sui",
+   "yang",
+   "empress",
+   "wei"
+  ],
+  "size": 82
+ },
+ {
+  "topic_id": 46,
+  "words": [
+   "stellantis",
+   "fiat",
+   "jeep",
+   "citron",
+   "vehicles",
+   "manufacturing",
+   "facility",
+   "ranjangaon",
+   "tata",
+   "automotive"
+  ],
+  "size": 83
+ },
+ {
+  "topic_id": 47,
+  "words": [
+   "barge",
+   "aircraft",
+   "flight",
+   "kinet",
+   "explosion",
+   "ghent",
+   "meters",
+   "accident",
+   "plane",
+   "prokofiev"
+  ],
+  "size": 126
+ },
+ {
+  "topic_id": 48,
+  "words": [
+   "cells",
+   "cell",
+   "hematopoietic",
+   "stem",
+   "cd38",
+   "plasma",
+   "mitosis",
+   "llpc",
+   "hsc",
+   "wee1"
+  ],
+  "size": 114
+ },
+ {
+  "topic_id": 49,
+  "words": [
+   "density",
+   "races",
+   "households",
+   "census",
+   "latino",
+   "population",
+   "makeup",
+   "hispanic",
+   "racial",
+   "housing"
+  ],
+  "size": 139
+ },
+ {
+  "topic_id": 50,
+  "words": [
+   "damas",
+   "dama",
+   "china",
+   "chinese",
+   "rural",
+   "chinas",
+   "inequality",
+   "income",
+   "jiang",
+   "zemins"
+  ],
+  "size": 86
+ },
+ {
+  "topic_id": 51,
+  "words": [
+   "highspeed",
+   "hsr",
+   "rail",
+   "maglev",
+   "train",
+   "railway",
+   "lines",
+   "china",
+   "trains",
+   "chinas"
+  ],
+  "size": 80
+ },
+ {
+  "topic_id": 52,
+  "words": [
+   "theyyam",
+   "malanada",
+   "temple",
+   "saman",
+   "chamundi",
+   "swaminarayan",
+   "peetam",
+   "deity",
+   "siddhar",
+   "devotees"
+  ],
+  "size": 90
+ },
+ {
+  "topic_id": 53,
+  "words": [
+   "topological",
+   "topology",
+   "group",
+   "groups",
+   "compact",
+   "continuous",
+   "subgroup",
+   "commutative",
+   "lie",
+   "product"
+  ],
+  "size": 108
+ },
+ {
+  "topic_id": 54,
+  "words": [
+   "lap",
+   "car",
+   "cars",
+   "jaguar",
+   "rolt",
+   "ferrari",
+   "race",
+   "laps",
+   "speed",
+   "cunningham"
+  ],
+  "size": 101
+ },
+ {
+  "topic_id": 55,
+  "words": [
+   "cspedes",
+   "bivona",
+   "count",
+   "duke",
+   "moncada",
+   "fernn",
+   "castile",
+   "aged",
+   "spain",
+   "madrid"
+  ],
+  "size": 81
+ },
+ {
+  "topic_id": 56,
+  "words": [
+   "secret",
+   "service",
+   "intelligence",
+   "fraud",
+   "agents",
+   "presidents",
+   "agency",
+   "protective",
+   "security",
+   "cyber"
+  ],
+  "size": 103
+ },
+ {
+  "topic_id": 57,
+  "words": [
+   "annunitum",
+   "ishtar",
+   "ur",
+   "reign",
+   "attested",
+   "babylonian",
+   "wegaf",
+   "runtiya",
+   "temple",
+   "worshiped"
+  ],
+  "size": 82
+ },
+ {
+  "topic_id": 58,
+  "words": [
+   "mcgill",
+   "mcgills",
+   "students",
+   "faculty",
+   "cent",
+   "montreal",
+   "university",
+   "medicine",
+   "medical",
+   "universities"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 59,
+  "words": [
+   "chicago",
+   "chicagos",
+   "pasadena",
+   "citys",
+   "illinois",
+   "city",
+   "neighborhoods",
+   "suburbs",
+   "teamsters",
+   "railroads"
+  ],
+  "size": 112
+ },
+ {
+  "topic_id": 60,
+  "words": [
+   "curriculum",
+   "ontario",
+   "rsc",
+   "sex",
+   "teachers",
+   "education",
+   "pallascio",
+   "2015",
+   "government",
+   "parents"
+  ],
+  "size": 87
+ },
+ {
+  "topic_id": 61,
+  "words": [
+   "mantle",
+   "mantles",
+   "yankees",
+   "yankee",
+   "mickey",
+   "hit",
+   "oklahoma",
+   "baseball",
+   "batting",
+   "runs"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 62,
+  "words": [
+   "flying",
+   "aircraft",
+   "flight",
+   "roadable",
+   "husky",
+   "fairchild",
+   "car",
+   "vehicle",
+   "engine",
+   "propeller"
+  ],
+  "size": 92
+ },
+ {
+  "topic_id": 63,
+  "words": [
+   "player",
+   "players",
+   "game",
+   "bonk",
+   "dxball",
+   "enemies",
+   "esc",
+   "powerups",
+   "ball",
+   "mode"
+  ],
+  "size": 99
+ },
+ {
+  "topic_id": 64,
+  "words": [
+   "nasser",
+   "egypt",
+   "canal",
+   "suez",
+   "israel",
+   "eden",
+   "egyptian",
+   "1956",
+   "british",
+   "sinai"
+  ],
+  "size": 104
+ },
+ {
+  "topic_id": 65,
+  "words": [
+   "food",
+   "chinese",
+   "safety",
+   "beijing",
+   "fake",
+   "china",
+   "pesticide",
+   "pork",
+   "kfc",
+   "meat"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 66,
+  "words": [
+   "seeger",
+   "seegers",
+   "folk",
+   "pete",
+   "banjo",
+   "songs",
+   "almanacs",
+   "lomax",
+   "doe",
+   "guthrie"
+  ],
+  "size": 78
+ },
+ {
+  "topic_id": 67,
+  "words": [
+   "finesse",
+   "suit",
+   "spade",
+   "declarer",
+   "spades",
+   "tricks",
+   "trick",
+   "queen",
+   "bid",
+   "ace"
+  ],
+  "size": 65
+ },
+ {
+  "topic_id": 68,
+  "words": [
+   "constituency",
+   "wards",
+   "luton",
+   "farnham",
+   "borough",
+   "derby",
+   "godalming",
+   "alvaston",
+   "normanton",
+   "osmaston"
+  ],
+  "size": 115
+ },
+ {
+  "topic_id": 69,
+  "words": [
+   "toilets",
+   "water",
+   "tap",
+   "dry",
+   "bottled",
+   "khalili",
+   "pit",
+   "sanitation",
+   "ceramic",
+   "firing"
+  ],
+  "size": 107
+ },
+ {
+  "topic_id": 70,
+  "words": [
+   "hack",
+   "instruction",
+   "register",
+   "value",
+   "ram",
+   "address",
+   "memory",
+   "16bit",
+   "rom",
+   "alu"
+  ],
+  "size": 75
+ },
+ {
+  "topic_id": 71,
+  "words": [
+   "florida",
+   "seminoles",
+   "bowl",
+   "bowden",
+   "state",
+   "football",
+   "seminole",
+   "fsu",
+   "acc",
+   "coach"
+  ],
+  "size": 68
+ },
+ {
+  "topic_id": 72,
+  "words": [
+   "uci",
+   "cycling",
+   "classification",
+   "championships",
+   "cyclists",
+   "tour",
+   "wst",
+   "track",
+   "jersey",
+   "bike"
+  ],
+  "size": 81
+ },
+ {
+  "topic_id": 73,
+  "words": [
+   "climate",
+   "emissions",
+   "pledges",
+   "glasgow",
+   "2030",
+   "coal",
+   "greenhouse",
+   "cop26",
+   "countries",
+   "fossil"
+  ],
+  "size": 83
+ },
+ {
+  "topic_id": 74,
+  "words": [
+   "russian",
+   "belarus",
+   "belarusian",
+   "russia",
+   "ukraine",
+   "baluyevsky",
+   "nato",
+   "russias",
+   "nuclear",
+   "invasion"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 75,
+  "words": [
+   "churchill",
+   "churchills",
+   "roosevelt",
+   "stalin",
+   "chamberlain",
+   "allies",
+   "allied",
+   "codename",
+   "commons",
+   "war"
+  ],
+  "size": 85
+ },
+ {
+  "topic_id": 76,
+  "words": [
+   "gusinje",
+   "montenegro",
+   "plav",
+   "moravske",
+   "toplice",
+   "village",
+   "montenegrin",
+   "sskt",
+   "batthyny",
+   "demetrius"
+  ],
+  "size": 88
+ },
+ {
+  "topic_id": 77,
+  "words": [
+   "carpenter",
+   "hockey",
+   "taylor",
+   "goals",
+   "goal",
+   "scored",
+   "points",
+   "medal",
+   "wnba",
+   "riveters"
+  ],
+  "size": 78
+ },
+ {
+  "topic_id": 78,
+  "words": [
+   "cnblue",
+   "chart",
+   "oricon",
+   "gaon",
+   "cnblues",
+   "band",
+   "single",
+   "seoul",
+   "released",
+   "tour"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 79,
+  "words": [
+   "samesex",
+   "lgbtq",
+   "hungary",
+   "marriage",
+   "couples",
+   "hungarian",
+   "rights",
+   "budapest",
+   "hungarians",
+   "eu"
+  ],
+  "size": 68
+ },
+ {
+  "topic_id": 80,
+  "words": [
+   "wellesley",
+   "chicago",
+   "university",
+   "iwu",
+   "colleges",
+   "college",
+   "campus",
+   "indiana",
+   "wesleyan",
+   "universitys"
+  ],
+  "size": 137
+ },
+ {
+  "topic_id": 81,
+  "words": [
+   "households",
+   "householder",
+   "living",
+   "size",
+   "couples",
+   "nonfamilies",
+   "average",
+   "65",
+   "household",
+   "present"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 82,
+  "words": [
+   "bus",
+   "station",
+   "blackburn",
+   "routes",
+   "services",
+   "buses",
+   "railway",
+   "route",
+   "served",
+   "cta"
+  ],
+  "size": 159
+ },
+ {
+  "topic_id": 83,
+  "words": [
+   "axiom",
+   "nbg",
+   "axioms",
+   "class",
+   "zfc",
+   "implies",
+   "existence",
+   "classes",
+   "sets",
+   "theorem"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 84,
+  "words": [
+   "madonna",
+   "madonnas",
+   "pop",
+   "mtv",
+   "media",
+   "celebrity",
+   "female",
+   "star",
+   "authors",
+   "author"
+  ],
+  "size": 59
+ },
+ {
+  "topic_id": 85,
+  "words": [
+   "contest",
+   "eurovision",
+   "entries",
+   "jury",
+   "semifinal",
+   "final",
+   "entry",
+   "navarro",
+   "lithuania",
+   "lrt"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 86,
+  "words": [
+   "porter",
+   "porters",
+   "campaign",
+   "corporate",
+   "californias",
+   "disclosures",
+   "congressional",
+   "fundraising",
+   "housing",
+   "senate"
+  ],
+  "size": 59
+ },
+ {
+  "topic_id": 87,
+  "words": [
+   "climate",
+   "temperatures",
+   "temperature",
+   "humid",
+   "precipitation",
+   "kppen",
+   "rainfall",
+   "winters",
+   "average",
+   "subtropical"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 88,
+  "words": [
+   "carey",
+   "allaround",
+   "vault",
+   "exercise",
+   "floor",
+   "beam",
+   "balance",
+   "competed",
+   "uneven",
+   "biles"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 89,
+  "words": [
+   "korea",
+   "korean",
+   "japan",
+   "japanese",
+   "koreans",
+   "south",
+   "comfort",
+   "japans",
+   "singapore",
+   "treaty"
+  ],
+  "size": 65
+ },
+ {
+  "topic_id": 90,
+  "words": [
+   "megara",
+   "bc",
+   "athens",
+   "alcibiades",
+   "athenians",
+   "athenian",
+   "democracy",
+   "samos",
+   "oligarchy",
+   "peloponnesian"
+  ],
+  "size": 73
+ },
+ {
+  "topic_id": 91,
+  "words": [
+   "timber",
+   "floor",
+   "room",
+   "verandah",
+   "sandstone",
+   "windows",
+   "rooms",
+   "roof",
+   "doors",
+   "furnace"
+  ],
+  "size": 129
+ },
+ {
+  "topic_id": 92,
+  "words": [
+   "yards",
+   "giants",
+   "packers",
+   "bills",
+   "touchdown",
+   "49ers",
+   "bowl",
+   "super",
+   "commandos",
+   "rushing"
+  ],
+  "size": 75
+ },
+ {
+  "topic_id": 93,
+  "words": [
+   "logarithm",
+   "functions",
+   "elementary",
+   "function",
+   "natural",
+   "exponential",
+   "differential",
+   "logarithms",
+   "analytic",
+   "complex"
+  ],
+  "size": 94
+ },
+ {
+  "topic_id": 94,
+  "words": [
+   "arrows",
+   "raf",
+   "red",
+   "display",
+   "pilots",
+   "aircraft",
+   "hawk",
+   "scampton",
+   "poc",
+   "formation"
+  ],
+  "size": 69
+ },
+ {
+  "topic_id": 95,
+  "words": [
+   "kuwait",
+   "games",
+   "asian",
+   "southeast",
+   "myanmar",
+   "kuwaiti",
+   "athletes",
+   "olympic",
+   "medals",
+   "22nd"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 96,
+  "words": [
+   "indonesia",
+   "pssi",
+   "fifa",
+   "asian",
+   "afc",
+   "cup",
+   "kit",
+   "indonesias",
+   "indies",
+   "indonesian"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 97,
+  "words": [
+   "polytopes",
+   "polytope",
+   "regular",
+   "abstract",
+   "vertex",
+   "symmetry",
+   "cube",
+   "coxeter",
+   "faces",
+   "polyhedra"
+  ],
+  "size": 71
+ },
+ {
+  "topic_id": 98,
+  "words": [
+   "battlebots",
+   "robot",
+   "robots",
+   "blind",
+   "acts",
+   "audition",
+   "chobot",
+   "bots",
+   "competitors",
+   "judges"
+  ],
+  "size": 63
+ },
+ {
+  "topic_id": 99,
+  "words": [
+   "copyright",
+   "sbcci",
+   "veeck",
+   "codes",
+   "code",
+   "opinions",
+   "law",
+   "court",
+   "protection",
+   "model"
+  ],
+  "size": 69
+ },
+ {
+  "topic_id": 100,
+  "words": [
+   "tintin",
+   "herg",
+   "ear",
+   "adventures",
+   "sharks",
+   "fetish",
+   "haddock",
+   "hergs",
+   "broken",
+   "ramn"
+  ],
+  "size": 71
+ },
+ {
+  "topic_id": 101,
+  "words": [
+   "yue",
+   "fei",
+   "ge",
+   "zhou",
+   "tong",
+   "xuan",
+   "boxing",
+   "shaolin",
+   "spear",
+   "style"
+  ],
+  "size": 71
+ },
+ {
+  "topic_id": 102,
+  "words": [
+   "clydesdale",
+   "significance",
+   "homestead",
+   "wylarah",
+   "queenslands",
+   "hermitage",
+   "jobbins",
+   "pastoral",
+   "rare",
+   "heritage"
+  ],
+  "size": 112
+ },
+ {
+  "topic_id": 103,
+  "words": [
+   "baguio",
+   "benguet",
+   "philippines",
+   "baguios",
+   "city",
+   "philippine",
+   "burnham",
+   "manila",
+   "cordillera",
+   "road"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 104,
+  "words": [
+   "excise",
+   "privilege",
+   "act",
+   "commonwealth",
+   "court",
+   "higgins",
+   "taxation",
+   "isaacs",
+   "wages",
+   "mckay"
+  ],
+  "size": 118
+ },
+ {
+  "topic_id": 105,
+  "words": [
+   "calkins",
+   "willis",
+   "tibbetts",
+   "williams",
+   "clavish",
+   "longet",
+   "santos",
+   "police",
+   "car",
+   "longs"
+  ],
+  "size": 148
+ },
+ {
+  "topic_id": 106,
+  "words": [
+   "johns",
+   "starred",
+   "glynis",
+   "starring",
+   "drama",
+   "kane",
+   "appeared",
+   "comedy",
+   "role",
+   "film"
+  ],
+  "size": 123
+ },
+ {
+  "topic_id": 107,
+  "words": [
+   "demographic",
+   "decline",
+   "white",
+   "expectations",
+   "bigotry",
+   "argued",
+   "whites",
+   "racial",
+   "minority",
+   "demography"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 108,
+  "words": [
+   "rocard",
+   "party",
+   "socialist",
+   "rossa",
+   "mitterrand",
+   "ps",
+   "minister",
+   "elected",
+   "maurer",
+   "european"
+  ],
+  "size": 92
+ },
+ {
+  "topic_id": 109,
+  "words": [
+   "solar",
+   "pv",
+   "mw",
+   "energy",
+   "electricity",
+   "renewable",
+   "mwac",
+   "tariff",
+   "feedin",
+   "twhyear"
+  ],
+  "size": 59
+ },
+ {
+  "topic_id": 110,
+  "words": [
+   "portraits",
+   "mummy",
+   "greek",
+   "roman",
+   "egyptian",
+   "portrait",
+   "mummies",
+   "egyptians",
+   "hairstyles",
+   "depict"
+  ],
+  "size": 72
+ },
+ {
+  "topic_id": 111,
+  "words": [
+   "atlixco",
+   "borough",
+   "tultepec",
+   "agriculture",
+   "municipality",
+   "eje",
+   "manats",
+   "puebla",
+   "la",
+   "crops"
+  ],
+  "size": 141
+ },
+ {
+  "topic_id": 112,
+  "words": [
+   "wind",
+   "sediments",
+   "dust",
+   "aeolian",
+   "ice",
+   "mars",
+   "deflation",
+   "erg",
+   "gullies",
+   "particles"
+  ],
+  "size": 72
+ },
+ {
+  "topic_id": 113,
+  "words": [
+   "game",
+   "gameplay",
+   "games",
+   "fantasy",
+   "reviewers",
+   "praised",
+   "tandem",
+   "eurogamer",
+   "addictive",
+   "shoemaker"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 114,
+  "words": [
+   "testament",
+   "trobisch",
+   "sidgwick",
+   "trobischs",
+   "codex",
+   "utilitarianism",
+   "proprietatibus",
+   "manuscripts",
+   "rerum",
+   "moral"
+  ],
+  "size": 128
+ },
+ {
+  "topic_id": 115,
+  "words": [
+   "keaton",
+   "keatons",
+   "allen",
+   "comedy",
+   "annie",
+   "starred",
+   "film",
+   "award",
+   "allens",
+   "actress"
+  ],
+  "size": 56
+ },
+ {
+  "topic_id": 116,
+  "words": [
+   "sri",
+   "tamils",
+   "lankan",
+   "tamil",
+   "lanka",
+   "ceylonese",
+   "lankaborn",
+   "singapore",
+   "cent",
+   "lankans"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 117,
+  "words": [
+   "beit",
+   "pisgat",
+   "zeev",
+   "sahour",
+   "sahur",
+   "yasuf",
+   "village",
+   "dunams",
+   "jerusalem",
+   "israeli"
+  ],
+  "size": 91
+ },
+ {
+  "topic_id": 118,
+  "words": [
+   "haas",
+   "photography",
+   "birmingham",
+   "bermbach",
+   "haass",
+   "lisel",
+   "ernst",
+   "grete",
+   "photographer",
+   "theatre"
+  ],
+  "size": 53
+ },
+ {
+  "topic_id": 119,
+  "words": [
+   "parada",
+   "dragojevi",
+   "serbian",
+   "serbia",
+   "movie",
+   "dragojevis",
+   "gay",
+   "belgrade",
+   "film",
+   "croatian"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 120,
+  "words": [
+   "winamp",
+   "updatestar",
+   "reddit",
+   "app",
+   "software",
+   "alien",
+   "nullsoft",
+   "version",
+   "updates",
+   "windows"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 121,
+  "words": [
+   "destroyers",
+   "mwe",
+   "sank",
+   "ships",
+   "dutch",
+   "cruisers",
+   "ruyter",
+   "java",
+   "ship",
+   "torpedoes"
+  ],
+  "size": 111
+ },
+ {
+  "topic_id": 122,
+  "words": [
+   "han",
+   "manchu",
+   "banners",
+   "bannermen",
+   "manchus",
+   "qing",
+   "jurchens",
+   "jurchen",
+   "banner",
+   "mongol"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 123,
+  "words": [
+   "jew",
+   "reno",
+   "clinton",
+   "beaty",
+   "attorney",
+   "judge",
+   "nomination",
+   "burlingame",
+   "senate",
+   "chin"
+  ],
+  "size": 93
+ },
+ {
+  "topic_id": 124,
+  "words": [
+   "chronometer",
+   "observatory",
+   "theodolite",
+   "watch",
+   "ramsden",
+   "mask",
+   "phosphor",
+   "chronometers",
+   "instrument",
+   "mode"
+  ],
+  "size": 69
+ },
+ {
+  "topic_id": 125,
+  "words": [
+   "kuah",
+   "goh",
+   "tan",
+   "luo",
+   "kuahs",
+   "lee",
+   "bee",
+   "murder",
+   "polytechnic",
+   "victim"
+  ],
+  "size": 59
+ },
+ {
+  "topic_id": 126,
+  "words": [
+   "bureau",
+   "dugo",
+   "census",
+   "selo",
+   "breg",
+   "area",
+   "total",
+   "land",
+   "according",
+   "water"
+  ],
+  "size": 77
+ },
+ {
+  "topic_id": 127,
+  "words": [
+   "iurlionis",
+   "lithuanian",
+   "sonata",
+   "paintings",
+   "lithuania",
+   "konstantinas",
+   "mikalojus",
+   "druskininkai",
+   "art",
+   "1909"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 128,
+  "words": [
+   "borda",
+   "candidates",
+   "count",
+   "candidate",
+   "voting",
+   "voter",
+   "voters",
+   "nauru",
+   "condorcet",
+   "iqaluit"
+  ],
+  "size": 57
+ },
+ {
+  "topic_id": 129,
+  "words": [
+   "bochum",
+   "nordhausen",
+   "ruhr",
+   "sundgau",
+   "thuringia",
+   "bundesstrae",
+   "harz",
+   "strae",
+   "dannemarie",
+   "altkirch"
+  ],
+  "size": 77
+ },
+ {
+  "topic_id": 130,
+  "words": [
+   "iq",
+   "intelligence",
+   "schizophrenia",
+   "mortality",
+   "higher",
+   "study",
+   "disorder",
+   "lower",
+   "risk",
+   "childhood"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 131,
+  "words": [
+   "pirlo",
+   "juventus",
+   "serie",
+   "milan",
+   "uefa",
+   "italy",
+   "italys",
+   "goal",
+   "champions",
+   "kick"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 132,
+  "words": [
+   "airport",
+   "nuuk",
+   "runway",
+   "keflavk",
+   "greenland",
+   "reykjavk",
+   "flights",
+   "honningsvg",
+   "terminal",
+   "icelandair"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 133,
+  "words": [
+   "abort",
+   "orbiter",
+   "launch",
+   "shuttle",
+   "ejection",
+   "landing",
+   "crew",
+   "failure",
+   "ssme",
+   "challenger"
+  ],
+  "size": 56
+ },
+ {
+  "topic_id": 134,
+  "words": [
+   "emotion",
+   "emotions",
+   "disabilities",
+   "developmental",
+   "thought",
+   "stopping",
+   "thoughts",
+   "negative",
+   "behavior",
+   "physiological"
+  ],
+  "size": 85
+ },
+ {
+  "topic_id": 135,
+  "words": [
+   "becker",
+   "tennis",
+   "beckers",
+   "wimbledon",
+   "poker",
+   "slam",
+   "sampras",
+   "sets",
+   "singles",
+   "finals"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 136,
+  "words": [
+   "barton",
+   "canberra",
+   "gale",
+   "parliament",
+   "queanbeyan",
+   "1901",
+   "dalgety",
+   "gales",
+   "australian",
+   "australias"
+  ],
+  "size": 75
+ },
+ {
+  "topic_id": 137,
+  "words": [
+   "interstellar",
+   "au",
+   "voyager",
+   "spacecraft",
+   "probe",
+   "libre",
+   "space",
+   "jupiter",
+   "sun",
+   "kms"
+  ],
+  "size": 63
+ },
+ {
+  "topic_id": 138,
+  "words": [
+   "cosmetic",
+   "jones",
+   "surgery",
+   "salbi",
+   "doucet",
+   "journalism",
+   "afghanistan",
+   "award",
+   "bbc",
+   "skintight"
+  ],
+  "size": 139
+ },
+ {
+  "topic_id": 139,
+  "words": [
+   "faul",
+   "guildford",
+   "maguire",
+   "conlon",
+   "convictions",
+   "ira",
+   "bombings",
+   "appeal",
+   "dpp",
+   "hunger"
+  ],
+  "size": 78
+ },
+ {
+  "topic_id": 140,
+  "words": [
+   "chan",
+   "hong",
+   "kong",
+   "tsang",
+   "2022",
+   "said",
+   "legco",
+   "2023",
+   "kongs",
+   "tsangs"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 141,
+  "words": [
+   "elegans",
+   "sperm",
+   "genes",
+   "genome",
+   "nematodes",
+   "neurons",
+   "dauer",
+   "organism",
+   "hermaphrodites",
+   "caenorhabditis"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 142,
+  "words": [
+   "health",
+   "amends",
+   "hsa",
+   "insurance",
+   "care",
+   "coverage",
+   "repealing",
+   "tax",
+   "prescribes",
+   "act"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 143,
+  "words": [
+   "douglas",
+   "kirk",
+   "douglass",
+   "spartacus",
+   "trumbo",
+   "bryna",
+   "actor",
+   "hollywood",
+   "starred",
+   "bacall"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 144,
+  "words": [
+   "conner",
+   "annika",
+   "alex",
+   "mina",
+   "dracula",
+   "wand",
+   "wenlock",
+   "fairy",
+   "brietta",
+   "helsing"
+  ],
+  "size": 114
+ },
+ {
+  "topic_id": 145,
+  "words": [
+   "cotton",
+   "wildcats",
+   "points",
+   "assists",
+   "win",
+   "scored",
+   "nbl",
+   "gamehigh",
+   "3pointers",
+   "game"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 146,
+  "words": [
+   "metro",
+   "tunnel",
+   "line",
+   "prague",
+   "tr",
+   "stations",
+   "tunnels",
+   "m1",
+   "underground",
+   "innsbruck"
+  ],
+  "size": 81
+ },
+ {
+  "topic_id": 147,
+  "words": [
+   "monrepos",
+   "homo",
+   "palaeolithic",
+   "mauer",
+   "heidelbergensis",
+   "jaw",
+   "schoetensack",
+   "neanderthal",
+   "fossils",
+   "mesolithic"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 148,
+  "words": [
+   "shastri",
+   "innings",
+   "bombay",
+   "wickets",
+   "india",
+   "ranji",
+   "test",
+   "sixes",
+   "shastris",
+   "wicket"
+  ],
+  "size": 66
+ },
+ {
+  "topic_id": 149,
+  "words": [
+   "age",
+   "18",
+   "females",
+   "males",
+   "64",
+   "44",
+   "median",
+   "45",
+   "65",
+   "100"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 150,
+  "words": [
+   "hemings",
+   "jefferson",
+   "jeffersons",
+   "monticello",
+   "sally",
+   "paternity",
+   "descendants",
+   "eston",
+   "children",
+   "madison"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 151,
+  "words": [
+   "mgm",
+   "mall",
+   "opened",
+   "woodfield",
+   "restaurant",
+   "store",
+   "sears",
+   "resort",
+   "closed",
+   "marina"
+  ],
+  "size": 93
+ },
+ {
+  "topic_id": 152,
+  "words": [
+   "magnetic",
+   "diabatic",
+   "flux",
+   "equations",
+   "offdiagonal",
+   "hamiltonian",
+   "eigenstates",
+   "matrix",
+   "surface",
+   "coordinates"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 153,
+  "words": [
+   "laser",
+   "nitrogen",
+   "valve",
+   "pressure",
+   "electrons",
+   "spark",
+   "lasers",
+   "gap",
+   "fuel",
+   "hiper"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 154,
+  "words": [
+   "rml",
+   "chevrolet",
+   "nissan",
+   "racing",
+   "mallock",
+   "car",
+   "btcc",
+   "wtcc",
+   "plato",
+   "mans"
+  ],
+  "size": 50
+ },
+ {
+  "topic_id": 155,
+  "words": [
+   "gma",
+   "network",
+   "channel",
+   "tv",
+   "pinoy",
+   "kapuso",
+   "philippine",
+   "philippines",
+   "news",
+   "programming"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 156,
+  "words": [
+   "cave",
+   "et",
+   "bp",
+   "lopinot",
+   "al",
+   "ray",
+   "meters",
+   "eddy",
+   "rodgers",
+   "site"
+  ],
+  "size": 88
+ },
+ {
+  "topic_id": 157,
+  "words": [
+   "comics",
+   "wein",
+   "simon",
+   "kirby",
+   "dc",
+   "superhero",
+   "batman",
+   "comic",
+   "marvel",
+   "artist"
+  ],
+  "size": 61
+ },
+ {
+  "topic_id": 158,
+  "words": [
+   "cia",
+   "contra",
+   "drug",
+   "blandn",
+   "contras",
+   "cocaine",
+   "ceppos",
+   "webb",
+   "meneses",
+   "trafficking"
+  ],
+  "size": 54
+ },
+ {
+  "topic_id": 159,
+  "words": [
+   "stafford",
+   "earl",
+   "walsh",
+   "clinton",
+   "hobart",
+   "sussex",
+   "henry",
+   "woodville",
+   "fortescue",
+   "sir"
+  ],
+  "size": 91
+ },
+ {
+  "topic_id": 160,
+  "words": [
+   "banks",
+   "yards",
+   "tackles",
+   "touchdown",
+   "punt",
+   "smith",
+   "cornerback",
+   "touchdowns",
+   "interceptions",
+   "season"
+  ],
+  "size": 91
+ },
+ {
+  "topic_id": 161,
+  "words": [
+   "absolut",
+   "juice",
+   "naked",
+   "vodka",
+   "snus",
+   "bottle",
+   "ljunglf",
+   "brnnvin",
+   "ounce",
+   "swedish"
+  ],
+  "size": 60
+ },
+ {
+  "topic_id": 162,
+  "words": [
+   "gilmore",
+   "hunter",
+   "wittmann",
+   "republican",
+   "campaign",
+   "mccain",
+   "debate",
+   "iraq",
+   "poll",
+   "conservative"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 163,
+  "words": [
+   "johnson",
+   "johnsons",
+   "fight",
+   "heavyweight",
+   "jeffries",
+   "boxing",
+   "jack",
+   "galveston",
+   "boxer",
+   "bout"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 164,
+  "words": [
+   "regiment",
+   "aa",
+   "karlsborg",
+   "haa",
+   "artillery",
+   "56th",
+   "bn",
+   "yeomanry",
+   "2nd",
+   "cronkhite"
+  ],
+  "size": 72
+ },
+ {
+  "topic_id": 165,
+  "words": [
+   "lupin",
+   "fujiko",
+   "zenigata",
+   "lupins",
+   "anime",
+   "dub",
+   "zenigatas",
+   "fujikos",
+   "manga",
+   "mamo"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 166,
+  "words": [
+   "giovinazzi",
+   "drudi",
+   "race",
+   "formula",
+   "driver",
+   "endurance",
+   "championship",
+   "ferrari",
+   "finish",
+   "gt"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 167,
+  "words": [
+   "stadium",
+   "seating",
+   "tech",
+   "att",
+   "rabat",
+   "stadiums",
+   "attendance",
+   "suites",
+   "feet",
+   "seats"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 168,
+  "words": [
+   "lehman",
+   "billion",
+   "lehmans",
+   "assets",
+   "brothers",
+   "bankruptcy",
+   "neuberger",
+   "berman",
+   "securities",
+   "barclays"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 169,
+  "words": [
+   "justinian",
+   "thurisind",
+   "gepids",
+   "alboin",
+   "justinians",
+   "lombards",
+   "byzantine",
+   "audoin",
+   "acacius",
+   "thurisinds"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 170,
+  "words": [
+   "income",
+   "median",
+   "capita",
+   "versus",
+   "poverty",
+   "household",
+   "females",
+   "males",
+   "65",
+   "families"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 171,
+  "words": [
+   "yankees",
+   "athletics",
+   "mets",
+   "game",
+   "mariners",
+   "postseason",
+   "cardinals",
+   "series",
+   "dodgers",
+   "nlcs"
+  ],
+  "size": 57
+ },
+ {
+  "topic_id": 172,
+  "words": [
+   "wilson",
+   "mets",
+   "runs",
+   "mookie",
+   "clark",
+   "batting",
+   "bases",
+   "batted",
+   "jays",
+   "league"
+  ],
+  "size": 72
+ },
+ {
+  "topic_id": 173,
+  "words": [
+   "israel",
+   "jewish",
+   "jews",
+   "israels",
+   "israeli",
+   "population",
+   "arabs",
+   "israelis",
+   "arab",
+   "statistics"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 174,
+  "words": [
+   "kio",
+   "woodpecker",
+   "blackbodied",
+   "blacknecked",
+   "treecreeper",
+   "breeding",
+   "webbing",
+   "species",
+   "subspecies",
+   "canopy"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 175,
+  "words": [
+   "ambok",
+   "boat",
+   "phnom",
+   "indra",
+   "preah",
+   "moon",
+   "khmer",
+   "penh",
+   "rabbit",
+   "tonle"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 176,
+  "words": [
+   "testing",
+   "load",
+   "performance",
+   "test",
+   "tests",
+   "tools",
+   "pythagoras",
+   "response",
+   "server",
+   "users"
+  ],
+  "size": 71
+ },
+ {
+  "topic_id": 177,
+  "words": [
+   "herpes",
+   "infection",
+   "hsv",
+   "hsv1",
+   "infected",
+   "hsv2",
+   "virus",
+   "simplex",
+   "aciclovir",
+   "genital"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 178,
+  "words": [
+   "polygamy",
+   "plural",
+   "lds",
+   "mormon",
+   "marriages",
+   "utah",
+   "church",
+   "polygamists",
+   "manifesto",
+   "marriage"
+  ],
+  "size": 53
+ },
+ {
+  "topic_id": 179,
+  "words": [
+   "jack",
+   "jaguars",
+   "linebacker",
+   "tackles",
+   "spicer",
+   "coach",
+   "defensive",
+   "nfl",
+   "sack",
+   "strongside"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 180,
+  "words": [
+   "uefa",
+   "europa",
+   "league",
+   "teams",
+   "draw",
+   "associations",
+   "champions",
+   "coefficients",
+   "stage",
+   "202021"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 181,
+  "words": [
+   "singlecell",
+   "genes",
+   "cell",
+   "gene",
+   "rna",
+   "expression",
+   "cells",
+   "cdna",
+   "fungal",
+   "sequencing"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 182,
+  "words": [
+   "walker",
+   "labour",
+   "leslie",
+   "macneill",
+   "carroll",
+   "candidate",
+   "election",
+   "party",
+   "mp",
+   "minister"
+  ],
+  "size": 111
+ },
+ {
+  "topic_id": 183,
+  "words": [
+   "married",
+   "wife",
+   "daughter",
+   "couple",
+   "born",
+   "baldini",
+   "son",
+   "child",
+   "children",
+   "doucet"
+  ],
+  "size": 114
+ },
+ {
+  "topic_id": 184,
+  "words": [
+   "guderian",
+   "panzer",
+   "guderians",
+   "hitler",
+   "memoirs",
+   "lutz",
+   "okh",
+   "hitlers",
+   "german",
+   "blitzkrieg"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 185,
+  "words": [
+   "villanova",
+   "wright",
+   "tournament",
+   "wildcats",
+   "ncaa",
+   "seed",
+   "wrights",
+   "rutgers",
+   "coach",
+   "hofstra"
+  ],
+  "size": 63
+ },
+ {
+  "topic_id": 186,
+  "words": [
+   "shalwar",
+   "kashmiri",
+   "wear",
+   "sindhi",
+   "kameez",
+   "kashmir",
+   "worn",
+   "embroidered",
+   "fashion",
+   "pakistani"
+  ],
+  "size": 44
+ },
+ {
+  "topic_id": 187,
+  "words": [
+   "kebatinan",
+   "javanese",
+   "java",
+   "islam",
+   "islamic",
+   "subud",
+   "religions",
+   "pak",
+   "hindu",
+   "kebatinanmovements"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 188,
+  "words": [
+   "ships",
+   "cruisers",
+   "guns",
+   "baltimores",
+   "baltimoreclass",
+   "cruiser",
+   "baltimore",
+   "albany",
+   "class",
+   "submarines"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 189,
+  "words": [
+   "perkins",
+   "thurman",
+   "spearman",
+   "frances",
+   "roosevelt",
+   "labor",
+   "perkinss",
+   "negro",
+   "prynce",
+   "howard"
+  ],
+  "size": 64
+ },
+ {
+  "topic_id": 190,
+  "words": [
+   "norfolk",
+   "nhs",
+   "outofhours",
+   "gp",
+   "waveney",
+   "care",
+   "services",
+   "gps",
+   "trust",
+   "patients"
+  ],
+  "size": 54
+ },
+ {
+  "topic_id": 191,
+  "words": [
+   "sadf",
+   "fapla",
+   "unita",
+   "cuito",
+   "cuanavale",
+   "angola",
+   "cuban",
+   "angolan",
+   "cubans",
+   "tanks"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 192,
+  "words": [
+   "process",
+   "service",
+   "servers",
+   "server",
+   "defendant",
+   "effected",
+   "person",
+   "jurisdictions",
+   "mail",
+   "rules"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 193,
+  "words": [
+   "bridge",
+   "hasankeyf",
+   "tigris",
+   "piers",
+   "ah",
+   "arch",
+   "malabadi",
+   "marco",
+   "meinecke",
+   "bridges"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 194,
+  "words": [
+   "aberdeen",
+   "harbour",
+   "hong",
+   "lei",
+   "chau",
+   "kong",
+   "chuk",
+   "ap",
+   "wong",
+   "nam"
+  ],
+  "size": 44
+ },
+ {
+  "topic_id": 195,
+  "words": [
+   "jovanovski",
+   "round",
+   "lost",
+   "open",
+   "defeated",
+   "seed",
+   "itf",
+   "doubles",
+   "serbia",
+   "losing"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 196,
+  "words": [
+   "halloween",
+   "michael",
+   "laurie",
+   "myers",
+   "loomis",
+   "zombie",
+   "michaels",
+   "strode",
+   "hutchinson",
+   "mask"
+  ],
+  "size": 50
+ },
+ {
+  "topic_id": 197,
+  "words": [
+   "error",
+   "codes",
+   "errors",
+   "data",
+   "bits",
+   "correction",
+   "arq",
+   "hash",
+   "code",
+   "errorcorrecting"
+  ],
+  "size": 68
+ },
+ {
+  "topic_id": 198,
+  "words": [
+   "winnicott",
+   "self",
+   "baby",
+   "winnicotts",
+   "transitional",
+   "false",
+   "freud",
+   "child",
+   "mother",
+   "sense"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 199,
+  "words": [
+   "denpasar",
+   "bali",
+   "badung",
+   "tourism",
+   "balinese",
+   "puri",
+   "regency",
+   "pemecutan",
+   "waste",
+   "puputan"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 200,
+  "words": [
+   "york",
+   "lincoln",
+   "regiments",
+   "war",
+   "1863",
+   "civil",
+   "new",
+   "soldiers",
+   "riots",
+   "gettysburg"
+  ],
+  "size": 59
+ },
+ {
+  "topic_id": 201,
+  "words": [
+   "burroughs",
+   "lunch",
+   "novel",
+   "naked",
+   "ginsberg",
+   "routines",
+   "novels",
+   "literary",
+   "interprets",
+   "obscenity"
+  ],
+  "size": 63
+ },
+ {
+  "topic_id": 202,
+  "words": [
+   "veterinary",
+   "oath",
+   "profession",
+   "veterinarian",
+   "animal",
+   "knowledge",
+   "solemnly",
+   "swear",
+   "conscientiously",
+   "competence"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 203,
+  "words": [
+   "373rd",
+   "52nd",
+   "rifle",
+   "army",
+   "corps",
+   "39th",
+   "offensive",
+   "73rd",
+   "1239th",
+   "1235th"
+  ],
+  "size": 65
+ },
+ {
+  "topic_id": 204,
+  "words": [
+   "safaricom",
+   "mpesa",
+   "vodafone",
+   "kenya",
+   "sarrai",
+   "sugar",
+   "lease",
+   "mumias",
+   "nairobi",
+   "customers"
+  ],
+  "size": 53
+ },
+ {
+  "topic_id": 205,
+  "words": [
+   "interhalogens",
+   "halogens",
+   "fluorine",
+   "halogen",
+   "atoms",
+   "reaction",
+   "interhalogen",
+   "rubber",
+   "fluoride",
+   "diatomic"
+  ],
+  "size": 58
+ },
+ {
+  "topic_id": 206,
+  "words": [
+   "archaeological",
+   "dfk",
+   "institute",
+   "dai",
+   "research",
+   "archaeology",
+   "art",
+   "german",
+   "researchers",
+   "directorate"
+  ],
+  "size": 56
+ },
+ {
+  "topic_id": 207,
+  "words": [
+   "spence",
+   "fight",
+   "ibf",
+   "welterweight",
+   "garcia",
+   "brook",
+   "purse",
+   "spences",
+   "punches",
+   "showtime"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 208,
+  "words": [
+   "goat",
+   "meat",
+   "dishes",
+   "soup",
+   "sopa",
+   "pork",
+   "cuisine",
+   "goats",
+   "soups",
+   "extremaduran"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 209,
+  "words": [
+   "caribou",
+   "herd",
+   "reindeer",
+   "herds",
+   "barrenground",
+   "woodland",
+   "porcupine",
+   "arctic",
+   "labrador",
+   "tarandus"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 210,
+  "words": [
+   "confederate",
+   "jackson",
+   "union",
+   "infantry",
+   "colonel",
+   "confederates",
+   "strasburg",
+   "regiment",
+   "79th",
+   "men"
+  ],
+  "size": 75
+ },
+ {
+  "topic_id": 211,
+  "words": [
+   "brooks",
+   "ufc",
+   "amagov",
+   "bout",
+   "fight",
+   "mcgregor",
+   "strawweight",
+   "strikeforce",
+   "faced",
+   "sbg"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 212,
+  "words": [
+   "deity",
+   "teochew",
+   "procession",
+   "palanquin",
+   "chaoshan",
+   "deitys",
+   "deities",
+   "ritual",
+   "parade",
+   "sage"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 213,
+  "words": [
+   "bose",
+   "audio",
+   "sound",
+   "cliff",
+   "l1",
+   "microphone",
+   "altec",
+   "voicing",
+   "lansing",
+   "invention"
+  ],
+  "size": 44
+ },
+ {
+  "topic_id": 214,
+  "words": [
+   "postone",
+   "capitalism",
+   "labor",
+   "sociology",
+   "marxs",
+   "critique",
+   "postones",
+   "von",
+   "theory",
+   "social"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 215,
+  "words": [
+   "phones",
+   "mobile",
+   "phone",
+   "exposure",
+   "radiation",
+   "wireless",
+   "frequencies",
+   "electromagnetic",
+   "wifi",
+   "icnirp"
+  ],
+  "size": 57
+ },
+ {
+  "topic_id": 216,
+  "words": [
+   "void",
+   "existence",
+   "emptiness",
+   "nothingness",
+   "concept",
+   "space",
+   "sartre",
+   "vacuum",
+   "wuji",
+   "existential"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 217,
+  "words": [
+   "budgett",
+   "samuel",
+   "druce",
+   "budgetts",
+   "brogdens",
+   "brogden",
+   "1874",
+   "druces",
+   "shares",
+   "samuels"
+  ],
+  "size": 76
+ },
+ {
+  "topic_id": 218,
+  "words": [
+   "harrison",
+   "30th",
+   "division",
+   "cavalry",
+   "wilson",
+   "regiment",
+   "general",
+   "command",
+   "commanding",
+   "ordered"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 219,
+  "words": [
+   "arcade",
+   "thunder",
+   "pc",
+   "playstation",
+   "released",
+   "namco",
+   "game",
+   "rolling",
+   "version",
+   "nintendo"
+  ],
+  "size": 81
+ },
+ {
+  "topic_id": 220,
+  "words": [
+   "emmet",
+   "emmets",
+   "dublin",
+   "irish",
+   "1803",
+   "1798",
+   "wicklow",
+   "rebellion",
+   "mccabe",
+   "kildare"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 221,
+  "words": [
+   "ytv",
+   "channel",
+   "programming",
+   "cable",
+   "nickelodeon",
+   "corus",
+   "tv",
+   "hawthorne",
+   "channels",
+   "launch"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 222,
+  "words": [
+   "summary",
+   "planning",
+   "ital",
+   "psc",
+   "publ",
+   "alinea",
+   "postcapitalism",
+   "strategic",
+   "macmillan",
+   "peterborough"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 223,
+  "words": [
+   "oldenburg",
+   "fulda",
+   "baden",
+   "hermann",
+   "rudolf",
+   "mainz",
+   "landgrave",
+   "frederick",
+   "archbishop",
+   "rotenfels"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 224,
+  "words": [
+   "oneplus",
+   "yoga",
+   "thinkpad",
+   "x1",
+   "keyboard",
+   "core",
+   "processors",
+   "intel",
+   "phone",
+   "pen"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 225,
+  "words": [
+   "anglican",
+   "mexico",
+   "bishop",
+   "diocese",
+   "church",
+   "synod",
+   "archdiocese",
+   "orthodox",
+   "episcopal",
+   "consecrated"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 226,
+  "words": [
+   "tokarev",
+   "shamanism",
+   "siberian",
+   "shamans",
+   "hutton",
+   "siberia",
+   "shamanic",
+   "ethnography",
+   "marxist",
+   "chapter"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 227,
+  "words": [
+   "porshnev",
+   "porshnevs",
+   "paleoanthropes",
+   "neoanthropes",
+   "humans",
+   "vision",
+   "color",
+   "burrowing",
+   "human",
+   "primates"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 228,
+  "words": [
+   "isa",
+   "detention",
+   "malaysian",
+   "minister",
+   "detained",
+   "malaysia",
+   "najib",
+   "security",
+   "act",
+   "internal"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 229,
+  "words": [
+   "fenrir",
+   "odin",
+   "gods",
+   "fetter",
+   "fenrirs",
+   "tr",
+   "fenrislfr",
+   "edda",
+   "wolf",
+   "chapter"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 230,
+  "words": [
+   "council",
+   "members",
+   "senate",
+   "academic",
+   "convocation",
+   "chancellor",
+   "vicechancellor",
+   "provicechancellors",
+   "prochancellors",
+   "privy"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 231,
+  "words": [
+   "motueka",
+   "isesaki",
+   "ginza",
+   "gunma",
+   "nihonbashi",
+   "headquartered",
+   "daiichi",
+   "ch",
+   "headquarters",
+   "nelson"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 232,
+  "words": [
+   "rocky",
+   "point",
+   "missouri",
+   "wilder",
+   "breaks",
+   "river",
+   "ferry",
+   "postmaster",
+   "montana",
+   "ford"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 233,
+  "words": [
+   "boca",
+   "juniors",
+   "aires",
+   "buenos",
+   "basketball",
+   "argentine",
+   "torneo",
+   "quimsa",
+   "jos",
+   "defeated"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 234,
+  "words": [
+   "mz",
+   "hesketh",
+   "motorcycle",
+   "motorcycles",
+   "cc",
+   "bikes",
+   "v1000",
+   "twostroke",
+   "broom",
+   "1000s"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 235,
+  "words": [
+   "flensburg",
+   "danish",
+   "schleswig",
+   "flensburgs",
+   "town",
+   "councillors",
+   "schleswigholstein",
+   "border",
+   "amt",
+   "denmark"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 236,
+  "words": [
+   "picard",
+   "kemocite",
+   "stargazer",
+   "cyclops",
+   "xindi",
+   "planet",
+   "enterprise",
+   "bok",
+   "hope",
+   "utopia"
+  ],
+  "size": 91
+ },
+ {
+  "topic_id": 237,
+  "words": [
+   "winterstein",
+   "counterspin",
+   "vaccination",
+   "antivaccination",
+   "samoan",
+   "samoa",
+   "measles",
+   "vaccinations",
+   "pxp",
+   "media"
+  ],
+  "size": 42
+ },
+ {
+  "topic_id": 238,
+  "words": [
+   "donatello",
+   "turtles",
+   "mutant",
+   "ninja",
+   "turtle",
+   "teenage",
+   "donatellos",
+   "voiced",
+   "raphael",
+   "shredder"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 239,
+  "words": [
+   "aselsan",
+   "crw",
+   "telesystemmesko",
+   "seeker",
+   "systems",
+   "missile",
+   "mesko",
+   "piorun",
+   "laser",
+   "optoelectronic"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 240,
+  "words": [
+   "tunnel",
+   "elevators",
+   "191st",
+   "street",
+   "station",
+   "subway",
+   "elevator",
+   "stations",
+   "mta",
+   "avenue"
+  ],
+  "size": 53
+ },
+ {
+  "topic_id": 241,
+  "words": [
+   "reformed",
+   "calvinist",
+   "churches",
+   "presbyterian",
+   "church",
+   "protestant",
+   "confession",
+   "congregations",
+   "lutherans",
+   "transylvania"
+  ],
+  "size": 66
+ },
+ {
+  "topic_id": 242,
+  "words": [
+   "cftr",
+   "esr",
+   "cf",
+   "symptoms",
+   "cystic",
+   "fibrosis",
+   "patients",
+   "mutations",
+   "mutation",
+   "bacteria"
+  ],
+  "size": 73
+ },
+ {
+  "topic_id": 243,
+  "words": [
+   "jesse",
+   "james",
+   "gang",
+   "missouri",
+   "robbery",
+   "frank",
+   "brothers",
+   "northfield",
+   "ford",
+   "zerelda"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 244,
+  "words": [
+   "squid",
+   "giant",
+   "tentacles",
+   "whales",
+   "sperm",
+   "specimens",
+   "mantle",
+   "whale",
+   "aquarium",
+   "cephalopods"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 245,
+  "words": [
+   "cards",
+   "outlaw",
+   "showdown",
+   "player",
+   "players",
+   "reward",
+   "answer",
+   "outlaws",
+   "scores",
+   "topic"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 246,
+  "words": [
+   "bradley",
+   "celtics",
+   "bradleys",
+   "nba",
+   "rondo",
+   "points",
+   "games",
+   "guard",
+   "shooting",
+   "injury"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 247,
+  "words": [
+   "slaves",
+   "slavery",
+   "slave",
+   "india",
+   "coromandel",
+   "indian",
+   "batavia",
+   "exported",
+   "tanjavur",
+   "malabar"
+  ],
+  "size": 57
+ },
+ {
+  "topic_id": 248,
+  "words": [
+   "wich",
+   "argentina",
+   "indigenous",
+   "salta",
+   "weenhayek",
+   "bolivia",
+   "twospirit",
+   "anglican",
+   "pilcomayo",
+   "communities"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 249,
+  "words": [
+   "rotations",
+   "rotation",
+   "axes",
+   "intrinsic",
+   "angles",
+   "extrinsic",
+   "axis",
+   "matrix",
+   "matrices",
+   "euler"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 250,
+  "words": [
+   "scroll",
+   "ink",
+   "scrolls",
+   "unrolling",
+   "negatives",
+   "inks",
+   "virtual",
+   "pherc",
+   "xray",
+   "voxels"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 251,
+  "words": [
+   "ouhk",
+   "campus",
+   "ho",
+   "shing",
+   "tin",
+   "centre",
+   "programmes",
+   "hong",
+   "learning",
+   "jockey"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 252,
+  "words": [
+   "sanchez",
+   "mccann",
+   "rbi",
+   "braves",
+   "hit",
+   "nl",
+   "pirates",
+   "catcher",
+   "batted",
+   "hits"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 253,
+  "words": [
+   "faculty",
+   "bachelor",
+   "departments",
+   "science",
+   "offers",
+   "undergraduate",
+   "sciences",
+   "engineering",
+   "faculties",
+   "majors"
+  ],
+  "size": 92
+ },
+ {
+  "topic_id": 254,
+  "words": [
+   "foraminifera",
+   "fossil",
+   "planktonic",
+   "tests",
+   "fossils",
+   "pseudopodia",
+   "foraminiferal",
+   "apertures",
+   "forams",
+   "benthic"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 255,
+  "words": [
+   "peace",
+   "truce",
+   "god",
+   "aquitaine",
+   "limoges",
+   "violence",
+   "eleventh",
+   "pax",
+   "movement",
+   "dei"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 256,
+  "words": [
+   "serfoji",
+   "thanjavur",
+   "mahal",
+   "sarasvati",
+   "veerji",
+   "ii",
+   "reign",
+   "gurudwara",
+   "dhanavantari",
+   "library"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 257,
+  "words": [
+   "binyon",
+   "ode",
+   "stanza",
+   "poem",
+   "remembrance",
+   "fallen",
+   "soldiers",
+   "shall",
+   "1914",
+   "elgar"
+  ],
+  "size": 75
+ },
+ {
+  "topic_id": 258,
+  "words": [
+   "moldovan",
+   "romanian",
+   "moldova",
+   "language",
+   "cyrillic",
+   "ukrainian",
+   "romania",
+   "moldovans",
+   "ukraine",
+   "romanians"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 259,
+  "words": [
+   "trump",
+   "wolff",
+   "book",
+   "wolffs",
+   "trumps",
+   "kranish",
+   "bannon",
+   "biography",
+   "post",
+   "fisher"
+  ],
+  "size": 46
+ },
+ {
+  "topic_id": 260,
+  "words": [
+   "toowoomba",
+   "stanthorpe",
+   "soccer",
+   "football",
+   "clubs",
+   "newtown",
+   "queensland",
+   "brisbane",
+   "willowburn",
+   "representative"
+  ],
+  "size": 50
+ },
+ {
+  "topic_id": 261,
+  "words": [
+   "mac",
+   "ailan",
+   "isles",
+   "eghan",
+   "duibhgeannain",
+   "dubhghall",
+   "clann",
+   "scottish",
+   "ruaidhr",
+   "annals"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 262,
+  "words": [
+   "belle",
+   "disney",
+   "belles",
+   "beast",
+   "disneys",
+   "princesses",
+   "beauty",
+   "ohara",
+   "heroines",
+   "princess"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 263,
+  "words": [
+   "rice",
+   "pasta",
+   "foods",
+   "riviana",
+   "ebro",
+   "ronzoni",
+   "grain",
+   "acquired",
+   "macaroni",
+   "offers"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 264,
+  "words": [
+   "kenyatta",
+   "kenyattas",
+   "kenya",
+   "kenyas",
+   "kanu",
+   "kenyan",
+   "kenyans",
+   "mau",
+   "odinga",
+   "african"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 265,
+  "words": [
+   "immigration",
+   "yaleloehr",
+   "examined",
+   "law",
+   "coauthored",
+   "cornell",
+   "asylum",
+   "yaleloehrs",
+   "procedural",
+   "migration"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 266,
+  "words": [
+   "pistons",
+   "lakers",
+   "laimbeer",
+   "pontiac",
+   "silverdome",
+   "nba",
+   "allstar",
+   "dumars",
+   "foul",
+   "kareem"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 267,
+  "words": [
+   "castle",
+   "ewloe",
+   "ashley",
+   "bridgwater",
+   "llywelyn",
+   "blois",
+   "crookston",
+   "briwere",
+   "henry",
+   "mortimer"
+  ],
+  "size": 85
+ },
+ {
+  "topic_id": 268,
+  "words": [
+   "kxvo",
+   "kutv",
+   "channel",
+   "fcc",
+   "kmyu",
+   "kptm",
+   "station",
+   "kusg",
+   "rtn",
+   "affiliate"
+  ],
+  "size": 50
+ },
+ {
+  "topic_id": 269,
+  "words": [
+   "paget",
+   "swieten",
+   "cromwell",
+   "nathan",
+   "pagets",
+   "van",
+   "nathans",
+   "milton",
+   "thomas",
+   "lecture"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 270,
+  "words": [
+   "hotel",
+   "phoenix",
+   "tucson",
+   "lexington",
+   "rita",
+   "arizona",
+   "santa",
+   "1903",
+   "kentucky",
+   "hotels"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 271,
+  "words": [
+   "lasseters",
+   "lasseter",
+   "reef",
+   "hill",
+   "expedition",
+   "adelaide",
+   "torrens",
+   "gold",
+   "harding",
+   "explored"
+  ],
+  "size": 68
+ },
+ {
+  "topic_id": 272,
+  "words": [
+   "halifax",
+   "scotia",
+   "nova",
+   "mikmaq",
+   "1749",
+   "municipality",
+   "bedford",
+   "regional",
+   "dartmouth",
+   "hrm"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 273,
+  "words": [
+   "quebec",
+   "parliament",
+   "rathbone",
+   "building",
+   "fountain",
+   "room",
+   "difice",
+   "mansion",
+   "architect",
+   "abenaki"
+  ],
+  "size": 86
+ },
+ {
+  "topic_id": 274,
+  "words": [
+   "fadli",
+   "zeti",
+   "prabowo",
+   "gerindra",
+   "indonesian",
+   "indonesia",
+   "ahok",
+   "jakarta",
+   "novanto",
+   "rapes"
+  ],
+  "size": 52
+ },
+ {
+  "topic_id": 275,
+  "words": [
+   "asuna",
+   "aki",
+   "kirito",
+   "anime",
+   "akis",
+   "makoto",
+   "denji",
+   "himeno",
+   "devil",
+   "character"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 276,
+  "words": [
+   "nebula",
+   "objects",
+   "au",
+   "globules",
+   "leonis",
+   "star",
+   "gum",
+   "hh",
+   "puppis",
+   "cloud"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 277,
+  "words": [
+   "jets",
+   "bafl",
+   "jaguars",
+   "coventry",
+   "bulls",
+   "qb",
+   "wr",
+   "lions",
+   "buafl",
+   "cohen"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 278,
+  "words": [
+   "romulus",
+   "romney",
+   "captain",
+   "hannibal",
+   "charleston",
+   "ships",
+   "sailing",
+   "sailed",
+   "sochetdestouches",
+   "squadron"
+  ],
+  "size": 67
+ },
+ {
+  "topic_id": 279,
+  "words": [
+   "isu",
+   "skating",
+   "skaters",
+   "figure",
+   "icederby",
+   "championships",
+   "betting",
+   "medals",
+   "competitions",
+   "synchronized"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 280,
+  "words": [
+   "protesters",
+   "police",
+   "tsrer",
+   "sasna",
+   "yerevan",
+   "armenian",
+   "sefilian",
+   "protests",
+   "israeli",
+   "arrested"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 281,
+  "words": [
+   "radar",
+   "altimeters",
+   "frequency",
+   "altimeter",
+   "bell",
+   "altitude",
+   "signal",
+   "aircraft",
+   "agl",
+   "radio"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 282,
+  "words": [
+   "pottery",
+   "archaeological",
+   "mound",
+   "excavation",
+   "neolithic",
+   "excavations",
+   "roman",
+   "site",
+   "villa",
+   "ware"
+  ],
+  "size": 101
+ },
+ {
+  "topic_id": 283,
+  "words": [
+   "bundesliga",
+   "fc",
+   "schalke",
+   "magnin",
+   "heidenheim",
+   "schmidt",
+   "club",
+   "abramczik",
+   "regionalliga",
+   "zrich"
+  ],
+  "size": 56
+ },
+ {
+  "topic_id": 284,
+  "words": [
+   "jagmal",
+   "kudva",
+   "raja",
+   "canara",
+   "mangalore",
+   "allahabad",
+   "bombay",
+   "chauhan",
+   "nagor",
+   "factory"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 285,
+  "words": [
+   "llandudno",
+   "mostyn",
+   "parish",
+   "craigydon",
+   "welsh",
+   "eglwys",
+   "gloddaeth",
+   "rhos",
+   "llanrhos",
+   "penrhyn"
+  ],
+  "size": 60
+ },
+ {
+  "topic_id": 286,
+  "words": [
+   "indicate",
+   "italics",
+   "races",
+   "bold",
+   "pole",
+   "fastest",
+   "lap",
+   "key",
+   "position",
+   "laps"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 287,
+  "words": [
+   "silk",
+   "spider",
+   "fibres",
+   "silks",
+   "fibre",
+   "properties",
+   "spiders",
+   "dragline",
+   "tensile",
+   "kevlar"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 288,
+  "words": [
+   "library",
+   "blanchard",
+   "libraries",
+   "mccolvin",
+   "librarians",
+   "geography",
+   "librarian",
+   "quebec",
+   "bestermanmccolvin",
+   "jast"
+  ],
+  "size": 74
+ },
+ {
+  "topic_id": 289,
+  "words": [
+   "crocodiles",
+   "nile",
+   "crocodile",
+   "crocodilians",
+   "species",
+   "prey",
+   "saltwater",
+   "crocodilian",
+   "predators",
+   "africa"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 290,
+  "words": [
+   "leipzig",
+   "university",
+   "mater",
+   "universitys",
+   "alma",
+   "library",
+   "rector",
+   "augusteum",
+   "lipsiensis",
+   "universities"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 291,
+  "words": [
+   "sandys",
+   "billault",
+   "louisnapolon",
+   "ta",
+   "edwards",
+   "reelected",
+   "election",
+   "hong",
+   "nationalists",
+   "minister"
+  ],
+  "size": 90
+ },
+ {
+  "topic_id": 292,
+  "words": [
+   "falmouth",
+   "hazel",
+   "crest",
+   "vineyard",
+   "bourne",
+   "barnstable",
+   "cape",
+   "kedzie",
+   "marthas",
+   "mashpee"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 293,
+  "words": [
+   "horning",
+   "kirkby",
+   "ferry",
+   "bure",
+   "hoveton",
+   "village",
+   "fermoy",
+   "inn",
+   "woodbastwick",
+   "broads"
+  ],
+  "size": 121
+ },
+ {
+  "topic_id": 294,
+  "words": [
+   "turnpike",
+   "interchange",
+   "kansas",
+   "exit",
+   "toll",
+   "ktag",
+   "kta",
+   "trumpet",
+   "highway",
+   "wichita"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 295,
+  "words": [
+   "markey",
+   "halley",
+   "savoy",
+   "phelpsroper",
+   "halleys",
+   "gowns",
+   "erin",
+   "theatre",
+   "davoren",
+   "norell"
+  ],
+  "size": 72
+ },
+ {
+  "topic_id": 296,
+  "words": [
+   "martinez",
+   "murder",
+   "singh",
+   "arizona",
+   "randip",
+   "riverside",
+   "martins",
+   "trial",
+   "rivera",
+   "martinezs"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 297,
+  "words": [
+   "opron",
+   "renault",
+   "oprons",
+   "citron",
+   "bertoni",
+   "simca",
+   "dtudes",
+   "design",
+   "projet",
+   "car"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 298,
+  "words": [
+   "ihlefeld",
+   "gruppe",
+   "ijlg",
+   "jg",
+   "fighter",
+   "aerial",
+   "airfield",
+   "victories",
+   "combat",
+   "spitfires"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 299,
+  "words": [
+   "saintdenys",
+   "1844",
+   "dominican",
+   "consul",
+   "santo",
+   "domingo",
+   "levasseur",
+   "haitian",
+   "protectorate",
+   "santana"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 300,
+  "words": [
+   "favorite",
+   "cockyboys",
+   "helix",
+   "nakedswordfalcon",
+   "fuck",
+   "konnor",
+   "helixstudioscom",
+   "wernik",
+   "jaxson",
+   "studios"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 301,
+  "words": [
+   "pulp",
+   "pulps",
+   "magazines",
+   "stories",
+   "fiction",
+   "argosy",
+   "magazine",
+   "novels",
+   "authors",
+   "tales"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 302,
+  "words": [
+   "langer",
+   "somerset",
+   "cricket",
+   "test",
+   "ashes",
+   "batsman",
+   "innings",
+   "australia",
+   "scored",
+   "australian"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 303,
+  "words": [
+   "bavaria",
+   "statue",
+   "klenze",
+   "ludwig",
+   "schwanthaler",
+   "wreath",
+   "munich",
+   "fame",
+   "hall",
+   "theresienwiese"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 304,
+  "words": [
+   "tajikistan",
+   "ofcs",
+   "financial",
+   "centres",
+   "bank",
+   "ifc",
+   "ofc",
+   "ifcs",
+   "sink",
+   "sectors"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 305,
+  "words": [
+   "entropy",
+   "teleodynamic",
+   "morphodynamic",
+   "deacon",
+   "orthograde",
+   "contragrade",
+   "systems",
+   "thermodynamic",
+   "spontaneously",
+   "homeodynamic"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 306,
+  "words": [
+   "beck",
+   "koyuki",
+   "ryusuke",
+   "manga",
+   "okada",
+   "sakuishi",
+   "kodansha",
+   "saito",
+   "saku",
+   "guitar"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 307,
+  "words": [
+   "asthma",
+   "caam",
+   "acum",
+   "asian",
+   "filmmakers",
+   "royalties",
+   "media",
+   "caamfest",
+   "american",
+   "broadcasting"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 308,
+  "words": [
+   "avignon",
+   "comtat",
+   "jourdan",
+   "carpentras",
+   "french",
+   "casoni",
+   "papal",
+   "1791",
+   "siege",
+   "cavaillon"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 309,
+  "words": [
+   "dharmaguptaka",
+   "vinaya",
+   "stra",
+   "mahyna",
+   "buddhist",
+   "sect",
+   "dharmaguptakas",
+   "ce",
+   "gama",
+   "sarvstivda"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 310,
+  "words": [
+   "moore",
+   "shinto",
+   "santiago",
+   "donkey",
+   "moores",
+   "shintos",
+   "walk",
+   "pilgrimage",
+   "roncesvalles",
+   "pilgrims"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 311,
+  "words": [
+   "chembur",
+   "khammam",
+   "dutch",
+   "sint",
+   "district",
+   "mandals",
+   "kothagudem",
+   "taluks",
+   "saint",
+   "mumbai"
+  ],
+  "size": 57
+ },
+ {
+  "topic_id": 312,
+  "words": [
+   "varde",
+   "municipality",
+   "nymindegab",
+   "oksbl",
+   "vardehus",
+   "blvand",
+   "denmark",
+   "streamriver",
+   "lgod",
+   "town"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 313,
+  "words": [
+   "helm",
+   "plaut",
+   "theodor",
+   "koplowitz",
+   "bruckner",
+   "cunz",
+   "plant",
+   "gay",
+   "bruckners",
+   "frankfurt"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 314,
+  "words": [
+   "rspca",
+   "cruelty",
+   "animal",
+   "animals",
+   "welfare",
+   "inspectors",
+   "nsw",
+   "prevention",
+   "australia",
+   "tasmania"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 315,
+  "words": [
+   "printing",
+   "vdp",
+   "print",
+   "variable",
+   "pages",
+   "newspaper",
+   "software",
+   "personalization",
+   "static",
+   "customer"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 316,
+  "words": [
+   "monarchy",
+   "monarchies",
+   "monarch",
+   "monarchs",
+   "hereditary",
+   "primogeniture",
+   "elective",
+   "kingdom",
+   "commonwealth",
+   "agnatic"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 317,
+  "words": [
+   "ululation",
+   "weddings",
+   "attan",
+   "dance",
+   "celebratory",
+   "celebrations",
+   "ululations",
+   "kel",
+   "practiced",
+   "performed"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 318,
+  "words": [
+   "cuca",
+   "cambridge",
+   "conservative",
+   "cusu",
+   "cucas",
+   "delingpole",
+   "association",
+   "invite",
+   "chairman",
+   "scan"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 319,
+  "words": [
+   "fujairah",
+   "emirate",
+   "sheikh",
+   "sharjah",
+   "al",
+   "emirates",
+   "uae",
+   "emirati",
+   "dubai",
+   "sharqiyin"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 320,
+  "words": [
+   "sheena",
+   "sheenas",
+   "album",
+   "ringo",
+   "jihen",
+   "tokyo",
+   "kalk",
+   "junpei",
+   "kuri",
+   "samen"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 321,
+  "words": [
+   "sanskrit",
+   "rashtriya",
+   "institutes",
+   "pradesh",
+   "india",
+   "universities",
+   "language",
+   "samskrita",
+   "maharishi",
+   "bharati"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 322,
+  "words": [
+   "armin",
+   "pejuang",
+   "malaysia",
+   "tanahair",
+   "g13",
+   "parti",
+   "tun",
+   "mahathir",
+   "kelantan",
+   "bumiputera"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 323,
+  "words": [
+   "biaggi",
+   "honda",
+   "motogp",
+   "rossi",
+   "cc",
+   "superbike",
+   "prix",
+   "biaggis",
+   "championship",
+   "aprilia"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 324,
+  "words": [
+   "tax",
+   "church",
+   "taxes",
+   "religious",
+   "pay",
+   "taxpayers",
+   "income",
+   "checkbox",
+   "taxpayer",
+   "canton"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 325,
+  "words": [
+   "fluid",
+   "discharge",
+   "fluids",
+   "viscosity",
+   "equations",
+   "flow",
+   "mechanics",
+   "viscous",
+   "velocity",
+   "stream"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 326,
+  "words": [
+   "vrons",
+   "nikk",
+   "vron",
+   "damien",
+   "nikko",
+   "japan",
+   "search",
+   "disappearance",
+   "plausible",
+   "hypothesis"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 327,
+  "words": [
+   "sill",
+   "seminary",
+   "sills",
+   "rockford",
+   "peck",
+   "congregational",
+   "cary",
+   "archdiocese",
+   "principal",
+   "anna"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 328,
+  "words": [
+   "genshin",
+   "soundtrack",
+   "chen",
+   "liyue",
+   "inazuma",
+   "hoyomix",
+   "impact",
+   "orchestra",
+   "mondstadt",
+   "music"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 329,
+  "words": [
+   "naumburg",
+   "saale",
+   "saaleunstrut",
+   "neuenburg",
+   "unstrut",
+   "castle",
+   "pforta",
+   "monastery",
+   "cistercian",
+   "frankish"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 330,
+  "words": [
+   "zedekiah",
+   "mormon",
+   "disciples",
+   "joshua",
+   "zedekiahs",
+   "book",
+   "nephites",
+   "nephite",
+   "verses",
+   "jesus"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 331,
+  "words": [
+   "qiupalong",
+   "holotype",
+   "bones",
+   "colleagues",
+   "ornithomimosaur",
+   "ornithomimids",
+   "cmn",
+   "taowu",
+   "sabertoothed",
+   "tibia"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 332,
+  "words": [
+   "bois",
+   "ramble",
+   "football",
+   "rubenstein",
+   "dorktown",
+   "documentary",
+   "youtube",
+   "podcast",
+   "sports",
+   "randle"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 333,
+  "words": [
+   "paatelainen",
+   "heath",
+   "hibs",
+   "club",
+   "finnish",
+   "everton",
+   "finland",
+   "league",
+   "manager",
+   "cup"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 334,
+  "words": [
+   "moldova",
+   "eu",
+   "european",
+   "moldovas",
+   "moldovan",
+   "integration",
+   "accession",
+   "union",
+   "gagauzia",
+   "proeuropean"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 335,
+  "words": [
+   "tippet",
+   "patte",
+   "cross",
+   "worn",
+   "scarf",
+   "arms",
+   "crowns",
+   "wear",
+   "alise",
+   "coat"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 336,
+  "words": [
+   "minakhan",
+   "cd",
+   "block",
+   "numbered",
+   "parganas",
+   "decadal",
+   "201011",
+   "population",
+   "villages",
+   "formed"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 337,
+  "words": [
+   "gilliam",
+   "dodgers",
+   "gilliams",
+   "base",
+   "batting",
+   "negro",
+   "league",
+   "bases",
+   "games",
+   "yankees"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 338,
+  "words": [
+   "sheaf",
+   "projective",
+   "graded",
+   "proj",
+   "quasicoherent",
+   "scheme",
+   "algebras",
+   "affine",
+   "ring",
+   "module"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 339,
+  "words": [
+   "dunedin",
+   "suburb",
+   "otago",
+   "dunedins",
+   "hill",
+   "suburbs",
+   "leith",
+   "clair",
+   "citys",
+   "valley"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 340,
+  "words": [
+   "mario",
+   "pablo",
+   "beatrice",
+   "scene",
+   "donna",
+   "rosa",
+   "pablos",
+   "cosimo",
+   "metaphors",
+   "sings"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 341,
+  "words": [
+   "airport",
+   "sifok",
+   "airports",
+   "nearest",
+   "closest",
+   "flights",
+   "commercial",
+   "scheduled",
+   "hub",
+   "balatonszplak"
+  ],
+  "size": 48
+ },
+ {
+  "topic_id": 342,
+  "words": [
+   "soundtrack",
+   "pasek",
+   "composed",
+   "released",
+   "songs",
+   "films",
+   "soundtracks",
+   "spirited",
+   "toonami",
+   "vidyasagar"
+  ],
+  "size": 62
+ },
+ {
+  "topic_id": 343,
+  "words": [
+   "coinage",
+   "stone",
+   "zealand",
+   "pound",
+   "weights",
+   "coin",
+   "mint",
+   "silver",
+   "pounds",
+   "sixpence"
+  ],
+  "size": 42
+ },
+ {
+  "topic_id": 344,
+  "words": [
+   "bartholomew",
+   "ecumenical",
+   "patriarch",
+   "patriarchate",
+   "pope",
+   "orthodox",
+   "demetrios",
+   "constantinople",
+   "patriarchal",
+   "hatzis"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 345,
+  "words": [
+   "aruj",
+   "santarm",
+   "barbarossa",
+   "tlemcen",
+   "abu",
+   "algiers",
+   "yusuf",
+   "spaniards",
+   "tagus",
+   "levents"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 346,
+  "words": [
+   "demonstrating",
+   "wales",
+   "cultural",
+   "characteristics",
+   "natural",
+   "place",
+   "placesenvironments",
+   "important",
+   "principal",
+   "achievement"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 347,
+  "words": [
+   "ghana",
+   "african",
+   "nkrumah",
+   "mahama",
+   "ghanas",
+   "cervical",
+   "hiv",
+   "ghanaian",
+   "americans",
+   "gambaga"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 348,
+  "words": [
+   "superman",
+   "metallo",
+   "corben",
+   "kryptonite",
+   "lois",
+   "metalo",
+   "luthor",
+   "lane",
+   "brainiac",
+   "lex"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 349,
+  "words": [
+   "ringette",
+   "canada",
+   "championships",
+   "junior",
+   "rio",
+   "qualified",
+   "team",
+   "wrc",
+   "jacks",
+   "brazil"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 350,
+  "words": [
+   "ot",
+   "scientology",
+   "levels",
+   "scientologists",
+   "hubbard",
+   "viii",
+   "wikileaks",
+   "thetan",
+   "documents",
+   "soloaudited"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 351,
+  "words": [
+   "shanghai",
+   "slough",
+   "race",
+   "dolphin",
+   "greyhound",
+   "clapton",
+   "racecourse",
+   "club",
+   "scurry",
+   "racing"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 352,
+  "words": [
+   "etowah",
+   "ironton",
+   "iron",
+   "railroad",
+   "post",
+   "ellenton",
+   "burlington",
+   "town",
+   "hepler",
+   "alleghany"
+  ],
+  "size": 114
+ },
+ {
+  "topic_id": 353,
+  "words": [
+   "abd",
+   "ibn",
+   "almalik",
+   "musab",
+   "musabs",
+   "umayyad",
+   "iraq",
+   "hasan",
+   "maskin",
+   "basra"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 354,
+  "words": [
+   "mcqueen",
+   "poupe",
+   "mcqueens",
+   "fashion",
+   "runway",
+   "springsummer",
+   "bellmer",
+   "la",
+   "models",
+   "dresses"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 355,
+  "words": [
+   "deer",
+   "mule",
+   "diets",
+   "fawns",
+   "whitetailed",
+   "populations",
+   "migrate",
+   "fat",
+   "habitat",
+   "deers"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 356,
+  "words": [
+   "mazumdar",
+   "nirode",
+   "calcutta",
+   "niruda",
+   "abanindranath",
+   "paintings",
+   "subho",
+   "paris",
+   "bengal",
+   "art"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 357,
+  "words": [
+   "jones",
+   "cleveland",
+   "payday",
+   "jacobs",
+   "hardwick",
+   "corporation",
+   "pangle",
+   "wrestling",
+   "check",
+   "tennessee"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 358,
+  "words": [
+   "svetov",
+   "rally",
+   "libertarianism",
+   "lpr",
+   "russian",
+   "libertarian",
+   "russia",
+   "telegram",
+   "navalny",
+   "moscow"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 359,
+  "words": [
+   "bolton",
+   "boltons",
+   "preseason",
+   "scored",
+   "minutes",
+   "goal",
+   "liam",
+   "davies",
+   "scoring",
+   "craig"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 360,
+  "words": [
+   "peugeot",
+   "908",
+   "mans",
+   "audi",
+   "le",
+   "908s",
+   "oreca",
+   "peugeots",
+   "race",
+   "car"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 361,
+  "words": [
+   "prisoners",
+   "chongori",
+   "african",
+   "vietnam",
+   "torture",
+   "black",
+   "troops",
+   "veterans",
+   "kpg",
+   "soldiers"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 362,
+  "words": [
+   "maciel",
+   "maciels",
+   "legion",
+   "vatican",
+   "christ",
+   "regnum",
+   "garza",
+   "christi",
+   "pope",
+   "ratzinger"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 363,
+  "words": [
+   "libra",
+   "facebook",
+   "diem",
+   "cryptocurrency",
+   "regulators",
+   "association",
+   "currency",
+   "monetary",
+   "2019",
+   "blockchain"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 364,
+  "words": [
+   "shrine",
+   "shriners",
+   "milwaukee",
+   "temple",
+   "supervisors",
+   "fleming",
+   "hospitals",
+   "temples",
+   "circus",
+   "children"
+  ],
+  "size": 54
+ },
+ {
+  "topic_id": 365,
+  "words": [
+   "agents",
+   "crown",
+   "programme",
+   "nepal",
+   "health",
+   "millbank",
+   "cuckney",
+   "pfm",
+   "ntds",
+   "ascend"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 366,
+  "words": [
+   "bashar",
+   "revolution",
+   "cartoons",
+   "protestors",
+   "art",
+   "syrian",
+   "protests",
+   "uprisings",
+   "political",
+   "graffiti"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 367,
+  "words": [
+   "jiaozi",
+   "momo",
+   "guotie",
+   "dumplings",
+   "wrapper",
+   "sauce",
+   "wrappers",
+   "dumpling",
+   "wonton",
+   "panfried"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 368,
+  "words": [
+   "germania",
+   "roman",
+   "magna",
+   "rhine",
+   "germani",
+   "ad",
+   "romans",
+   "germanic",
+   "gaul",
+   "tacitus"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 369,
+  "words": [
+   "streamer",
+   "battalion",
+   "amphibian",
+   "medal",
+   "3rd",
+   "citation",
+   "unit",
+   "assault",
+   "meritorious",
+   "commendation"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 370,
+  "words": [
+   "analysis",
+   "design",
+   "antenna",
+   "mesh",
+   "physicsbased",
+   "structural",
+   "dod",
+   "multidisciplinary",
+   "attribution",
+   "modeling"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 371,
+  "words": [
+   "phiri",
+   "zambia",
+   "faz",
+   "simba",
+   "cosafa",
+   "zambian",
+   "tana",
+   "coach",
+   "arrows",
+   "benin"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 372,
+  "words": [
+   "cfree",
+   "configuration",
+   "path",
+   "robot",
+   "space",
+   "grid",
+   "algorithms",
+   "planner",
+   "gridbased",
+   "planners"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 373,
+  "words": [
+   "karatsev",
+   "seed",
+   "doubles",
+   "atp",
+   "open",
+   "slam",
+   "round",
+   "compatriot",
+   "qualifier",
+   "seeded"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 374,
+  "words": [
+   "innis",
+   "fur",
+   "beaver",
+   "trade",
+   "furs",
+   "traders",
+   "writes",
+   "staples",
+   "staple",
+   "european"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 375,
+  "words": [
+   "laoye",
+   "lagos",
+   "nigeria",
+   "nigerian",
+   "awards",
+   "gospel",
+   "artiste",
+   "laoyes",
+   "physically",
+   "female"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 376,
+  "words": [
+   "whitman",
+   "cayuse",
+   "walla",
+   "waiilatpu",
+   "missionaries",
+   "spalding",
+   "massacre",
+   "mission",
+   "nez",
+   "percs"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 377,
+  "words": [
+   "erfurt",
+   "lorraine",
+   "troops",
+   "saxeweimar",
+   "breisach",
+   "fortress",
+   "weimar",
+   "marshal",
+   "thann",
+   "hohenlohe"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 378,
+  "words": [
+   "furmint",
+   "grape",
+   "wines",
+   "wine",
+   "burgundy",
+   "beaujolais",
+   "tokaji",
+   "tokaj",
+   "moslavac",
+   "varieties"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 379,
+  "words": [
+   "monster",
+   "florence",
+   "pacciani",
+   "murders",
+   "bevilacqua",
+   "amicone",
+   "mele",
+   "killer",
+   "murder",
+   "spezi"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 380,
+  "words": [
+   "prez",
+   "madrid",
+   "real",
+   "prezs",
+   "champions",
+   "clubs",
+   "zidane",
+   "mourinho",
+   "liga",
+   "league"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 381,
+  "words": [
+   "disick",
+   "kardashian",
+   "binzer",
+   "kourtney",
+   "sober",
+   "rehab",
+   "drew",
+   "khloe",
+   "kim",
+   "kardashians"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 382,
+  "words": [
+   "khalji",
+   "alauddin",
+   "delhi",
+   "sultanate",
+   "jalaluddin",
+   "khaljis",
+   "dynasty",
+   "turkic",
+   "malik",
+   "alauddins"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 383,
+  "words": [
+   "mgi",
+   "mgis",
+   "estonia",
+   "tartu",
+   "estonian",
+   "paris",
+   "paintings",
+   "landscapes",
+   "norway",
+   "triik"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 384,
+  "words": [
+   "philippines",
+   "president",
+   "vice",
+   "mindanao",
+   "congress",
+   "cabinet",
+   "bangsamoro",
+   "senate",
+   "executive",
+   "roces"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 385,
+  "words": [
+   "skate",
+   "points",
+   "skating",
+   "jian",
+   "pang",
+   "medal",
+   "zhao",
+   "shen",
+   "tong",
+   "ahead"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 386,
+  "words": [
+   "air",
+   "tubes",
+   "knives",
+   "tube",
+   "diameter",
+   "coils",
+   "knife",
+   "refrigerant",
+   "compressed",
+   "copper"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 387,
+  "words": [
+   "campus",
+   "nottingham",
+   "laboratories",
+   "bonington",
+   "sutton",
+   "library",
+   "biosciences",
+   "university",
+   "building",
+   "rooms"
+  ],
+  "size": 84
+ },
+ {
+  "topic_id": 388,
+  "words": [
+   "blank",
+   "kelly",
+   "knox",
+   "wwe",
+   "raw",
+   "layla",
+   "wrestling",
+   "payperview",
+   "ecw",
+   "maryse"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 389,
+  "words": [
+   "levoamphetamine",
+   "amphetamine",
+   "fda",
+   "dextroamphetamine",
+   "amarin",
+   "cardiovascular",
+   "ethyl",
+   "selegiline",
+   "levomethamphetamine",
+   "racemic"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 390,
+  "words": [
+   "agrippa",
+   "octavian",
+   "bc",
+   "augustus",
+   "agrippas",
+   "antipater",
+   "caesar",
+   "antony",
+   "rome",
+   "octavians"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 391,
+  "words": [
+   "chicks",
+   "remiges",
+   "normalfeathering",
+   "onedayold",
+   "feather",
+   "retarded",
+   "delayedfeathering",
+   "sex",
+   "rectrices",
+   "coverlets"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 392,
+  "words": [
+   "ibom",
+   "akwa",
+   "ibibio",
+   "butembo",
+   "kivu",
+   "annang",
+   "bukavu",
+   "protectorate",
+   "state",
+   "nigeria"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 393,
+  "words": [
+   "baruch",
+   "hydrotherapy",
+   "baths",
+   "obici",
+   "bath",
+   "carolina",
+   "bathhouse",
+   "simon",
+   "medical",
+   "amedeo"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 394,
+  "words": [
+   "window",
+   "2d",
+   "1d",
+   "transform",
+   "fourier",
+   "function",
+   "frequency",
+   "hankel",
+   "response",
+   "tseng"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 395,
+  "words": [
+   "clicks",
+   "gui",
+   "amkoe",
+   "hoan",
+   "naqriaxe",
+   "vowels",
+   "consonants",
+   "dialect",
+   "gerlach",
+   "taa"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 396,
+  "words": [
+   "iba",
+   "colour",
+   "israeli",
+   "channel",
+   "broadcasting",
+   "broadcasts",
+   "television",
+   "tv",
+   "transmissions",
+   "channels"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 397,
+  "words": [
+   "heilmann",
+   "birds",
+   "reptiles",
+   "archaeopteryx",
+   "bird",
+   "reptilian",
+   "dinosaurs",
+   "feathers",
+   "heilmanns",
+   "tetrapteryx"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 398,
+  "words": [
+   "kang",
+   "lim",
+   "cha",
+   "heo",
+   "aejung",
+   "drama",
+   "dramas",
+   "danshim",
+   "segye",
+   "dokko"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 399,
+  "words": [
+   "wilmore",
+   "colbert",
+   "nightly",
+   "warmbier",
+   "panel",
+   "daily",
+   "nye",
+   "larry",
+   "letterman",
+   "host"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 400,
+  "words": [
+   "unicode",
+   "encoded",
+   "characters",
+   "stenotype",
+   "compatibility",
+   "acute",
+   "letters",
+   "accent",
+   "greek",
+   "contrasting"
+  ],
+  "size": 51
+ },
+ {
+  "topic_id": 401,
+  "words": [
+   "prey",
+   "ambush",
+   "predators",
+   "biserialis",
+   "shells",
+   "intertidal",
+   "spiders",
+   "snails",
+   "crabs",
+   "predator"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 402,
+  "words": [
+   "menifee",
+   "riverside",
+   "elsinore",
+   "temecula",
+   "sun",
+   "paramedic",
+   "murrieta",
+   "library",
+   "city",
+   "hemet"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 403,
+  "words": [
+   "yemaek",
+   "goguryeo",
+   "maek",
+   "kingdoms",
+   "ye",
+   "chosn",
+   "buyeo",
+   "samhan",
+   "protojaponic",
+   "protokoreanic"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 404,
+  "words": [
+   "tins",
+   "biscuit",
+   "lammes",
+   "tin",
+   "biscuits",
+   "lto",
+   "lamme",
+   "candies",
+   "pecans",
+   "pralines"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 405,
+  "words": [
+   "shelters",
+   "shelter",
+   "brisbane",
+   "raid",
+   "slab",
+   "concrete",
+   "blast",
+   "brick",
+   "roof",
+   "walls"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 406,
+  "words": [
+   "japanese",
+   "japan",
+   "kamikaze",
+   "1945",
+   "surrender",
+   "emperor",
+   "1942",
+   "americans",
+   "okinawa",
+   "tokyo"
+  ],
+  "size": 55
+ },
+ {
+  "topic_id": 407,
+  "words": [
+   "cochlea",
+   "duct",
+   "hair",
+   "membrane",
+   "cochlear",
+   "cells",
+   "vibrations",
+   "basilar",
+   "coiled",
+   "endolymph"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 408,
+  "words": [
+   "eu",
+   "cyprus",
+   "enlargement",
+   "accession",
+   "poland",
+   "restrictions",
+   "2004",
+   "republic",
+   "malta",
+   "membership"
+  ],
+  "size": 43
+ },
+ {
+  "topic_id": 409,
+  "words": [
+   "novel",
+   "book",
+   "hamann",
+   "anthropology",
+   "publishers",
+   "specsavers",
+   "spiegel",
+   "eveline",
+   "calder",
+   "rendered"
+  ],
+  "size": 77
+ },
+ {
+  "topic_id": 410,
+  "words": [
+   "dittus",
+   "wpj",
+   "toque",
+   "macaques",
+   "ecology",
+   "macaca",
+   "polonnaruwa",
+   "sinica",
+   "primate",
+   "primates"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 411,
+  "words": [
+   "clause",
+   "religious",
+   "court",
+   "exercise",
+   "supreme",
+   "religion",
+   "amendment",
+   "free",
+   "compelling",
+   "lau"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 412,
+  "words": [
+   "contextuality",
+   "quantum",
+   "noncontextual",
+   "contextual",
+   "nonlocality",
+   "contexts",
+   "measurement",
+   "variables",
+   "random",
+   "theorem"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 413,
+  "words": [
+   "transmilenio",
+   "buses",
+   "bogot",
+   "overcrowding",
+   "bus",
+   "colombian",
+   "phase",
+   "stations",
+   "avenida",
+   "passengers"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 414,
+  "words": [
+   "premium",
+   "processing",
+   "uscis",
+   "petitions",
+   "i140",
+   "i129",
+   "h1b",
+   "requests",
+   "h2b",
+   "expedite"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 415,
+  "words": [
+   "ruskin",
+   "fearsome",
+   "critters",
+   "ruskins",
+   "rose",
+   "smoky",
+   "praeterita",
+   "woodcock",
+   "critter",
+   "touche"
+  ],
+  "size": 50
+ },
+ {
+  "topic_id": 416,
+  "words": [
+   "johnson",
+   "skipworth",
+   "mls",
+   "sanfl",
+   "heerenveen",
+   "goal",
+   "concacaf",
+   "superdraft",
+   "woodvillewest",
+   "soccer"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 417,
+  "words": [
+   "seuss",
+   "koch",
+   "speedway",
+   "racing",
+   "motorsports",
+   "nascar",
+   "standings",
+   "ride",
+   "xfinity",
+   "leaffilter"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 418,
+  "words": [
+   "schultz",
+   "makarov",
+   "von",
+   "yermak",
+   "squadron",
+   "vityaz",
+   "makarovs",
+   "vasiliev",
+   "mikhail",
+   "kronstadt"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 419,
+  "words": [
+   "editions",
+   "edition",
+   "print",
+   "prints",
+   "copies",
+   "limitededition",
+   "paperback",
+   "limited",
+   "printed",
+   "hardback"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 420,
+  "words": [
+   "architects",
+   "register",
+   "consultants",
+   "professional",
+   "registration",
+   "oshcr",
+   "iosh",
+   "arb",
+   "qualifications",
+   "conduct"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 421,
+  "words": [
+   "republican",
+   "presidential",
+   "votes",
+   "delegates",
+   "vote",
+   "kerry",
+   "county",
+   "ballots",
+   "voted",
+   "illinois"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 422,
+  "words": [
+   "sahib",
+   "giray",
+   "kazan",
+   "crimea",
+   "devlet",
+   "sahibs",
+   "saadet",
+   "emin",
+   "kalga",
+   "mehmed"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 423,
+  "words": [
+   "bali",
+   "muliawan",
+   "candidate",
+   "kpu",
+   "gubernatorial",
+   "pair",
+   "giri",
+   "agus",
+   "prasta",
+   "nyoman"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 424,
+  "words": [
+   "cabella",
+   "newcastle",
+   "marseille",
+   "ajaccio",
+   "cabellas",
+   "montpellier",
+   "ligue",
+   "krasnodar",
+   "club",
+   "fc"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 425,
+  "words": [
+   "wimbledon",
+   "wimbledons",
+   "selhurst",
+   "club",
+   "plough",
+   "league",
+   "clubs",
+   "fa",
+   "keynes",
+   "football"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 426,
+  "words": [
+   "owl",
+   "submarine",
+   "sea",
+   "exercises",
+   "patrol",
+   "overhaul",
+   "fleet",
+   "antisubmarine",
+   "caribbean",
+   "shipyard"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 427,
+  "words": [
+   "airservices",
+   "controllers",
+   "aviation",
+   "airspace",
+   "traffic",
+   "air",
+   "australia",
+   "flight",
+   "navigation",
+   "atc"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 428,
+  "words": [
+   "kekovich",
+   "carlton",
+   "fullforward",
+   "goals",
+   "carltons",
+   "myrtleford",
+   "melbourne",
+   "vfl",
+   "clearance",
+   "jesaulenko"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 429,
+  "words": [
+   "gramm",
+   "foreigner",
+   "sheep",
+   "jones",
+   "band",
+   "tumor",
+   "juke",
+   "grammatico",
+   "lou",
+   "album"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 430,
+  "words": [
+   "london",
+   "relegated",
+   "south",
+   "counties",
+   "regional",
+   "departing",
+   "promoted",
+   "promotion",
+   "tier",
+   "medway"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 431,
+  "words": [
+   "newberry",
+   "ford",
+   "senate",
+   "republican",
+   "campaign",
+   "recount",
+   "newberrys",
+   "addicks",
+   "pont",
+   "senator"
+  ],
+  "size": 39
+ },
+ {
+  "topic_id": 432,
+  "words": [
+   "chernyaevsky",
+   "azerbaijani",
+   "textbook",
+   "mareze",
+   "osipovich",
+   "chernyaevski",
+   "gori",
+   "seminary",
+   "teaching",
+   "schools"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 433,
+  "words": [
+   "mussel",
+   "algal",
+   "harmful",
+   "hypoxia",
+   "watch",
+   "blooms",
+   "bloom",
+   "noaa",
+   "monitoring",
+   "freshwater"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 434,
+  "words": [
+   "sardines",
+   "sardine",
+   "canned",
+   "fish",
+   "canning",
+   "grilled",
+   "fatty",
+   "garlic",
+   "olive",
+   "acids"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 435,
+  "words": [
+   "criss",
+   "glee",
+   "starkid",
+   "potter",
+   "blaine",
+   "billboard",
+   "conservatory",
+   "theater",
+   "chart",
+   "ep"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 436,
+  "words": [
+   "smithmarsette",
+   "waived",
+   "barrett",
+   "roster",
+   "squad",
+   "resigned",
+   "signed",
+   "practice",
+   "49ers",
+   "panthers"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 437,
+  "words": [
+   "arunagirinathar",
+   "nath",
+   "tiruppugazh",
+   "guru",
+   "renunciation",
+   "pillai",
+   "literature",
+   "goraksha",
+   "bijoy",
+   "murugan"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 438,
+  "words": [
+   "singh",
+   "deaf",
+   "chef",
+   "chefs",
+   "garthwaite",
+   "culinary",
+   "restaurant",
+   "bsl",
+   "punk",
+   "scottish"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 439,
+  "words": [
+   "rpon",
+   "pkd",
+   "ophthalmoplegia",
+   "nerve",
+   "migraine",
+   "headache",
+   "drugs",
+   "ocular",
+   "neuropathy",
+   "attacks"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 440,
+  "words": [
+   "cobb",
+   "stump",
+   "cobbs",
+   "elliott",
+   "stumps",
+   "ty",
+   "maxwell",
+   "cooperstown",
+   "sportswriter",
+   "dallas"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 441,
+  "words": [
+   "arapaima",
+   "fish",
+   "fishing",
+   "amazon",
+   "breathe",
+   "nakhon",
+   "pathom",
+   "layer",
+   "lakes",
+   "oxygen"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 442,
+  "words": [
+   "poland",
+   "jacek",
+   "mariusz",
+   "beenhakker",
+   "smolarek",
+   "euzebiusz",
+   "lewandowski",
+   "krzynwek",
+   "croatia",
+   "austria"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 443,
+  "words": [
+   "zagorakis",
+   "paok",
+   "aek",
+   "vryzas",
+   "bologna",
+   "greeces",
+   "zisis",
+   "clubs",
+   "mep",
+   "greece"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 444,
+  "words": [
+   "prayer",
+   "1549",
+   "1552",
+   "priest",
+   "communion",
+   "book",
+   "altars",
+   "cranmer",
+   "bcp",
+   "prayed"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 445,
+  "words": [
+   "fearne",
+   "malta",
+   "valletta",
+   "medicines",
+   "health",
+   "prices",
+   "shriners",
+   "mcgonigal",
+   "bracewell",
+   "semb"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 446,
+  "words": [
+   "butters",
+   "breakfast",
+   "radio",
+   "wes",
+   "bbc",
+   "galaxy",
+   "kenneth",
+   "fm",
+   "presenter",
+   "drivetime"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 447,
+  "words": [
+   "norton",
+   "cumia",
+   "bowman",
+   "siriusxm",
+   "philbin",
+   "comedy",
+   "opie",
+   "mask",
+   "abie",
+   "niro"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 448,
+  "words": [
+   "mathews",
+   "virginia",
+   "state",
+   "wheeling",
+   "charleston",
+   "postwar",
+   "west",
+   "militia",
+   "greenbrier",
+   "strikes"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 449,
+  "words": [
+   "labine",
+   "pitched",
+   "dodgers",
+   "saves",
+   "era",
+   "nl",
+   "games",
+   "pitching",
+   "pitcher",
+   "relief"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 450,
+  "words": [
+   "municipality",
+   "saxeten",
+   "sector",
+   "niederstocken",
+   "workers",
+   "commuted",
+   "employed",
+   "population",
+   "chf",
+   "businesses"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 451,
+  "words": [
+   "nowotny",
+   "nowotnys",
+   "victories",
+   "jg",
+   "262",
+   "knights",
+   "1943",
+   "54",
+   "schnrrer",
+   "aerial"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 452,
+  "words": [
+   "bellevue",
+   "asset",
+   "chf",
+   "management",
+   "assets",
+   "equity",
+   "group",
+   "investment",
+   "obesity",
+   "bisang"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 453,
+  "words": [
+   "almarri",
+   "qatar",
+   "humayqani",
+   "benabderrahmane",
+   "aqap",
+   "samikh",
+   "blockade",
+   "qatars",
+   "ilo",
+   "qatari"
+  ],
+  "size": 53
+ },
+ {
+  "topic_id": 454,
+  "words": [
+   "lcd",
+   "soundsystem",
+   "murphy",
+   "whang",
+   "dfa",
+   "wareheim",
+   "album",
+   "soundsystems",
+   "rapture",
+   "brooklyn"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 455,
+  "words": [
+   "blair",
+   "nrl",
+   "kiwis",
+   "prop",
+   "broncos",
+   "matches",
+   "zealand",
+   "loss",
+   "try",
+   "tigers"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 456,
+  "words": [
+   "lorak",
+   "ukraine",
+   "chernivtsi",
+   "loraks",
+   "ani",
+   "ukrainian",
+   "kirkorov",
+   "falyosa",
+   "shady",
+   "philipp"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 457,
+  "words": [
+   "bishop",
+   "museum",
+   "hawaiian",
+   "hawai",
+   "hawaii",
+   "pauahi",
+   "kamehameha",
+   "entomology",
+   "pacific",
+   "hall"
+  ],
+  "size": 36
+ },
+ {
+  "topic_id": 458,
+  "words": [
+   "cavendish",
+   "ships",
+   "1587",
+   "spanish",
+   "desire",
+   "cavendishs",
+   "ana",
+   "galleon",
+   "santa",
+   "supplies"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 459,
+  "words": [
+   "brunei",
+   "malay",
+   "kedayan",
+   "english",
+   "spoken",
+   "dusun",
+   "tutong",
+   "minority",
+   "indonesian",
+   "pronunciation"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 460,
+  "words": [
+   "grandi",
+   "pedranzini",
+   "cadorna",
+   "salandra",
+   "bormio",
+   "stelvio",
+   "austrians",
+   "valtellina",
+   "army",
+   "porro"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 461,
+  "words": [
+   "garshom",
+   "mla",
+   "govt",
+   "karnataka",
+   "nigli",
+   "sri",
+   "awards",
+   "mr",
+   "ivan",
+   "jaijo"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 462,
+  "words": [
+   "rapper",
+   "hop",
+   "dj",
+   "album",
+   "hip",
+   "track",
+   "djproducer",
+   "appeared",
+   "sminke",
+   "featured"
+  ],
+  "size": 41
+ },
+ {
+  "topic_id": 463,
+  "words": [
+   "gelfand",
+   "chess",
+   "shared",
+   "fide",
+   "gelfands",
+   "anand",
+   "tournament",
+   "candidates",
+   "championship",
+   "place"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 464,
+  "words": [
+   "milk",
+   "immune",
+   "infants",
+   "human",
+   "infant",
+   "lactoferrin",
+   "breast",
+   "cytokines",
+   "menstruation",
+   "menarche"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 465,
+  "words": [
+   "kyp",
+   "kym",
+   "crows",
+   "crow",
+   "flock",
+   "katakata",
+   "kryk",
+   "kuper",
+   "erkala",
+   "urkana"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 466,
+  "words": [
+   "sales",
+   "engineers",
+   "engineer",
+   "customers",
+   "engineering",
+   "customer",
+   "technical",
+   "solutions",
+   "products",
+   "product"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 467,
+  "words": [
+   "kantor",
+   "wolpe",
+   "goldreich",
+   "mandela",
+   "rivonia",
+   "joffe",
+   "bernstein",
+   "accused",
+   "moolla",
+   "hepple"
+  ],
+  "size": 32
+ },
+ {
+  "topic_id": 468,
+  "words": [
+   "frentzen",
+   "schumacher",
+   "formula",
+   "hkkinen",
+   "opel",
+   "driver",
+   "wendlinger",
+   "sauber",
+   "points",
+   "race"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 469,
+  "words": [
+   "rhizosphere",
+   "plant",
+   "soil",
+   "root",
+   "roots",
+   "nitrogen",
+   "exudates",
+   "plants",
+   "interactions",
+   "species"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 470,
+  "words": [
+   "frederik",
+   "copenhagen",
+   "frederiks",
+   "denmark",
+   "palace",
+   "king",
+   "prince",
+   "crown",
+   "ingrid",
+   "roskilde"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 471,
+  "words": [
+   "packages",
+   "repository",
+   "linux",
+   "astra",
+   "software",
+   "repositories",
+   "rusbitech",
+   "extended",
+   "russian",
+   "x8664"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 472,
+  "words": [
+   "mayor",
+   "mayoral",
+   "election",
+   "incumbent",
+   "savage",
+   "elected",
+   "estrada",
+   "reelected",
+   "votes",
+   "streatch"
+  ],
+  "size": 70
+ },
+ {
+  "topic_id": 473,
+  "words": [
+   "collins",
+   "kentucky",
+   "collinss",
+   "toyota",
+   "governor",
+   "tax",
+   "package",
+   "state",
+   "legislators",
+   "session"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 474,
+  "words": [
+   "almuqrin",
+   "saudi",
+   "pbs",
+   "almuqrins",
+   "arabia",
+   "riyadh",
+   "alqaeda",
+   "jeddah",
+   "khalid",
+   "almalaz"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 475,
+  "words": [
+   "estimator",
+   "jamesstein",
+   "shrinkage",
+   "positivepart",
+   "mse",
+   "inadmissible",
+   "squares",
+   "squared",
+   "maximumlikelihood",
+   "steins"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 476,
+  "words": [
+   "xuxa",
+   "vira",
+   "planeta",
+   "brilha",
+   "dia",
+   "profecias",
+   "requebra",
+   "1999",
+   "mundo",
+   "um"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 477,
+  "words": [
+   "melnik",
+   "kachura",
+   "sand",
+   "melniks",
+   "nachman",
+   "cough",
+   "testified",
+   "fruchter",
+   "kachuras",
+   "respiratory"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 478,
+  "words": [
+   "remick",
+   "colleran",
+   "gowans",
+   "remicks",
+   "gobetweens",
+   "lemmon",
+   "1980",
+   "miniseries",
+   "emmy",
+   "1979"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 479,
+  "words": [
+   "eucharist",
+   "hieronymite",
+   "communion",
+   "sacraments",
+   "incapable",
+   "believe",
+   "sacrament",
+   "apostolic",
+   "ecclesial",
+   "holy"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 480,
+  "words": [
+   "tannahill",
+   "songs",
+   "nairne",
+   "paisley",
+   "jacobite",
+   "scottish",
+   "burns",
+   "purdie",
+   "nairnes",
+   "braes"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 481,
+  "words": [
+   "texas",
+   "elected",
+   "legislature",
+   "women",
+   "woman",
+   "senate",
+   "supreme",
+   "zaffirini",
+   "court",
+   "female"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 482,
+  "words": [
+   "landry",
+   "receptions",
+   "yards",
+   "touchdowns",
+   "dolphins",
+   "nfl",
+   "receiving",
+   "touchdown",
+   "browns",
+   "landrys"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 483,
+  "words": [
+   "siges",
+   "municipal",
+   "communes",
+   "karikal",
+   "french",
+   "pondichry",
+   "commune",
+   "council",
+   "mayors",
+   "oberbrgermeister"
+  ],
+  "size": 38
+ },
+ {
+  "topic_id": 484,
+  "words": [
+   "cincinnati",
+   "diocese",
+   "pius",
+   "pope",
+   "purcell",
+   "leibold",
+   "fenwick",
+   "archbishop",
+   "catholic",
+   "archdiocese"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 485,
+  "words": [
+   "ehrhoff",
+   "canucks",
+   "sharks",
+   "nhl",
+   "games",
+   "sabres",
+   "krefeld",
+   "germany",
+   "defencemen",
+   "defenceman"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 486,
+  "words": [
+   "villar",
+   "duterte",
+   "villars",
+   "pias",
+   "dpwh",
+   "cynthia",
+   "aguilar",
+   "las",
+   "highways",
+   "drilon"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 487,
+  "words": [
+   "fly",
+   "trout",
+   "flies",
+   "drift",
+   "fishing",
+   "dry",
+   "fish",
+   "lures",
+   "angler",
+   "downstream"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 488,
+  "words": [
+   "studs",
+   "rotational",
+   "eventing",
+   "shoe",
+   "stud",
+   "horse",
+   "falls",
+   "horses",
+   "rider",
+   "caulkins"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 489,
+  "words": [
+   "queries",
+   "conjunctive",
+   "query",
+   "relational",
+   "complexity",
+   "database",
+   "variables",
+   "containment",
+   "datalog",
+   "problem"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 490,
+  "words": [
+   "stratford",
+   "waterloo",
+   "accelerator",
+   "digital",
+   "interaction",
+   "campus",
+   "mdei",
+   "university",
+   "design",
+   "centre"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 491,
+  "words": [
+   "estero",
+   "santiago",
+   "del",
+   "urbn",
+   "tucumn",
+   "province",
+   "gerardo",
+   "argentina",
+   "hondo",
+   "ro"
+  ],
+  "size": 30
+ },
+ {
+  "topic_id": 492,
+  "words": [
+   "assyrian",
+   "dawronoye",
+   "assyrians",
+   "syriac",
+   "kurdish",
+   "syria",
+   "bethnahrin",
+   "dbethnahrin",
+   "pyd",
+   "homeland"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 493,
+  "words": [
+   "ferrer",
+   "cuba",
+   "unpacu",
+   "cuban",
+   "daniel",
+   "prisoners",
+   "garca",
+   "prison",
+   "jos",
+   "patriotic"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 494,
+  "words": [
+   "moravec",
+   "czech",
+   "czechoslovak",
+   "germans",
+   "nazi",
+   "german",
+   "czechs",
+   "menzel",
+   "peroutka",
+   "heydrichs"
+  ],
+  "size": 35
+ },
+ {
+  "topic_id": 495,
+  "words": [
+   "zoo",
+   "exhibit",
+   "zoos",
+   "assiniboine",
+   "polar",
+   "toucan",
+   "sallys",
+   "bear",
+   "lions",
+   "enclosure"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 496,
+  "words": [
+   "georgian",
+   "batumi",
+   "georgia",
+   "turkish",
+   "mazniashvili",
+   "turks",
+   "giorgi",
+   "turkey",
+   "karabekir",
+   "kutaisi"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 497,
+  "words": [
+   "trans",
+   "porn",
+   "transgender",
+   "pornography",
+   "gay",
+   "genre",
+   "pornographic",
+   "nonbinary",
+   "cyd",
+   "cisgender"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 498,
+  "words": [
+   "climbing",
+   "aid",
+   "placements",
+   "climber",
+   "placement",
+   "climbers",
+   "rope",
+   "pitons",
+   "aider",
+   "aiders"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 499,
+  "words": [
+   "disabilities",
+   "developmental",
+   "disability",
+   "support",
+   "needs",
+   "autism",
+   "people",
+   "institutions",
+   "athome",
+   "homes"
+  ],
+  "size": 47
+ },
+ {
+  "topic_id": 500,
+  "words": [
+   "han",
+   "hans",
+   "blog",
+   "mai",
+   "tian",
+   "articles",
+   "lu",
+   "article",
+   "fang",
+   "chinas"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 501,
+  "words": [
+   "tackles",
+   "simmons",
+   "stout",
+   "solo",
+   "deflection",
+   "nfl",
+   "interception",
+   "combined",
+   "sack",
+   "pass"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 502,
+  "words": [
+   "plaid",
+   "valuation",
+   "users",
+   "data",
+   "login",
+   "offline",
+   "visa",
+   "credentials",
+   "banking",
+   "venmo"
+  ],
+  "size": 44
+ },
+ {
+  "topic_id": 503,
+  "words": [
+   "magicienne",
+   "volant",
+   "cerf",
+   "captured",
+   "duckworth",
+   "domingo",
+   "penguin",
+   "vessels",
+   "1797",
+   "crew"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 504,
+  "words": [
+   "xbox",
+   "dark",
+   "zero",
+   "perfect",
+   "360",
+   "multiplayer",
+   "joanna",
+   "game",
+   "zeigler",
+   "monsters"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 505,
+  "words": [
+   "basketnewslt",
+   "basketball",
+   "lithuanian",
+   "basketnewscom",
+   "basketnews",
+   "nba",
+   "players",
+   "podcast",
+   "podcasts",
+   "wnba"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 506,
+  "words": [
+   "advance",
+   "liberal",
+   "storer",
+   "net",
+   "zero",
+   "campaign",
+   "climate",
+   "advances",
+   "campaigns",
+   "liz"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 507,
+  "words": [
+   "pezzo",
+   "del",
+   "surface",
+   "degree",
+   "1curves",
+   "anticanonical",
+   "projective",
+   "lattice",
+   "plane",
+   "intersection"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 508,
+  "words": [
+   "mustaarabi",
+   "sephardic",
+   "mustaarabim",
+   "piyyutim",
+   "jews",
+   "aleppo",
+   "rite",
+   "soba",
+   "aram",
+   "liturgy"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 509,
+  "words": [
+   "murphy",
+   "loan",
+   "u21s",
+   "norwich",
+   "newcastle",
+   "scored",
+   "blackpool",
+   "debut",
+   "swindon",
+   "colchester"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 510,
+  "words": [
+   "haaretz",
+   "newspaper",
+   "schocken",
+   "israeli",
+   "dumont",
+   "israel",
+   "schauberg",
+   "liberal",
+   "israels",
+   "hebrew"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 511,
+  "words": [
+   "twins",
+   "brothers",
+   "scott",
+   "jonathan",
+   "drew",
+   "hgtv",
+   "property",
+   "kitchen",
+   "2016",
+   "premiered"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 512,
+  "words": [
+   "pows",
+   "63rd",
+   "ligneuville",
+   "beaucourt",
+   "malmedy",
+   "peiper",
+   "armored",
+   "division",
+   "flank",
+   "baugnez"
+  ],
+  "size": 49
+ },
+ {
+  "topic_id": 513,
+  "words": [
+   "tipu",
+   "gurtu",
+   "warfaze",
+   "tabla",
+   "drum",
+   "tipus",
+   "trilok",
+   "drums",
+   "band",
+   "bangladesh"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 514,
+  "words": [
+   "violence",
+   "anarchist",
+   "anarchists",
+   "anarchism",
+   "deed",
+   "propaganda",
+   "revolutionary",
+   "pacifism",
+   "gelderloos",
+   "acts"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 515,
+  "words": [
+   "tuna",
+   "dolphins",
+   "dolphin",
+   "dolphinsafe",
+   "bycatch",
+   "safe",
+   "label",
+   "wto",
+   "fishing",
+   "labeling"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 516,
+  "words": [
+   "acq",
+   "copper",
+   "wood",
+   "ammonia",
+   "ethanolamine",
+   "quaternary",
+   "ammonium",
+   "cation",
+   "cca",
+   "fasteners"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 517,
+  "words": [
+   "flag",
+   "iraqi",
+   "sunni",
+   "arab",
+   "nasserist",
+   "baathist",
+   "iraq",
+   "threestar",
+   "1963",
+   "qasims"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 518,
+  "words": [
+   "thai",
+   "xuan",
+   "harkinson",
+   "vietnamese",
+   "residents",
+   "houston",
+   "complex",
+   "village",
+   "vietnam",
+   "multifamily"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 519,
+  "words": [
+   "muhallebi",
+   "pudding",
+   "milk",
+   "balouza",
+   "flavored",
+   "tavuk",
+   "mahalayeh",
+   "custard",
+   "chicken",
+   "starch"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 520,
+  "words": [
+   "saxon",
+   "cdwalla",
+   "cdwallas",
+   "saxons",
+   "bede",
+   "688",
+   "underkings",
+   "west",
+   "chronicle",
+   "wessex"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 521,
+  "words": [
+   "plarail",
+   "range",
+   "trains",
+   "tomica",
+   "trackmaster",
+   "tomy",
+   "products",
+   "plastic",
+   "shinkansen",
+   "locomotive"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 522,
+  "words": [
+   "identity",
+   "consumers",
+   "consumer",
+   "identities",
+   "sense",
+   "social",
+   "brand",
+   "brands",
+   "ones",
+   "tajfel"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 523,
+  "words": [
+   "regiments",
+   "neapolitan",
+   "regiment",
+   "cavalry",
+   "1806",
+   "guard",
+   "naples",
+   "infantry",
+   "grenadiers",
+   "murat"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 524,
+  "words": [
+   "tmall",
+   "alibaba",
+   "taobao",
+   "tmallcom",
+   "brands",
+   "merchants",
+   "b2c",
+   "ecommerce",
+   "c2c",
+   "platform"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 525,
+  "words": [
+   "jayalalithaa",
+   "karnataka",
+   "nadu",
+   "court",
+   "tamil",
+   "chief",
+   "aiadmk",
+   "dmk",
+   "malware",
+   "case"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 526,
+  "words": [
+   "metro",
+   "station",
+   "sverdlovsk",
+   "transit",
+   "platform",
+   "apm",
+   "laxmetro",
+   "corridor",
+   "aviationimperial",
+   "lobby"
+  ],
+  "size": 63
+ },
+ {
+  "topic_id": 527,
+  "words": [
+   "piper",
+   "lunda",
+   "springer",
+   "patients",
+   "assistants",
+   "mwata",
+   "missionaries",
+   "pipers",
+   "leprosy",
+   "mission"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 528,
+  "words": [
+   "thom",
+   "thoms",
+   "bonamassa",
+   "hogmanay",
+   "label",
+   "blues",
+   "festival",
+   "performed",
+   "album",
+   "tour"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 529,
+  "words": [
+   "eldon",
+   "comedy",
+   "appeared",
+   "radio",
+   "hamilton",
+   "kevin",
+   "herring",
+   "standup",
+   "eldons",
+   "baileys"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 530,
+  "words": [
+   "fibration",
+   "anodyne",
+   "map",
+   "simplicial",
+   "resp",
+   "inner",
+   "extension",
+   "kan",
+   "saturation",
+   "monomorphisms"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 531,
+  "words": [
+   "lanes",
+   "managed",
+   "toll",
+   "congestion",
+   "lane",
+   "traffic",
+   "demand",
+   "vehicles",
+   "highoccupancy",
+   "hov"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 532,
+  "words": [
+   "exeter",
+   "coventry",
+   "chelsea",
+   "minutes",
+   "hull",
+   "drawn",
+   "minute",
+   "shot",
+   "mcnulty",
+   "leg"
+  ],
+  "size": 45
+ },
+ {
+  "topic_id": 533,
+  "words": [
+   "truncation",
+   "edges",
+   "vertices",
+   "truncated",
+   "uniform",
+   "cube",
+   "faces",
+   "polyhedron",
+   "polyhedra",
+   "regular"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 534,
+  "words": [
+   "lpez",
+   "tve",
+   "eurovision",
+   "album",
+   "siento",
+   "escobar",
+   "rosa",
+   "triunfo",
+   "contestants",
+   "viva"
+  ],
+  "size": 26
+ },
+ {
+  "topic_id": 535,
+  "words": [
+   "pth",
+   "pr",
+   "intersection",
+   "winnipeg",
+   "highway",
+   "lake",
+   "rural",
+   "rapids",
+   "grahamdale",
+   "road"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 536,
+  "words": [
+   "florida",
+   "medicaid",
+   "desantis",
+   "hope",
+   "floridians",
+   "floridas",
+   "uthmeier",
+   "wirtz",
+   "aaron",
+   "program"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 537,
+  "words": [
+   "resided",
+   "maid",
+   "ryan",
+   "maids",
+   "widow",
+   "wife",
+   "aged",
+   "basement",
+   "floor",
+   "ne"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 538,
+  "words": [
+   "mandanda",
+   "marseille",
+   "goalkeepers",
+   "goalkeeper",
+   "congo",
+   "squad",
+   "olympique",
+   "vreux",
+   "parfait",
+   "fifa"
+  ],
+  "size": 27
+ },
+ {
+  "topic_id": 539,
+  "words": [
+   "processorg",
+   "kocsis",
+   "govern",
+   "members",
+   "listproc",
+   "vennie",
+   "manymembered",
+   "christ",
+   "server",
+   "internet"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 540,
+  "words": [
+   "besanon",
+   "comtois",
+   "algerian",
+   "watchmaking",
+   "hakkar",
+   "franchecomt",
+   "swiss",
+   "saintclaude",
+   "capital",
+   "algerians"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 541,
+  "words": [
+   "p3p",
+   "privacy",
+   "information",
+   "browsers",
+   "web",
+   "users",
+   "preferences",
+   "personal",
+   "epic",
+   "user"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 542,
+  "words": [
+   "sawek",
+   "glushkov",
+   "ogas",
+   "pos",
+   "intelligentsia",
+   "soviet",
+   "walery",
+   "skwarczyski",
+   "bbwr",
+   "planning"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 543,
+  "words": [
+   "henderson",
+   "troy",
+   "alabama",
+   "peterson",
+   "commissioner",
+   "charles",
+   "hendersons",
+   "mayor",
+   "business",
+   "troys"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 544,
+  "words": [
+   "vila",
+   "caiz",
+   "praia",
+   "ribeira",
+   "almagreira",
+   "brejo",
+   "parish",
+   "nossa",
+   "senhora",
+   "vilarinho"
+  ],
+  "size": 28
+ },
+ {
+  "topic_id": 545,
+  "words": [
+   "arellano",
+   "carlist",
+   "navarrese",
+   "rodezno",
+   "fal",
+   "don",
+   "navarre",
+   "pamplona",
+   "francoist",
+   "cortes"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 546,
+  "words": [
+   "ballet",
+   "stripes",
+   "balanchine",
+   "opera",
+   "postino",
+   "stars",
+   "libretto",
+   "catn",
+   "premiere",
+   "neruda"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 547,
+  "words": [
+   "odor",
+   "nose",
+   "electrochemical",
+   "analyzers",
+   "noses",
+   "devices",
+   "electronic",
+   "sample",
+   "chemiluminescence",
+   "odors"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 548,
+  "words": [
+   "mabin",
+   "waived",
+   "squad",
+   "roster",
+   "ints",
+   "pds",
+   "titans",
+   "practice",
+   "signed",
+   "td"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 549,
+  "words": [
+   "oblast",
+   "tver",
+   "km",
+   "kalinin",
+   "petersburg",
+   "ostashkov",
+   "sfsr",
+   "legislative",
+   "novgorod",
+   "governorate"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 550,
+  "words": [
+   "magenta",
+   "reed",
+   "magentas",
+   "album",
+   "prog",
+   "christina",
+   "rob",
+   "live",
+   "booth",
+   "tracks"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 551,
+  "words": [
+   "afghanistan",
+   "interview",
+   "hajher",
+   "day",
+   "afghan",
+   "hashish",
+   "visits",
+   "discusses",
+   "kabul",
+   "interviews"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 552,
+  "words": [
+   "marine",
+   "systems",
+   "acquisition",
+   "logistics",
+   "corps",
+   "mcsc",
+   "command",
+   "mcrdac",
+   "hqmc",
+   "training"
+  ],
+  "size": 34
+ },
+ {
+  "topic_id": 553,
+  "words": [
+   "ingram",
+   "unst",
+   "barclay",
+   "church",
+   "free",
+   "mr",
+   "1843",
+   "congregation",
+   "parish",
+   "pulpit"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 554,
+  "words": [
+   "multilinear",
+   "tensor",
+   "multiplication",
+   "linear",
+   "multiplications",
+   "product",
+   "map",
+   "let",
+   "factork",
+   "vector"
+  ],
+  "size": 31
+ },
+ {
+  "topic_id": 555,
+  "words": [
+   "report",
+   "index",
+   "human",
+   "development",
+   "hdi",
+   "undp",
+   "ai",
+   "indices",
+   "countries",
+   "haq"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 556,
+  "words": [
+   "oeta",
+   "commission",
+   "syria",
+   "kingcrane",
+   "palestine",
+   "middle",
+   "french",
+   "mandate",
+   "delegations",
+   "elites"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 557,
+  "words": [
+   "azerbaijan",
+   "dollars",
+   "australia",
+   "turnover",
+   "australian",
+   "majlis",
+   "azerbaijani",
+   "australias",
+   "milli",
+   "amounted"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 558,
+  "words": [
+   "asa",
+   "sociological",
+   "association",
+   "rhoades",
+   "footnotes",
+   "sociologists",
+   "ancona",
+   "littarru",
+   "associations",
+   "meetings"
+  ],
+  "size": 42
+ },
+ {
+  "topic_id": 559,
+  "words": [
+   "schwagerl",
+   "parks",
+   "park",
+   "schwagerls",
+   "cemetery",
+   "tacoma",
+   "seattle",
+   "olmsted",
+   "cleveland",
+   "design"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 560,
+  "words": [
+   "ely",
+   "roe",
+   "constitutional",
+   "yale",
+   "law",
+   "elys",
+   "distrust",
+   "democracy",
+   "judicial",
+   "courts"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 561,
+  "words": [
+   "reuben",
+   "sarah",
+   "liz",
+   "phil",
+   "tells",
+   "reubens",
+   "leaves",
+   "asks",
+   "donna",
+   "rabbi"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 562,
+  "words": [
+   "insurance",
+   "insurers",
+   "medicare",
+   "australian",
+   "premium",
+   "life",
+   "apra",
+   "prudential",
+   "superannuation",
+   "securities"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 563,
+  "words": [
+   "cerro",
+   "snchez",
+   "arequipa",
+   "lima",
+   "legua",
+   "junta",
+   "leguas",
+   "ponce",
+   "regime",
+   "dictatorship"
+  ],
+  "size": 33
+ },
+ {
+  "topic_id": 564,
+  "words": [
+   "party",
+   "kuomintang",
+   "kmt",
+   "dang",
+   "roc",
+   "guo",
+   "partystate",
+   "political",
+   "grassroots",
+   "taiwan"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 565,
+  "words": [
+   "dartagnan",
+   "andr",
+   "richelieu",
+   "musketeers",
+   "constance",
+   "athos",
+   "countess",
+   "richelieus",
+   "aline",
+   "la"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 566,
+  "words": [
+   "locomotives",
+   "maurienne",
+   "bb",
+   "tgv",
+   "motors",
+   "traction",
+   "rail",
+   "electrification",
+   "ebb",
+   "pushpull"
+  ],
+  "size": 37
+ },
+ {
+  "topic_id": 567,
+  "words": [
+   "loake",
+   "circuit",
+   "podium",
+   "race",
+   "round",
+   "silverstone",
+   "loakes",
+   "kirchhfer",
+   "rounds",
+   "championship"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 568,
+  "words": [
+   "wallace",
+   "edgar",
+   "der",
+   "rialto",
+   "movies",
+   "krimi",
+   "hexer",
+   "rtsel",
+   "german",
+   "films"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 569,
+  "words": [
+   "53000",
+   "liberty",
+   "72521",
+   "equality",
+   "rand",
+   "53000s",
+   "anthem",
+   "1938",
+   "edition",
+   "horan"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 570,
+  "words": [
+   "futsal",
+   "fa",
+   "england",
+   "tournament",
+   "pendle",
+   "tranmere",
+   "grimsby",
+   "teams",
+   "tournaments",
+   "sheffield"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 571,
+  "words": [
+   "iraq",
+   "iraqi",
+   "saddam",
+   "hussein",
+   "iraqis",
+   "missiles",
+   "anthrax",
+   "surfacetosurface",
+   "rocket",
+   "botulinum"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 572,
+  "words": [
+   "doosra",
+   "bowling",
+   "icc",
+   "delivery",
+   "bowler",
+   "muralitharan",
+   "ajmal",
+   "malik",
+   "teesra",
+   "saqlain"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 573,
+  "words": [
+   "titin",
+   "peroxiredoxin",
+   "sarcomere",
+   "peroxiredoxins",
+   "myopathy",
+   "splicing",
+   "protein",
+   "repeats",
+   "isoforms",
+   "muscle"
+  ],
+  "size": 40
+ },
+ {
+  "topic_id": 574,
+  "words": [
+   "chinese",
+   "characters",
+   "vietnamese",
+   "ch",
+   "readings",
+   "hn",
+   "sinovietnamese",
+   "pronunciations",
+   "vietnam",
+   "nm"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 575,
+  "words": [
+   "widow",
+   "satan",
+   "voyant",
+   "comics",
+   "claire",
+   "mystic",
+   "black",
+   "golden",
+   "souls",
+   "costume"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 576,
+  "words": [
+   "rand",
+   "policy",
+   "firearm",
+   "homicides",
+   "rands",
+   "douglas",
+   "gun",
+   "philanthropy",
+   "counterterrorism",
+   "ai"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 577,
+  "words": [
+   "miner",
+   "miners",
+   "slavery",
+   "luzerne",
+   "pennsylvania",
+   "federalist",
+   "abolition",
+   "antislavery",
+   "columbia",
+   "wilkesbarre"
+  ],
+  "size": 16
+ },
+ {
+  "topic_id": 578,
+  "words": [
+   "gerena",
+   "epb",
+   "hartford",
+   "puerto",
+   "heist",
+   "rican",
+   "fbi",
+   "fargo",
+   "mckeon",
+   "carmona"
+  ],
+  "size": 29
+ },
+ {
+  "topic_id": 579,
+  "words": [
+   "ftorek",
+   "otters",
+   "devils",
+   "hockey",
+   "ahl",
+   "coach",
+   "wha",
+   "whalers",
+   "erie",
+   "nhl"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 580,
+  "words": [
+   "urdu",
+   "odisha",
+   "pakistani",
+   "karamat",
+   "digests",
+   "odia",
+   "literature",
+   "academy",
+   "pakistan",
+   "fiction"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 581,
+  "words": [
+   "baird",
+   "bairds",
+   "television",
+   "bbc",
+   "radar",
+   "logie",
+   "noctovision",
+   "thallium",
+   "scophony",
+   "demonstration"
+  ],
+  "size": 18
+ },
+ {
+  "topic_id": 582,
+  "words": [
+   "falgebras",
+   "rr",
+   "category",
+   "algebra",
+   "signature",
+   "algebras",
+   "functor",
+   "ideal",
+   "falgebra",
+   "associativity"
+  ],
+  "size": 23
+ },
+ {
+  "topic_id": 583,
+  "words": [
+   "structural",
+   "language",
+   "approach",
+   "structures",
+   "linguist",
+   "gradation",
+   "graded",
+   "linguistics",
+   "corpus",
+   "mastery"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 584,
+  "words": [
+   "heit",
+   "ottawa",
+   "fluoridation",
+   "fogarty",
+   "plebiscite",
+   "election",
+   "rideau",
+   "ncc",
+   "dentist",
+   "municipal"
+  ],
+  "size": 16
+ },
+ {
+  "topic_id": 585,
+  "words": [
+   "chronique",
+   "censorship",
+   "censors",
+   "sociale",
+   "books",
+   "folliet",
+   "semaines",
+   "gonin",
+   "sudest",
+   "sociales"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 586,
+  "words": [
+   "algerian",
+   "theatre",
+   "arabic",
+   "bachtarzi",
+   "allalou",
+   "ksentini",
+   "troupes",
+   "colonial",
+   "mahieddine",
+   "keltoum"
+  ],
+  "size": 21
+ },
+ {
+  "topic_id": 587,
+  "words": [
+   "joteyko",
+   "stefanowska",
+   "grzegorzewska",
+   "polish",
+   "brussels",
+   "pedagogical",
+   "warsaw",
+   "fatigue",
+   "prize",
+   "psychology"
+  ],
+  "size": 22
+ },
+ {
+  "topic_id": 588,
+  "words": [
+   "shafts",
+   "pulleys",
+   "belts",
+   "pulley",
+   "shaft",
+   "power",
+   "bearings",
+   "hydraulic",
+   "friction",
+   "electric"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 589,
+  "words": [
+   "dungeons",
+   "dragons",
+   "roleplaying",
+   "fantasy",
+   "races",
+   "dd",
+   "creatures",
+   "race",
+   "5th",
+   "characters"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 590,
+  "words": [
+   "a51",
+   "gsm",
+   "bits",
+   "encryption",
+   "a52",
+   "attack",
+   "biham",
+   "nist",
+   "barkan",
+   "plaintext"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 591,
+  "words": [
+   "haiti",
+   "haitian",
+   "women",
+   "fanm",
+   "rape",
+   "womens",
+   "girls",
+   "adultery",
+   "haitis",
+   "activist"
+  ],
+  "size": 16
+ },
+ {
+  "topic_id": 592,
+  "words": [
+   "bydgoszcz",
+   "rolbieski",
+   "stanisaw",
+   "factory",
+   "brda",
+   "karbid",
+   "fabryka",
+   "bydgoska",
+   "kabelwerke",
+   "1920"
+  ],
+  "size": 19
+ },
+ {
+  "topic_id": 593,
+  "words": [
+   "dawn",
+   "breaking",
+   "stephenie",
+   "meyer",
+   "meyers",
+   "martini",
+   "mob",
+   "book",
+   "crows",
+   "trilogy"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 594,
+  "words": [
+   "wylie",
+   "paddleboard",
+   "marathon",
+   "antarctica",
+   "hunted",
+   "standup",
+   "presenter",
+   "wylies",
+   "andover",
+   "celebrity"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 595,
+  "words": [
+   "matheny",
+   "jazz",
+   "mathenys",
+   "starlight",
+   "figarova",
+   "pianist",
+   "darrell",
+   "penumbra",
+   "papillon",
+   "amina"
+  ],
+  "size": 17
+ },
+ {
+  "topic_id": 596,
+  "words": [
+   "geometry",
+   "geodesics",
+   "spherical",
+   "sphere",
+   "postulate",
+   "geodesic",
+   "plane",
+   "circles",
+   "antipodal",
+   "shortest"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 597,
+  "words": [
+   "leonardo",
+   "vinci",
+   "leonardos",
+   "da",
+   "ideale",
+   "toscana",
+   "di",
+   "museum",
+   "museo",
+   "fingerprints"
+  ],
+  "size": 20
+ },
+ {
+  "topic_id": 598,
+  "words": [
+   "valledupar",
+   "arajo",
+   "colombia",
+   "colombian",
+   "political",
+   "cesar",
+   "landowners",
+   "paramilitary",
+   "lvaro",
+   "jorge"
+  ],
+  "size": 24
+ },
+ {
+  "topic_id": 599,
+  "words": [
+   "tso",
+   "devtindevtdeset",
+   "devtsto",
+   "suffixing",
+   "dv",
+   "pt",
+   "feminine",
+   "formed",
+   "dvoje",
+   "ordinals"
+  ],
+  "size": 25
+ },
+ {
+  "topic_id": 600,
+  "words": [
+   "eno",
+   "asthma",
+   "exhaled",
+   "levels",
+   "bronchial",
+   "asthmatics",
+   "pulmonary",
+   "inhaled",
+   "airway",
+   "glucocorticoids"
+  ],
+  "size": 21
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "method": "llm_zero_shot",
+ "data_dir": "data\\a2000_shuf",
+ "n_docs": 2000,
+ "n_seg": 35522,
+ "title_given": false,
+ "boundary_f1": 0.561,
+ "pk": 0.6445,
+ "windowdiff": 0.8139,
+ "ari": 0.262,
+ "mean_stages": 6.71,
+ "parse_fail": 1
+}

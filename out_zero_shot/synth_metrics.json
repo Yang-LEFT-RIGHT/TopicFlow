@@ -1,0 +1,13 @@
+{
+ "method": "llm_zero_shot",
+ "data_dir": "data\\synth",
+ "n_docs": 300,
+ "n_seg": 3422,
+ "title_given": false,
+ "boundary_f1": 0.9903,
+ "pk": 0.0141,
+ "windowdiff": 0.0148,
+ "ari": 0.9894,
+ "mean_stages": 3.68,
+ "parse_fail": 0
+}

@@ -1,0 +1,12 @@
+name: topicflow
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.26
+  - pip
+  - pip:
+      # 只需要跑通流程的话，numpy 就够了；下面这三个是"用真实 embedding"才需要的
+      - sentence-transformers>=3.0
+      - torch>=2.2          # CPU 版即可；有显卡可换成 CUDA 版
+      - transformers>=4.40

@@ -1,0 +1,64 @@
+{
+  "k": 60,
+  "k_table": [],
+  "lambda": 0.6,
+  "llm": "deepseek",
+  "n_docs": 300,
+  "n_segments": 3422,
+  "boundary_f1": 0.9683,
+  "pk": 0.0589,
+  "windowdiff": 0.0596,
+  "ari": 0.9364,
+  "label_match": 0.0757,
+  "n_sections_scored": 1088,
+  "ground_rate": 1.0,
+  "n_terms_raw": 1026,
+  "n_terms_kept": 1026,
+  "shuffle": {
+    "ours": {
+      "ari_before": 0.9364,
+      "ari_after": 0.2093,
+      "f1_before": 0.9683,
+      "f1_after": 0.6029
+    },
+    "order_free": {
+      "ari_before": 0.4657,
+      "ari_after": 0.4657,
+      "f1_before": 0.5536,
+      "f1_after": 0.5536
+    },
+    "beta": 16.15
+  },
+  "baselines": {
+    "texttiling": {
+      "boundary_f1": 0.7959,
+      "pk": 0.2984,
+      "windowdiff": 0.3048,
+      "ari": 0.6049
+    },
+    "texttiling_oracle": {
+      "boundary_f1": 0.6406,
+      "pk": 0.5769,
+      "windowdiff": 0.6147,
+      "ari": 0.4368
+    },
+    "per_doc_kmeans": {
+      "boundary_f1": 0.8296,
+      "pk": 0.2191,
+      "windowdiff": 0.2469,
+      "ari": 0.7938
+    },
+    "random": {
+      "boundary_f1": 0.6172,
+      "pk": 0.5233,
+      "windowdiff": 0.5527,
+      "ari": 0.3681
+    },
+    "single_stage": {
+      "boundary_f1": 0.0,
+      "pk": 0.6907,
+      "windowdiff": 0.7169,
+      "ari": 0.0
+    }
+  }
+}

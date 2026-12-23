@@ -1,0 +1,24 @@
+{
+  "k": 60,
+  "k_table": [],
+  "lambda": 0.6,
+  "llm": "deepseek",
+  "hybrid": {
+    "enabled": true,
+    "peff": 2.0,
+    "n_docs_with_candidates": 2000
+  },
+  "n_docs": 2000,
+  "n_segments": 35522,
+  "boundary_f1": 0.738,
+  "pk": 0.346,
+  "windowdiff": 0.3765,
+  "ari": 0.6127,
+  "label_match": 0.0954,
+  "n_sections_scored": 7344,
+  "ground_rate": 1.0,
+  "n_terms_raw": 1017,
+  "n_terms_kept": 1017,
+  "shuffle": null,
+  "baselines": {}
+}

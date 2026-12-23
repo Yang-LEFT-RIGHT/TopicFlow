@@ -1,0 +1,332 @@
+[
+  {
+    "bucket": 1,
+    "n_docs": 1940,
+    "terms": [
+      {
+        "term": "born",
+        "doc_ratio": 0.153
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.134
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.088
+      },
+      {
+        "term": "age",
+        "doc_ratio": 0.052
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.049
+      },
+      {
+        "term": "moved",
+        "doc_ratio": 0.037
+      },
+      {
+        "term": "became",
+        "doc_ratio": 0.031
+      },
+      {
+        "term": "college",
+        "doc_ratio": 0.03
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "land",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "century",
+        "doc_ratio": 0.024
+      },
+      {
+        "term": "degree",
+        "doc_ratio": 0.024
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.023
+      },
+      {
+        "term": "named",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.016
+      }
+    ]
+  },
+  {
+    "bucket": 2,
+    "n_docs": 1577,
+    "terms": [
+      {
+        "term": "land",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "became",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "century",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "climate",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "army",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "found",
+        "doc_ratio": 0.012
+      }
+    ]
+  },
+  {
+    "bucket": 3,
+    "n_docs": 1578,
+    "terms": [
+      {
+        "term": "population",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "edition",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "music",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "party",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "member",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "army",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "system",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "found",
+        "doc_ratio": 0.011
+      }
+    ]
+  },
+  {
+    "bucket": 4,
+    "n_docs": 1736,
+    "terms": [
+      {
+        "term": "film",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "died",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "became",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "vote",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "edition",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "party",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "release",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "government",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.01
+      }
+    ]
+  },
+  {
+    "bucket": 5,
+    "n_docs": 2603,
+    "terms": [
+      {
+        "term": "died",
+        "doc_ratio": 0.041
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.035
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.028
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "children",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "wife",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "member",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "cemetery",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "include",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "best",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "station",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "connect",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "named",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.01
+      }
+    ]
+  }
+]

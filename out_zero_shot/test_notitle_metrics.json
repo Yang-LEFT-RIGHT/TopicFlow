@@ -1,0 +1,13 @@
+{
+ "method": "llm_zero_shot",
+ "data_dir": "data\\a1700",
+ "n_docs": 1700,
+ "n_seg": 30465,
+ "title_given": false,
+ "boundary_f1": 0.7429,
+ "pk": 0.3688,
+ "windowdiff": 0.4115,
+ "ari": 0.5961,
+ "mean_stages": 5.26,
+ "parse_fail": 1
+}

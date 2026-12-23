@@ -1,0 +1,332 @@
+[
+  {
+    "bucket": 1,
+    "n_docs": 1762,
+    "terms": [
+      {
+        "term": "born",
+        "doc_ratio": 0.161
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.095
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.093
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.03
+      },
+      {
+        "term": "college",
+        "doc_ratio": 0.028
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.028
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "year",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "education",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "time",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "government",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "began",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "president",
+        "doc_ratio": 0.01
+      },
+      {
+        "term": "original",
+        "doc_ratio": 0.009
+      }
+    ]
+  },
+  {
+    "bucket": 2,
+    "n_docs": 1589,
+    "terms": [
+      {
+        "term": "known",
+        "doc_ratio": 0.033
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "year",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "time",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "million",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "climate",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "system",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "attack",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "period",
+        "doc_ratio": 0.011
+      }
+    ]
+  },
+  {
+    "bucket": 3,
+    "n_docs": 1546,
+    "terms": [
+      {
+        "term": "population",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "government",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "age",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "living",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "president",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "music",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "household",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "year",
+        "doc_ratio": 0.014
+      }
+    ]
+  },
+  {
+    "bucket": 4,
+    "n_docs": 1632,
+    "terms": [
+      {
+        "term": "government",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.023
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "died",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "million",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "year",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "area",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "attack",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "rating",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "positive",
+        "doc_ratio": 0.012
+      }
+    ]
+  },
+  {
+    "bucket": 5,
+    "n_docs": 2105,
+    "terms": [
+      {
+        "term": "died",
+        "doc_ratio": 0.047
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.04
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.03
+      },
+      {
+        "term": "daughter",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "children",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "wife",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "rating",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "road",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "positive",
+        "doc_ratio": 0.013
+      }
+    ]
+  }
+]

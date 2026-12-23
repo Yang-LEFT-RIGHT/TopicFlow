@@ -1,0 +1,22 @@
+{
+ "ours": {
+  "f1": 0.6222,
+  "pk": 0.4538,
+  "wd": 0.5121,
+  "ari": 0.4748,
+  "stages": 4.47
+ },
+ "texttiling": {
+  "boundary_f1": 0.5594,
+  "pk": 0.4889,
+  "windowdiff": 0.5442,
+  "ari": 0.4266
+ },
+ "config": {
+  "k": 60,
+  "lam": 0.6,
+  "pen": 10,
+  "alpha": 4,
+  "beta_scale": 2.0
+ }
+}

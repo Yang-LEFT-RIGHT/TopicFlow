@@ -1,0 +1,8 @@
+﻿# 核心：只要 numpy
+numpy>=1.24
+
+# 可选：真实语料建议用 bge-m3（不装则自动回退到 hashing）
+# sentence-transformers>=2.5
+
+# 可选：测试用
+# pytest>=7

@@ -1,0 +1,12 @@
+{
+ "method": "bertopic*",
+ "run": "mini_42_300",
+ "n_docs": 2000,
+ "n_seg": 35522,
+ "K": 300,
+ "boundary_f1": 0.3955,
+ "pk": 0.6304,
+ "windowdiff": 0.9125,
+ "ari": 0.1094,
+ "mean_stages": 6.33
+}

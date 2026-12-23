@@ -1,0 +1,55 @@
+{
+  "k": 60,
+  "k_table": [],
+  "lambda": 0.6,
+  "llm": "deepseek",
+  "hybrid": {
+    "enabled": true,
+    "peff": 2.0,
+    "n_docs_with_candidates": 2000
+  },
+  "n_docs": 2000,
+  "n_segments": 35522,
+  "boundary_f1": 0.738,
+  "pk": 0.346,
+  "windowdiff": 0.3765,
+  "ari": 0.6127,
+  "label_match": 0.0954,
+  "n_sections_scored": 7344,
+  "ground_rate": 1.0,
+  "n_terms_raw": 1017,
+  "n_terms_kept": 1017,
+  "shuffle": null,
+  "baselines": {
+    "texttiling": {
+      "boundary_f1": 0.5612,
+      "pk": 0.4876,
+      "windowdiff": 0.5407,
+      "ari": 0.4271
+    },
+    "texttiling_oracle": {
+      "boundary_f1": 0.4911,
+      "pk": 0.5642,
+      "windowdiff": 0.6858,
+      "ari": 0.3612
+    },
+    "per_doc_kmeans": {
+      "boundary_f1": 0.5731,
+      "pk": 0.6197,
+      "windowdiff": 0.9818,
+      "ari": 0.3439
+    },
+    "random": {
+      "boundary_f1": 0.5222,
+      "pk": 0.5452,
+      "windowdiff": 0.6163,
+      "ari": 0.3112
+    },
+    "single_stage": {
+      "boundary_f1": 0.0,
+      "pk": 0.5578,
+      "windowdiff": 0.6508,
+      "ari": 0.0
+    }
+  }
+}

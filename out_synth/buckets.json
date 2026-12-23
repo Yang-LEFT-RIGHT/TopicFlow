@@ -1,0 +1,332 @@
+[
+  {
+    "bucket": 1,
+    "n_docs": 244,
+    "terms": [
+      {
+        "term": "team",
+        "doc_ratio": 0.049
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.041
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.033
+      },
+      {
+        "term": "game",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "record",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "album",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "common",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "league",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "eat",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "living",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "play",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "site",
+        "doc_ratio": 0.012
+      }
+    ]
+  },
+  {
+    "bucket": 2,
+    "n_docs": 187,
+    "terms": [
+      {
+        "term": "team",
+        "doc_ratio": 0.053
+      },
+      {
+        "term": "game",
+        "doc_ratio": 0.037
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.032
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.032
+      },
+      {
+        "term": "student",
+        "doc_ratio": 0.032
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "moved",
+        "doc_ratio": 0.027
+      },
+      {
+        "term": "degree",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "murder",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "site",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "song",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "written",
+        "doc_ratio": 0.021
+      }
+    ]
+  },
+  {
+    "bucket": 3,
+    "n_docs": 201,
+    "terms": [
+      {
+        "term": "song",
+        "doc_ratio": 0.04
+      },
+      {
+        "term": "play",
+        "doc_ratio": 0.035
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.03
+      },
+      {
+        "term": "design",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "student",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "station",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "built",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "prominent",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "cell",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "candidate",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "seat",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "suspension",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "degree",
+        "doc_ratio": 0.015
+      }
+    ]
+  },
+  {
+    "bucket": 4,
+    "n_docs": 195,
+    "terms": [
+      {
+        "term": "season",
+        "doc_ratio": 0.036
+      },
+      {
+        "term": "court",
+        "doc_ratio": 0.031
+      },
+      {
+        "term": "site",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "play",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "student",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "household",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "living",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "church",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "service",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "design",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "born",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "children",
+        "doc_ratio": 0.015
+      }
+    ]
+  },
+  {
+    "bucket": 5,
+    "n_docs": 244,
+    "terms": [
+      {
+        "term": "song",
+        "doc_ratio": 0.033
+      },
+      {
+        "term": "game",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "album",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "design",
+        "doc_ratio": 0.025
+      },
+      {
+        "term": "service",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "team",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "court",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "station",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "release",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "play",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "household",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "living",
+        "doc_ratio": 0.016
+      }
+    ]
+  }
+]

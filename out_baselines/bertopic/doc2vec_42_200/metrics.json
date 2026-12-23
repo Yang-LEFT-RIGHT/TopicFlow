@@ -1,0 +1,12 @@
+{
+ "method": "bertopic*",
+ "run": "doc2vec_42_200",
+ "n_docs": 2000,
+ "n_seg": 35522,
+ "K": 200,
+ "boundary_f1": 0.4763,
+ "pk": 0.7131,
+ "windowdiff": 1.213,
+ "ari": 0.1297,
+ "mean_stages": 9.84
+}

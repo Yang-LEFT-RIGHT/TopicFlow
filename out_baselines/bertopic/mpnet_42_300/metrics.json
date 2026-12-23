@@ -1,0 +1,12 @@
+{
+ "method": "bertopic*",
+ "run": "mpnet_42_300",
+ "n_docs": 2000,
+ "n_seg": 35522,
+ "K": 300,
+ "boundary_f1": 0.3718,
+ "pk": 0.605,
+ "windowdiff": 0.8434,
+ "ari": 0.11,
+ "mean_stages": 5.45
+}

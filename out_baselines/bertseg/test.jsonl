@@ -1,0 +1,1700 @@
+{"doc_id": 1437, "boundaries": [3, 7, 14]}
+{"doc_id": 4695, "boundaries": [6, 14, 20, 34, 41, 45, 56, 61, 66, 73]}
+{"doc_id": 6558, "boundaries": [4, 10, 15, 19, 23, 32, 35, 47, 54, 60]}
+{"doc_id": 7183, "boundaries": [8, 12, 16, 23]}
+{"doc_id": 7564, "boundaries": [7, 13, 21, 26, 40, 44, 50, 62, 73]}
+{"doc_id": 8703, "boundaries": [6]}
+{"doc_id": 10412, "boundaries": [4, 6, 11]}
+{"doc_id": 10773, "boundaries": [8, 11, 19, 24, 36, 42]}
+{"doc_id": 10972, "boundaries": [7, 15]}
+{"doc_id": 11490, "boundaries": [3, 7, 10]}
+{"doc_id": 11585, "boundaries": [6, 11]}
+{"doc_id": 12648, "boundaries": [8]}
+{"doc_id": 13821, "boundaries": [5, 9]}
+{"doc_id": 14688, "boundaries": [3, 14, 19, 24, 28]}
+{"doc_id": 15923, "boundaries": [3, 11, 26, 31, 38, 49, 56, 69, 74, 81]}
+{"doc_id": 16782, "boundaries": [4, 10, 14, 19, 27, 37]}
+{"doc_id": 19013, "boundaries": [8, 15, 23]}
+{"doc_id": 19747, "boundaries": [3, 6, 13]}
+{"doc_id": 20344, "boundaries": [3, 9, 13, 21]}
+{"doc_id": 21476, "boundaries": [8, 14, 23, 30]}
+{"doc_id": 22977, "boundaries": [3, 9, 15, 19, 24]}
+{"doc_id": 24910, "boundaries": [3, 7, 13]}
+{"doc_id": 25243, "boundaries": [5, 7]}
+{"doc_id": 26011, "boundaries": [5]}
+{"doc_id": 28187, "boundaries": [4, 9, 16, 21, 27, 30, 37, 47, 51, 63, 67, 78, 90]}
+{"doc_id": 28923, "boundaries": [9, 15, 21]}
+{"doc_id": 29150, "boundaries": [5, 15, 21, 31, 38]}
+{"doc_id": 32127, "boundaries": [3, 11, 15, 21, 31, 35, 38, 43, 51]}
+{"doc_id": 33183, "boundaries": [4, 14, 23, 28, 38, 45, 51]}
+{"doc_id": 33432, "boundaries": [8]}
+{"doc_id": 38998, "boundaries": []}
+{"doc_id": 39570, "boundaries": [4, 12, 19]}
+{"doc_id": 42315, "boundaries": [4, 8, 19, 23, 28, 35, 44, 50, 64, 72]}
+{"doc_id": 54783, "boundaries": [3, 5, 9, 13, 18, 26, 38, 46, 50, 53, 62, 70, 76]}
+{"doc_id": 54933, "boundaries": [12]}
+{"doc_id": 57546, "boundaries": [3, 12, 20, 40, 55]}
+{"doc_id": 58221, "boundaries": [8, 17, 21, 31, 40, 43, 47, 57, 60, 68]}
+{"doc_id": 58568, "boundaries": [5, 9, 20, 26, 32, 38, 44, 50, 54, 68, 81, 85, 91, 96]}
+{"doc_id": 60749, "boundaries": [8]}
+{"doc_id": 61618, "boundaries": [5, 13, 18, 22, 24, 31]}
+{"doc_id": 63665, "boundaries": [6, 10, 18, 25, 31, 42, 53, 57, 62]}
+{"doc_id": 64878, "boundaries": [8]}
+{"doc_id": 65446, "boundaries": [3, 7, 13, 16]}
+{"doc_id": 69861, "boundaries": [4, 8, 14, 18, 27, 37, 45, 51, 56]}
+{"doc_id": 70879, "boundaries": [6]}
+{"doc_id": 71965, "boundaries": [4, 13, 20, 30, 36, 42, 47, 54, 61]}
+{"doc_id": 73874, "boundaries": [9]}
+{"doc_id": 76264, "boundaries": [3, 12, 18]}
+{"doc_id": 81263, "boundaries": [13, 27, 37, 42, 50]}
+{"doc_id": 81580, "boundaries": [6, 11, 18, 24]}
+{"doc_id": 81997, "boundaries": [4, 13]}
+{"doc_id": 88374, "boundaries": [6, 15, 27, 33, 37, 41, 49]}
+{"doc_id": 90139, "boundaries": [3, 15, 21, 27]}
+{"doc_id": 92962, "boundaries": [5, 11]}
+{"doc_id": 95040, "boundaries": [8, 13]}
+{"doc_id": 95507, "boundaries": [6, 13]}
+{"doc_id": 95733, "boundaries": [4, 14]}
+{"doc_id": 99221, "boundaries": [7, 12, 20, 28, 36, 40, 51]}
+{"doc_id": 99373, "boundaries": [9, 18, 23]}
+{"doc_id": 104678, "boundaries": [6]}
+{"doc_id": 104714, "boundaries": [4, 8]}
+{"doc_id": 105330, "boundaries": [14, 18, 26, 37, 41]}
+{"doc_id": 105859, "boundaries": [8, 14]}
+{"doc_id": 106776, "boundaries": [7, 11]}
+{"doc_id": 108542, "boundaries": [5, 10]}
+{"doc_id": 110990, "boundaries": [10, 15, 19, 24, 31, 34]}
+{"doc_id": 111932, "boundaries": [9]}
+{"doc_id": 112075, "boundaries": [5]}
+{"doc_id": 112198, "boundaries": [7, 15]}
+{"doc_id": 114854, "boundaries": [3]}
+{"doc_id": 116444, "boundaries": [10, 23]}
+{"doc_id": 124651, "boundaries": [4]}
+{"doc_id": 124943, "boundaries": [4]}
+{"doc_id": 126109, "boundaries": [9, 12]}
+{"doc_id": 127368, "boundaries": [8, 16]}
+{"doc_id": 128876, "boundaries": [3, 6]}
+{"doc_id": 129509, "boundaries": [13, 23]}
+{"doc_id": 132887, "boundaries": [10]}
+{"doc_id": 133284, "boundaries": [3, 5, 9]}
+{"doc_id": 134367, "boundaries": [3, 9]}
+{"doc_id": 134971, "boundaries": [3, 8, 13, 20, 22]}
+{"doc_id": 135294, "boundaries": [8, 14]}
+{"doc_id": 135589, "boundaries": [3]}
+{"doc_id": 135719, "boundaries": [6, 11]}
+{"doc_id": 136622, "boundaries": [10, 17]}
+{"doc_id": 137491, "boundaries": [3, 9]}
+{"doc_id": 139644, "boundaries": [4, 10, 14]}
+{"doc_id": 140409, "boundaries": [8, 19]}
+{"doc_id": 141833, "boundaries": [5, 14, 23, 29, 36, 40, 46, 51, 59, 67, 70]}
+{"doc_id": 144884, "boundaries": [7, 11, 15, 22, 32]}
+{"doc_id": 149297, "boundaries": [5, 11, 18, 23]}
+{"doc_id": 151454, "boundaries": [3, 8, 12, 17]}
+{"doc_id": 152876, "boundaries": [8]}
+{"doc_id": 162480, "boundaries": [14, 21, 27, 31, 38, 44, 50, 56, 61, 70, 78]}
+{"doc_id": 167823, "boundaries": [7, 11]}
+{"doc_id": 169025, "boundaries": [3, 9, 13, 19]}
+{"doc_id": 171837, "boundaries": [3, 7, 13]}
+{"doc_id": 172839, "boundaries": [4, 10, 18, 26, 29]}
+{"doc_id": 174026, "boundaries": [8, 14]}
+{"doc_id": 175395, "boundaries": [11, 15, 17]}
+{"doc_id": 175984, "boundaries": [4, 14, 20, 29, 38, 45]}
+{"doc_id": 178142, "boundaries": [6, 12, 14]}
+{"doc_id": 181998, "boundaries": [3, 8, 17, 24]}
+{"doc_id": 184061, "boundaries": [3, 11, 18, 23, 27, 32, 38, 49]}
+{"doc_id": 194814, "boundaries": [4, 9, 18]}
+{"doc_id": 196778, "boundaries": [8]}
+{"doc_id": 199564, "boundaries": [3, 10, 16, 21, 25, 34, 37]}
+{"doc_id": 201049, "boundaries": [6, 14, 18, 21, 30, 39]}
+{"doc_id": 204199, "boundaries": [3, 11]}
+{"doc_id": 205766, "boundaries": [3, 10, 14]}
+{"doc_id": 211676, "boundaries": [3, 8, 15, 18, 25, 34, 40, 46, 51, 59, 68]}
+{"doc_id": 215791, "boundaries": [10, 16]}
+{"doc_id": 224755, "boundaries": [3, 10, 17, 22]}
+{"doc_id": 226999, "boundaries": [5, 14, 18, 25, 31]}
+{"doc_id": 231261, "boundaries": [7, 12, 20]}
+{"doc_id": 231533, "boundaries": [3, 10, 15]}
+{"doc_id": 234487, "boundaries": [6]}
+{"doc_id": 242819, "boundaries": [3, 8]}
+{"doc_id": 243813, "boundaries": [7]}
+{"doc_id": 251002, "boundaries": [3, 9]}
+{"doc_id": 251301, "boundaries": [5, 7]}
+{"doc_id": 252803, "boundaries": [4]}
+{"doc_id": 259383, "boundaries": [9, 13, 20, 26, 36]}
+{"doc_id": 263047, "boundaries": [8]}
+{"doc_id": 264587, "boundaries": [3]}
+{"doc_id": 271975, "boundaries": [3, 11, 20, 26, 32]}
+{"doc_id": 283203, "boundaries": [5, 19, 28, 31, 41, 46, 54, 63, 72]}
+{"doc_id": 287666, "boundaries": [3, 9, 15, 19, 24, 28]}
+{"doc_id": 293653, "boundaries": [8]}
+{"doc_id": 294149, "boundaries": [3, 10, 18]}
+{"doc_id": 296138, "boundaries": [3]}
+{"doc_id": 309553, "boundaries": [3, 8, 14]}
+{"doc_id": 310638, "boundaries": [7]}
+{"doc_id": 316815, "boundaries": [3, 10, 14]}
+{"doc_id": 330065, "boundaries": [3, 7, 11, 15]}
+{"doc_id": 331316, "boundaries": [3, 8, 16]}
+{"doc_id": 337740, "boundaries": [10, 20, 26, 31]}
+{"doc_id": 339153, "boundaries": [4, 8, 12, 17, 22]}
+{"doc_id": 340091, "boundaries": [5]}
+{"doc_id": 340454, "boundaries": [10, 19, 26]}
+{"doc_id": 343319, "boundaries": [5, 11, 16]}
+{"doc_id": 353254, "boundaries": [6, 10, 20, 25, 33, 37, 41]}
+{"doc_id": 364807, "boundaries": [5]}
+{"doc_id": 365974, "boundaries": []}
+{"doc_id": 369711, "boundaries": [6, 15, 22, 29, 37]}
+{"doc_id": 387712, "boundaries": [4, 10, 16]}
+{"doc_id": 392554, "boundaries": [4]}
+{"doc_id": 396938, "boundaries": [5]}
+{"doc_id": 397161, "boundaries": [5, 14, 20, 26, 31]}
+{"doc_id": 400658, "boundaries": [3, 14, 21, 35]}
+{"doc_id": 401234, "boundaries": [8, 14, 21]}
+{"doc_id": 402326, "boundaries": [5, 11]}
+{"doc_id": 407790, "boundaries": [3, 15]}
+{"doc_id": 412119, "boundaries": [4, 10]}
+{"doc_id": 416455, "boundaries": [3, 11, 18, 23, 29]}
+{"doc_id": 426479, "boundaries": [4]}
+{"doc_id": 428608, "boundaries": [7]}
+{"doc_id": 433283, "boundaries": [7, 17, 22, 29]}
+{"doc_id": 434266, "boundaries": [3, 10]}
+{"doc_id": 434925, "boundaries": [7, 13, 17, 27]}
+{"doc_id": 437051, "boundaries": [3, 10]}
+{"doc_id": 452084, "boundaries": [10]}
+{"doc_id": 456518, "boundaries": [5, 11, 17]}
+{"doc_id": 463952, "boundaries": [3, 11, 16, 20, 27]}
+{"doc_id": 466160, "boundaries": [7, 13, 21, 26]}
+{"doc_id": 466807, "boundaries": [6, 10]}
+{"doc_id": 477903, "boundaries": [3, 5, 9, 19, 23, 29]}
+{"doc_id": 480290, "boundaries": [10, 19]}
+{"doc_id": 483488, "boundaries": [4, 9, 15, 24]}
+{"doc_id": 487784, "boundaries": [6]}
+{"doc_id": 489729, "boundaries": [6, 15, 21]}
+{"doc_id": 496674, "boundaries": [8, 14, 18, 24, 31]}
+{"doc_id": 497367, "boundaries": [11, 15, 22, 28]}
+{"doc_id": 497890, "boundaries": [4, 10]}
+{"doc_id": 502316, "boundaries": [5]}
+{"doc_id": 503376, "boundaries": [4, 10]}
+{"doc_id": 518693, "boundaries": [7, 13, 17, 23, 26, 37, 48, 55]}
+{"doc_id": 520542, "boundaries": [3, 12, 19, 24]}
+{"doc_id": 522064, "boundaries": [8, 16]}
+{"doc_id": 522634, "boundaries": [5, 11]}
+{"doc_id": 528491, "boundaries": [9, 18, 31, 37, 45, 56, 62]}
+{"doc_id": 531096, "boundaries": [3, 15]}
+{"doc_id": 537988, "boundaries": [7, 16, 29, 33]}
+{"doc_id": 542217, "boundaries": [7, 11, 17]}
+{"doc_id": 542692, "boundaries": [13, 19, 27, 38, 46]}
+{"doc_id": 547247, "boundaries": [3]}
+{"doc_id": 547304, "boundaries": [15]}
+{"doc_id": 550628, "boundaries": [6, 13, 19, 24]}
+{"doc_id": 555081, "boundaries": [3, 5, 7, 12]}
+{"doc_id": 558379, "boundaries": [4, 6, 9]}
+{"doc_id": 560164, "boundaries": [7, 15]}
+{"doc_id": 562259, "boundaries": [3, 11]}
+{"doc_id": 563998, "boundaries": [3, 10, 14, 20, 27]}
+{"doc_id": 564779, "boundaries": [5, 11, 15, 20, 23, 28]}
+{"doc_id": 574214, "boundaries": [4, 9]}
+{"doc_id": 577500, "boundaries": [3]}
+{"doc_id": 591615, "boundaries": [3, 11, 18, 27, 32, 44, 48]}
+{"doc_id": 594137, "boundaries": [4]}
+{"doc_id": 603717, "boundaries": [3, 9]}
+{"doc_id": 611651, "boundaries": [10]}
+{"doc_id": 612128, "boundaries": [3, 9, 13, 19]}
+{"doc_id": 612868, "boundaries": [6]}
+{"doc_id": 619881, "boundaries": [7]}
+{"doc_id": 633238, "boundaries": [5]}
+{"doc_id": 638288, "boundaries": [3, 14, 20, 26, 30]}
+{"doc_id": 641160, "boundaries": [3]}
+{"doc_id": 641954, "boundaries": [3, 11]}
+{"doc_id": 643020, "boundaries": [4, 13, 22, 26, 31]}
+{"doc_id": 646120, "boundaries": [7]}
+{"doc_id": 654318, "boundaries": [3]}
+{"doc_id": 659688, "boundaries": [3, 8]}
+{"doc_id": 663729, "boundaries": [6, 12]}
+{"doc_id": 669041, "boundaries": [7, 20, 26]}
+{"doc_id": 671557, "boundaries": [3, 6]}
+{"doc_id": 677361, "boundaries": [6]}
+{"doc_id": 677733, "boundaries": [3]}
+{"doc_id": 679929, "boundaries": [3, 8]}
+{"doc_id": 699781, "boundaries": [9, 13, 17, 26, 33]}
+{"doc_id": 702013, "boundaries": [3, 9]}
+{"doc_id": 711738, "boundaries": [3, 10, 17, 22, 25]}
+{"doc_id": 724800, "boundaries": [6, 13]}
+{"doc_id": 724839, "boundaries": [3, 12]}
+{"doc_id": 727643, "boundaries": [3, 9, 12, 17]}
+{"doc_id": 732323, "boundaries": [3, 10, 17]}
+{"doc_id": 733264, "boundaries": [3, 13]}
+{"doc_id": 735722, "boundaries": [4, 11]}
+{"doc_id": 740757, "boundaries": [3, 8, 15]}
+{"doc_id": 744175, "boundaries": [3]}
+{"doc_id": 750744, "boundaries": [4, 8]}
+{"doc_id": 750943, "boundaries": [9, 18]}
+{"doc_id": 754362, "boundaries": [3, 9]}
+{"doc_id": 756775, "boundaries": [5, 9, 21]}
+{"doc_id": 763596, "boundaries": [6, 22, 30, 35]}
+{"doc_id": 774544, "boundaries": [6, 12, 17]}
+{"doc_id": 778136, "boundaries": [6, 15]}
+{"doc_id": 785045, "boundaries": [6, 14, 19]}
+{"doc_id": 792684, "boundaries": [3, 7, 12]}
+{"doc_id": 798426, "boundaries": [3, 10, 18]}
+{"doc_id": 803610, "boundaries": [7, 11, 17, 24, 30, 37, 39]}
+{"doc_id": 827622, "boundaries": [7]}
+{"doc_id": 835636, "boundaries": [4, 10]}
+{"doc_id": 841212, "boundaries": [10]}
+{"doc_id": 848457, "boundaries": [7, 13, 17, 24]}
+{"doc_id": 853119, "boundaries": [5]}
+{"doc_id": 854541, "boundaries": [4, 11]}
+{"doc_id": 873904, "boundaries": [7, 13]}
+{"doc_id": 880197, "boundaries": [7, 12]}
+{"doc_id": 887241, "boundaries": [3, 9]}
+{"doc_id": 894406, "boundaries": [5, 12, 19, 21, 25, 29]}
+{"doc_id": 894850, "boundaries": [3, 14, 23, 28, 36, 45]}
+{"doc_id": 898410, "boundaries": [3]}
+{"doc_id": 900337, "boundaries": [5, 9, 14]}
+{"doc_id": 912906, "boundaries": [5]}
+{"doc_id": 919000, "boundaries": [8, 17, 24, 29]}
+{"doc_id": 922554, "boundaries": [3, 8]}
+{"doc_id": 923219, "boundaries": [6]}
+{"doc_id": 926455, "boundaries": [3, 12]}
+{"doc_id": 954886, "boundaries": [9]}
+{"doc_id": 967992, "boundaries": [6]}
+{"doc_id": 970305, "boundaries": [6]}
+{"doc_id": 989605, "boundaries": [3, 9]}
+{"doc_id": 989851, "boundaries": [6, 14]}
+{"doc_id": 998255, "boundaries": [7, 14, 19]}
+{"doc_id": 1005803, "boundaries": [5]}
+{"doc_id": 1014062, "boundaries": [8, 10]}
+{"doc_id": 1017819, "boundaries": [3, 11, 18, 24]}
+{"doc_id": 1019164, "boundaries": [3, 6]}
+{"doc_id": 1029333, "boundaries": [4]}
+{"doc_id": 1038970, "boundaries": [6]}
+{"doc_id": 1044089, "boundaries": [6, 10]}
+{"doc_id": 1044538, "boundaries": [7, 12, 19, 27, 31, 42]}
+{"doc_id": 1045735, "boundaries": [3, 8, 12]}
+{"doc_id": 1049650, "boundaries": [6]}
+{"doc_id": 1055319, "boundaries": [7, 10]}
+{"doc_id": 1062914, "boundaries": [3, 11]}
+{"doc_id": 1070560, "boundaries": [4, 11]}
+{"doc_id": 1082732, "boundaries": [6, 11]}
+{"doc_id": 1096732, "boundaries": [8, 11]}
+{"doc_id": 1098055, "boundaries": [7, 14]}
+{"doc_id": 1103866, "boundaries": [9, 18, 23, 32, 41, 50, 55, 60, 65, 69]}
+{"doc_id": 1113883, "boundaries": [4]}
+{"doc_id": 1120739, "boundaries": [8, 12]}
+{"doc_id": 1122266, "boundaries": [3, 8, 14]}
+{"doc_id": 1124261, "boundaries": [5, 12]}
+{"doc_id": 1141434, "boundaries": [3, 10]}
+{"doc_id": 1148843, "boundaries": [4]}
+{"doc_id": 1155645, "boundaries": [5]}
+{"doc_id": 1157193, "boundaries": [3, 9]}
+{"doc_id": 1165416, "boundaries": [6]}
+{"doc_id": 1168845, "boundaries": [8, 13, 18]}
+{"doc_id": 1191229, "boundaries": [4]}
+{"doc_id": 1203619, "boundaries": [7, 18]}
+{"doc_id": 1234174, "boundaries": [3]}
+{"doc_id": 1243374, "boundaries": [3, 14, 21]}
+{"doc_id": 1251285, "boundaries": [3, 13]}
+{"doc_id": 1252929, "boundaries": [4, 9, 18, 22]}
+{"doc_id": 1253388, "boundaries": [6, 12, 21]}
+{"doc_id": 1264088, "boundaries": [3, 10, 17]}
+{"doc_id": 1266659, "boundaries": [3, 9, 15]}
+{"doc_id": 1270142, "boundaries": [4]}
+{"doc_id": 1272009, "boundaries": [4, 11]}
+{"doc_id": 1272120, "boundaries": [5, 10]}
+{"doc_id": 1272748, "boundaries": [13, 20, 26, 32]}
+{"doc_id": 1275698, "boundaries": [3, 10]}
+{"doc_id": 1276423, "boundaries": [5, 21]}
+{"doc_id": 1280923, "boundaries": [7, 11]}
+{"doc_id": 1284973, "boundaries": [3, 7, 12, 18, 26]}
+{"doc_id": 1300375, "boundaries": [6, 15, 20]}
+{"doc_id": 1302886, "boundaries": [5, 10, 14]}
+{"doc_id": 1321020, "boundaries": [4]}
+{"doc_id": 1326776, "boundaries": [6, 12, 18, 23]}
+{"doc_id": 1331060, "boundaries": [7, 13, 23, 32]}
+{"doc_id": 1331214, "boundaries": [6, 15, 22]}
+{"doc_id": 1332489, "boundaries": [4, 14, 21]}
+{"doc_id": 1343577, "boundaries": [4]}
+{"doc_id": 1345789, "boundaries": [3, 10, 17, 22]}
+{"doc_id": 1351347, "boundaries": [3, 11]}
+{"doc_id": 1356461, "boundaries": [6, 20, 27, 31]}
+{"doc_id": 1356558, "boundaries": [6]}
+{"doc_id": 1364808, "boundaries": [3, 7]}
+{"doc_id": 1367442, "boundaries": [6, 14, 21]}
+{"doc_id": 1374379, "boundaries": [4, 11]}
+{"doc_id": 1377155, "boundaries": [9]}
+{"doc_id": 1378269, "boundaries": [11, 15, 20, 24, 32]}
+{"doc_id": 1384945, "boundaries": [6, 10]}
+{"doc_id": 1389108, "boundaries": [3, 10]}
+{"doc_id": 1417668, "boundaries": [6, 13]}
+{"doc_id": 1424660, "boundaries": [6, 13]}
+{"doc_id": 1443322, "boundaries": [8, 10, 14, 27]}
+{"doc_id": 1448196, "boundaries": [3, 9]}
+{"doc_id": 1454843, "boundaries": [3, 5, 11]}
+{"doc_id": 1461321, "boundaries": [5]}
+{"doc_id": 1464020, "boundaries": [7, 15]}
+{"doc_id": 1469952, "boundaries": [10]}
+{"doc_id": 1485631, "boundaries": [6, 9]}
+{"doc_id": 1492838, "boundaries": [6]}
+{"doc_id": 1495540, "boundaries": [4]}
+{"doc_id": 1499099, "boundaries": [3, 12, 20]}
+{"doc_id": 1500220, "boundaries": [7, 17]}
+{"doc_id": 1503221, "boundaries": [5, 10]}
+{"doc_id": 1507641, "boundaries": [9, 19]}
+{"doc_id": 1518288, "boundaries": [7, 14, 23, 32]}
+{"doc_id": 1522693, "boundaries": [3, 8]}
+{"doc_id": 1551456, "boundaries": [6]}
+{"doc_id": 1563339, "boundaries": [6]}
+{"doc_id": 1565305, "boundaries": [4]}
+{"doc_id": 1583381, "boundaries": [3, 9]}
+{"doc_id": 1584155, "boundaries": [9]}
+{"doc_id": 1587708, "boundaries": [3, 6]}
+{"doc_id": 1597944, "boundaries": [6]}
+{"doc_id": 1598021, "boundaries": [3, 8, 15]}
+{"doc_id": 1601418, "boundaries": [7]}
+{"doc_id": 1611655, "boundaries": [3]}
+{"doc_id": 1617446, "boundaries": [6, 10]}
+{"doc_id": 1625178, "boundaries": [6, 11, 21]}
+{"doc_id": 1626580, "boundaries": [8, 13, 18, 23, 30]}
+{"doc_id": 1631804, "boundaries": [3, 17]}
+{"doc_id": 1643747, "boundaries": [3, 8, 12]}
+{"doc_id": 1657311, "boundaries": [3, 9]}
+{"doc_id": 1659013, "boundaries": [3, 8]}
+{"doc_id": 1660692, "boundaries": [3, 10]}
+{"doc_id": 1664943, "boundaries": [7]}
+{"doc_id": 1668192, "boundaries": [5, 9, 15, 25, 29]}
+{"doc_id": 1668482, "boundaries": [3, 9, 14]}
+{"doc_id": 1673543, "boundaries": [4]}
+{"doc_id": 1682298, "boundaries": [3, 7]}
+{"doc_id": 1682451, "boundaries": [3, 14, 19]}
+{"doc_id": 1694580, "boundaries": [3, 11, 21, 29]}
+{"doc_id": 1699957, "boundaries": [6]}
+{"doc_id": 1700594, "boundaries": [5, 11, 19, 31, 39, 48]}
+{"doc_id": 1702547, "boundaries": [4, 11, 16, 22, 27]}
+{"doc_id": 1706399, "boundaries": [5, 12]}
+{"doc_id": 1712139, "boundaries": [8]}
+{"doc_id": 1721617, "boundaries": [8, 13]}
+{"doc_id": 1759143, "boundaries": [4, 13]}
+{"doc_id": 1769020, "boundaries": [3, 8, 13]}
+{"doc_id": 1769852, "boundaries": [7, 13, 20, 25, 32]}
+{"doc_id": 1774750, "boundaries": [4, 8, 18]}
+{"doc_id": 1780756, "boundaries": [3]}
+{"doc_id": 1795619, "boundaries": [7, 23, 27, 33, 38]}
+{"doc_id": 1800949, "boundaries": [8, 13]}
+{"doc_id": 1807286, "boundaries": [3, 8]}
+{"doc_id": 1821771, "boundaries": [8]}
+{"doc_id": 1822075, "boundaries": [3, 12]}
+{"doc_id": 1822857, "boundaries": [11, 25]}
+{"doc_id": 1827745, "boundaries": [7]}
+{"doc_id": 1859519, "boundaries": [5, 15, 19]}
+{"doc_id": 1874769, "boundaries": [7]}
+{"doc_id": 1879423, "boundaries": [4, 11, 20]}
+{"doc_id": 1884726, "boundaries": [4]}
+{"doc_id": 1886707, "boundaries": [5]}
+{"doc_id": 1904897, "boundaries": [4, 12, 18]}
+{"doc_id": 1905897, "boundaries": [3, 9, 12]}
+{"doc_id": 1915560, "boundaries": [3, 9, 14, 19]}
+{"doc_id": 1921242, "boundaries": [5, 12, 16, 21]}
+{"doc_id": 1922535, "boundaries": [7, 13]}
+{"doc_id": 1928055, "boundaries": [4, 7, 12, 20, 25]}
+{"doc_id": 1944758, "boundaries": [9, 12, 21, 25, 32]}
+{"doc_id": 1949450, "boundaries": [3, 11]}
+{"doc_id": 1952789, "boundaries": [5]}
+{"doc_id": 1956681, "boundaries": [3, 8, 10, 15]}
+{"doc_id": 1966096, "boundaries": [9]}
+{"doc_id": 1988134, "boundaries": [3, 7]}
+{"doc_id": 1994999, "boundaries": [3, 7]}
+{"doc_id": 2027219, "boundaries": [3]}
+{"doc_id": 2046281, "boundaries": [5, 10, 17, 21]}
+{"doc_id": 2067091, "boundaries": [9]}
+{"doc_id": 2069581, "boundaries": [6, 10, 14, 18]}
+{"doc_id": 2077466, "boundaries": [7]}
+{"doc_id": 2083153, "boundaries": [5, 11, 14]}
+{"doc_id": 2095405, "boundaries": [5, 12, 17]}
+{"doc_id": 2098798, "boundaries": [8]}
+{"doc_id": 2100885, "boundaries": [3, 7, 13]}
+{"doc_id": 2108957, "boundaries": [3, 8]}
+{"doc_id": 2113492, "boundaries": [3]}
+{"doc_id": 2115308, "boundaries": [3, 8, 13, 19]}
+{"doc_id": 2116180, "boundaries": [8]}
+{"doc_id": 2168700, "boundaries": [3, 10, 14, 20]}
+{"doc_id": 2172155, "boundaries": [3, 8]}
+{"doc_id": 2174011, "boundaries": [3, 8, 13, 17]}
+{"doc_id": 2178880, "boundaries": [4, 12, 20, 30]}
+{"doc_id": 2179446, "boundaries": [5, 11]}
+{"doc_id": 2182256, "boundaries": [7, 13, 17, 22]}
+{"doc_id": 2195549, "boundaries": [3, 6]}
+{"doc_id": 2204891, "boundaries": [3, 11]}
+{"doc_id": 2213275, "boundaries": [3, 9, 14]}
+{"doc_id": 2225011, "boundaries": [4, 8, 15, 25, 31, 42, 46]}
+{"doc_id": 2225882, "boundaries": [7, 17, 23, 29, 37]}
+{"doc_id": 2234230, "boundaries": [7, 11]}
+{"doc_id": 2236976, "boundaries": [13, 20]}
+{"doc_id": 2260933, "boundaries": [9]}
+{"doc_id": 2271263, "boundaries": [4, 10, 20]}
+{"doc_id": 2272880, "boundaries": [3, 7, 13, 18]}
+{"doc_id": 2275030, "boundaries": [3, 6]}
+{"doc_id": 2285000, "boundaries": [6, 15, 20, 29]}
+{"doc_id": 2287166, "boundaries": [7, 11, 17, 27]}
+{"doc_id": 2288605, "boundaries": [5]}
+{"doc_id": 2320958, "boundaries": [3, 6, 13, 21, 25, 30]}
+{"doc_id": 2332892, "boundaries": [3, 8]}
+{"doc_id": 2336164, "boundaries": [3, 9]}
+{"doc_id": 2339579, "boundaries": [6, 10, 17]}
+{"doc_id": 2339999, "boundaries": [8]}
+{"doc_id": 2377422, "boundaries": [6, 11, 16]}
+{"doc_id": 2377550, "boundaries": [10, 17]}
+{"doc_id": 2383703, "boundaries": [3, 10, 14, 23, 30, 36]}
+{"doc_id": 2388159, "boundaries": [3, 5, 10, 13]}
+{"doc_id": 2404105, "boundaries": [3, 13]}
+{"doc_id": 2408688, "boundaries": [8]}
+{"doc_id": 2419849, "boundaries": [8]}
+{"doc_id": 2420153, "boundaries": [10, 16]}
+{"doc_id": 2424134, "boundaries": [3, 11]}
+{"doc_id": 2430405, "boundaries": [6, 10]}
+{"doc_id": 2438874, "boundaries": [4, 8, 13, 19]}
+{"doc_id": 2451448, "boundaries": [3, 8, 13]}
+{"doc_id": 2454800, "boundaries": [6]}
+{"doc_id": 2456378, "boundaries": [3, 6, 13, 18, 26]}
+{"doc_id": 2460052, "boundaries": [3, 12]}
+{"doc_id": 2470424, "boundaries": [3]}
+{"doc_id": 2486786, "boundaries": [7, 18, 24]}
+{"doc_id": 2498045, "boundaries": [4, 8, 13]}
+{"doc_id": 2525038, "boundaries": [9]}
+{"doc_id": 2542033, "boundaries": [4, 10]}
+{"doc_id": 2542775, "boundaries": [8]}
+{"doc_id": 2543857, "boundaries": [3]}
+{"doc_id": 2555092, "boundaries": [9, 14, 18, 24]}
+{"doc_id": 2567305, "boundaries": [3, 6]}
+{"doc_id": 2576133, "boundaries": [7, 17]}
+{"doc_id": 2578024, "boundaries": [3, 9]}
+{"doc_id": 2618778, "boundaries": [3, 7]}
+{"doc_id": 2644369, "boundaries": [7]}
+{"doc_id": 2648507, "boundaries": [5, 9]}
+{"doc_id": 2648631, "boundaries": [3, 9, 13, 18]}
+{"doc_id": 2650850, "boundaries": [3]}
+{"doc_id": 2651752, "boundaries": [3]}
+{"doc_id": 2653407, "boundaries": [13, 21]}
+{"doc_id": 2654262, "boundaries": [5]}
+{"doc_id": 2659163, "boundaries": [9]}
+{"doc_id": 2662004, "boundaries": [6]}
+{"doc_id": 2671227, "boundaries": [4, 10]}
+{"doc_id": 2672499, "boundaries": [4, 10]}
+{"doc_id": 2684988, "boundaries": [5, 10, 17]}
+{"doc_id": 2713808, "boundaries": [4, 8]}
+{"doc_id": 2719714, "boundaries": [5]}
+{"doc_id": 2719832, "boundaries": [4, 11]}
+{"doc_id": 2722301, "boundaries": [5, 10]}
+{"doc_id": 2746504, "boundaries": [6, 18, 21, 29]}
+{"doc_id": 2748812, "boundaries": [7, 13, 17]}
+{"doc_id": 2784530, "boundaries": [3, 10, 18]}
+{"doc_id": 2798842, "boundaries": [6, 11]}
+{"doc_id": 2817344, "boundaries": [7]}
+{"doc_id": 2836155, "boundaries": [5, 9, 17, 25]}
+{"doc_id": 2879165, "boundaries": [4, 6, 10, 14]}
+{"doc_id": 2894694, "boundaries": [8, 17]}
+{"doc_id": 2895199, "boundaries": [6, 10, 18, 29, 34, 40, 49, 58]}
+{"doc_id": 2915538, "boundaries": [4, 12, 17]}
+{"doc_id": 2916179, "boundaries": [4]}
+{"doc_id": 2919782, "boundaries": [7, 12, 19, 27]}
+{"doc_id": 2922853, "boundaries": [3, 11, 15]}
+{"doc_id": 2956216, "boundaries": [7, 13, 16, 18, 20]}
+{"doc_id": 2961171, "boundaries": [3, 11, 20, 23]}
+{"doc_id": 2978946, "boundaries": [5, 10, 16]}
+{"doc_id": 3001378, "boundaries": [3, 8]}
+{"doc_id": 3014705, "boundaries": [3, 11, 16, 25]}
+{"doc_id": 3025500, "boundaries": [4]}
+{"doc_id": 3084928, "boundaries": [3, 7, 13]}
+{"doc_id": 3085688, "boundaries": [3]}
+{"doc_id": 3094835, "boundaries": [4, 8, 13]}
+{"doc_id": 3158332, "boundaries": [3, 6, 11, 16]}
+{"doc_id": 3205662, "boundaries": [3, 7, 13, 19, 27, 36]}
+{"doc_id": 3212725, "boundaries": [4, 11]}
+{"doc_id": 3223442, "boundaries": []}
+{"doc_id": 3244031, "boundaries": [3, 7, 17, 23, 29, 36, 44]}
+{"doc_id": 3245555, "boundaries": [7]}
+{"doc_id": 3264625, "boundaries": [3, 7, 12, 19]}
+{"doc_id": 3293804, "boundaries": [3, 9]}
+{"doc_id": 3301622, "boundaries": [10]}
+{"doc_id": 3304131, "boundaries": [5]}
+{"doc_id": 3305274, "boundaries": [3, 9, 16]}
+{"doc_id": 3315023, "boundaries": [3, 8]}
+{"doc_id": 3336195, "boundaries": [5]}
+{"doc_id": 3339919, "boundaries": [9, 23]}
+{"doc_id": 3347925, "boundaries": [4]}
+{"doc_id": 3505823, "boundaries": [5, 9, 16]}
+{"doc_id": 3509773, "boundaries": [3, 13, 18, 24, 28, 36]}
+{"doc_id": 3522879, "boundaries": [7]}
+{"doc_id": 3556522, "boundaries": [3, 12, 21, 27, 34, 37, 41, 46]}
+{"doc_id": 3577558, "boundaries": [12, 19]}
+{"doc_id": 3580581, "boundaries": [7]}
+{"doc_id": 3596297, "boundaries": [9]}
+{"doc_id": 3615418, "boundaries": [5, 10]}
+{"doc_id": 3647682, "boundaries": [10, 14, 18, 23, 35, 39]}
+{"doc_id": 3674043, "boundaries": [8, 12, 16]}
+{"doc_id": 3676479, "boundaries": [3, 7, 15, 22, 27, 31, 38, 44]}
+{"doc_id": 3694303, "boundaries": [6]}
+{"doc_id": 3720877, "boundaries": [4, 10, 16]}
+{"doc_id": 3786835, "boundaries": [4, 14]}
+{"doc_id": 3794176, "boundaries": []}
+{"doc_id": 3803393, "boundaries": [7, 15]}
+{"doc_id": 3819091, "boundaries": [3, 10, 14]}
+{"doc_id": 3850060, "boundaries": [10, 21, 30]}
+{"doc_id": 3877621, "boundaries": [5]}
+{"doc_id": 3890063, "boundaries": [9, 13, 23]}
+{"doc_id": 3892326, "boundaries": [7, 12]}
+{"doc_id": 3893898, "boundaries": [8, 12, 18, 27]}
+{"doc_id": 3910120, "boundaries": [7, 12, 20]}
+{"doc_id": 3930749, "boundaries": [4, 6, 11, 15]}
+{"doc_id": 3951105, "boundaries": [3]}
+{"doc_id": 3964439, "boundaries": [5, 8, 10, 15]}
+{"doc_id": 3998025, "boundaries": [7, 17]}
+{"doc_id": 4012412, "boundaries": [6]}
+{"doc_id": 4022273, "boundaries": [3, 6, 13, 19]}
+{"doc_id": 4036172, "boundaries": [4, 11, 15, 21, 27]}
+{"doc_id": 4038960, "boundaries": [3]}
+{"doc_id": 4058935, "boundaries": [5]}
+{"doc_id": 4060452, "boundaries": [10, 19, 26, 43, 48, 53, 66, 76]}
+{"doc_id": 4107511, "boundaries": [3, 11]}
+{"doc_id": 4120271, "boundaries": [9, 15, 22, 30]}
+{"doc_id": 4147746, "boundaries": [5]}
+{"doc_id": 4185859, "boundaries": [8]}
+{"doc_id": 4186115, "boundaries": [5]}
+{"doc_id": 4190992, "boundaries": [6, 9, 25, 31, 38, 44]}
+{"doc_id": 4224429, "boundaries": [4, 8, 16]}
+{"doc_id": 4245849, "boundaries": [3]}
+{"doc_id": 4274271, "boundaries": [4, 8, 17, 19, 23]}
+{"doc_id": 4337370, "boundaries": [6]}
+{"doc_id": 4337707, "boundaries": [5, 9, 17, 22]}
+{"doc_id": 4362030, "boundaries": [12, 19, 23, 28, 30]}
+{"doc_id": 4396747, "boundaries": [6, 10]}
+{"doc_id": 4402327, "boundaries": [5]}
+{"doc_id": 4431068, "boundaries": [9]}
+{"doc_id": 4478550, "boundaries": [5, 9, 13]}
+{"doc_id": 4483446, "boundaries": [8, 20, 27]}
+{"doc_id": 4488014, "boundaries": [5, 9]}
+{"doc_id": 4498963, "boundaries": [8, 13, 21, 31, 35]}
+{"doc_id": 4562875, "boundaries": [7, 18, 25]}
+{"doc_id": 4576793, "boundaries": [4, 8, 12]}
+{"doc_id": 4662160, "boundaries": [6, 12, 16]}
+{"doc_id": 4670122, "boundaries": [3, 7]}
+{"doc_id": 4673167, "boundaries": [3, 8]}
+{"doc_id": 4692034, "boundaries": [10]}
+{"doc_id": 4743335, "boundaries": [5, 11, 20, 24, 29]}
+{"doc_id": 4752009, "boundaries": [5, 14]}
+{"doc_id": 4776318, "boundaries": [4, 11, 15, 24]}
+{"doc_id": 4791264, "boundaries": [6, 13]}
+{"doc_id": 4834002, "boundaries": [5]}
+{"doc_id": 4834368, "boundaries": [6, 11]}
+{"doc_id": 4850159, "boundaries": [8, 15, 20, 25, 32, 37, 43]}
+{"doc_id": 4852913, "boundaries": [3]}
+{"doc_id": 4890456, "boundaries": [9]}
+{"doc_id": 4901082, "boundaries": [7]}
+{"doc_id": 4901717, "boundaries": [8]}
+{"doc_id": 4943679, "boundaries": [4, 9]}
+{"doc_id": 4953342, "boundaries": [7]}
+{"doc_id": 4953438, "boundaries": [6, 13, 19, 26]}
+{"doc_id": 4959613, "boundaries": [3, 10]}
+{"doc_id": 4960284, "boundaries": [5]}
+{"doc_id": 4961073, "boundaries": [3, 9, 13, 17]}
+{"doc_id": 4965991, "boundaries": [5, 9, 16]}
+{"doc_id": 4988155, "boundaries": [3]}
+{"doc_id": 5046965, "boundaries": [3, 8, 15]}
+{"doc_id": 5068752, "boundaries": [3]}
+{"doc_id": 5093277, "boundaries": [3, 11, 21]}
+{"doc_id": 5106955, "boundaries": [10]}
+{"doc_id": 5107224, "boundaries": [5]}
+{"doc_id": 5108489, "boundaries": [5, 13]}
+{"doc_id": 5122011, "boundaries": [6, 13, 19, 26]}
+{"doc_id": 5146860, "boundaries": [5, 9, 16]}
+{"doc_id": 5181524, "boundaries": [4, 10, 17, 22]}
+{"doc_id": 5186633, "boundaries": [8]}
+{"doc_id": 5192444, "boundaries": [6]}
+{"doc_id": 5221945, "boundaries": [7, 13, 22]}
+{"doc_id": 5261540, "boundaries": [3, 6]}
+{"doc_id": 5271577, "boundaries": [7]}
+{"doc_id": 5277324, "boundaries": [3, 8]}
+{"doc_id": 5289101, "boundaries": [7]}
+{"doc_id": 5298906, "boundaries": [6]}
+{"doc_id": 5311605, "boundaries": [6]}
+{"doc_id": 5326585, "boundaries": [3, 7]}
+{"doc_id": 5338721, "boundaries": [11]}
+{"doc_id": 5368181, "boundaries": [5, 10, 15]}
+{"doc_id": 5462343, "boundaries": [8]}
+{"doc_id": 5467488, "boundaries": [11, 16]}
+{"doc_id": 5483578, "boundaries": [7, 14]}
+{"doc_id": 5516098, "boundaries": [3, 13, 18, 24, 31]}
+{"doc_id": 5516138, "boundaries": [4]}
+{"doc_id": 5516371, "boundaries": [8]}
+{"doc_id": 5567706, "boundaries": [5]}
+{"doc_id": 5576339, "boundaries": [3, 7, 9, 13, 20]}
+{"doc_id": 5577253, "boundaries": [4, 8]}
+{"doc_id": 5579082, "boundaries": [4, 11, 16]}
+{"doc_id": 5635276, "boundaries": [3]}
+{"doc_id": 5655290, "boundaries": [12]}
+{"doc_id": 5661018, "boundaries": [7, 14]}
+{"doc_id": 5714556, "boundaries": [4, 9, 14]}
+{"doc_id": 5717866, "boundaries": [8]}
+{"doc_id": 5719013, "boundaries": [3]}
+{"doc_id": 5738820, "boundaries": [8, 12]}
+{"doc_id": 5768976, "boundaries": [3, 7]}
+{"doc_id": 5773034, "boundaries": [8]}
+{"doc_id": 5778805, "boundaries": [5]}
+{"doc_id": 5818420, "boundaries": [5]}
+{"doc_id": 5823201, "boundaries": [6, 16]}
+{"doc_id": 5827968, "boundaries": [3, 8, 13, 18, 22]}
+{"doc_id": 5846563, "boundaries": [3]}
+{"doc_id": 5943163, "boundaries": [6]}
+{"doc_id": 5951839, "boundaries": [3, 8]}
+{"doc_id": 5952015, "boundaries": [5]}
+{"doc_id": 5952696, "boundaries": [5]}
+{"doc_id": 5962715, "boundaries": [5, 10]}
+{"doc_id": 5997056, "boundaries": [3, 9]}
+{"doc_id": 6028768, "boundaries": [11, 15, 21]}
+{"doc_id": 6084858, "boundaries": [3]}
+{"doc_id": 6091947, "boundaries": [5, 10]}
+{"doc_id": 6134720, "boundaries": [5, 12]}
+{"doc_id": 6141018, "boundaries": [3, 11]}
+{"doc_id": 6141125, "boundaries": []}
+{"doc_id": 6148810, "boundaries": [6, 12, 15]}
+{"doc_id": 6153215, "boundaries": [3, 9]}
+{"doc_id": 6156792, "boundaries": [4]}
+{"doc_id": 6161000, "boundaries": [4]}
+{"doc_id": 6175629, "boundaries": [5, 10]}
+{"doc_id": 6194141, "boundaries": [5]}
+{"doc_id": 6251525, "boundaries": [7, 12, 17]}
+{"doc_id": 6257648, "boundaries": [11, 17, 21]}
+{"doc_id": 6304425, "boundaries": [3, 12, 18]}
+{"doc_id": 6418587, "boundaries": [8, 15]}
+{"doc_id": 6495534, "boundaries": [3, 8, 16, 25]}
+{"doc_id": 6531143, "boundaries": [4]}
+{"doc_id": 6545069, "boundaries": [3, 10, 17]}
+{"doc_id": 6597215, "boundaries": [4, 11, 18, 21]}
+{"doc_id": 6599979, "boundaries": [6, 13, 15]}
+{"doc_id": 6605217, "boundaries": [3]}
+{"doc_id": 6606562, "boundaries": [3, 9]}
+{"doc_id": 6608332, "boundaries": [4]}
+{"doc_id": 6737561, "boundaries": [4, 7, 16]}
+{"doc_id": 6745630, "boundaries": [6]}
+{"doc_id": 6757083, "boundaries": [6, 11, 15]}
+{"doc_id": 6761245, "boundaries": [5, 8]}
+{"doc_id": 6771461, "boundaries": [4, 8]}
+{"doc_id": 6790772, "boundaries": [7, 13, 22, 28, 31, 36]}
+{"doc_id": 6793039, "boundaries": [3, 7, 9]}
+{"doc_id": 6810986, "boundaries": [5, 13]}
+{"doc_id": 6871224, "boundaries": [6, 12]}
+{"doc_id": 6941492, "boundaries": []}
+{"doc_id": 7000227, "boundaries": [5]}
+{"doc_id": 7008868, "boundaries": [3, 16, 26, 32, 44, 47, 64]}
+{"doc_id": 7045706, "boundaries": [5, 10]}
+{"doc_id": 7051703, "boundaries": [4, 10]}
+{"doc_id": 7079614, "boundaries": [7]}
+{"doc_id": 7105825, "boundaries": [3]}
+{"doc_id": 7139940, "boundaries": [9]}
+{"doc_id": 7250013, "boundaries": [7]}
+{"doc_id": 7329276, "boundaries": [5]}
+{"doc_id": 7401066, "boundaries": [5, 9, 14]}
+{"doc_id": 7498377, "boundaries": [4]}
+{"doc_id": 7523908, "boundaries": [3, 10]}
+{"doc_id": 7539256, "boundaries": [5, 12]}
+{"doc_id": 7542154, "boundaries": [8]}
+{"doc_id": 7723284, "boundaries": [3, 8, 10, 15]}
+{"doc_id": 7791477, "boundaries": [5, 10]}
+{"doc_id": 7859630, "boundaries": [7]}
+{"doc_id": 7872057, "boundaries": [4]}
+{"doc_id": 7952447, "boundaries": [8, 19, 32]}
+{"doc_id": 7954643, "boundaries": [3, 8, 18, 24, 29, 33, 40, 46, 54, 59, 65, 72, 77, 83]}
+{"doc_id": 7999204, "boundaries": [4, 14]}
+{"doc_id": 8084744, "boundaries": [3, 9, 17, 23]}
+{"doc_id": 8235380, "boundaries": [4, 9]}
+{"doc_id": 8245357, "boundaries": [9]}
+{"doc_id": 8311353, "boundaries": [5, 10]}
+{"doc_id": 8373298, "boundaries": [4]}
+{"doc_id": 8422745, "boundaries": [3, 10]}
+{"doc_id": 8689313, "boundaries": [4]}
+{"doc_id": 8736181, "boundaries": [5, 9]}
+{"doc_id": 8737274, "boundaries": [4, 13]}
+{"doc_id": 8811510, "boundaries": [3, 9, 18, 24]}
+{"doc_id": 8839825, "boundaries": [7, 16]}
+{"doc_id": 8870138, "boundaries": [5, 9, 17, 23, 27, 32, 41, 49, 53, 65]}
+{"doc_id": 8918557, "boundaries": [3, 8, 11]}
+{"doc_id": 8988869, "boundaries": []}
+{"doc_id": 8998405, "boundaries": [3, 7]}
+{"doc_id": 9015828, "boundaries": []}
+{"doc_id": 9031567, "boundaries": [3, 7]}
+{"doc_id": 9059047, "boundaries": [3, 8, 15]}
+{"doc_id": 9099613, "boundaries": [5, 12]}
+{"doc_id": 9125624, "boundaries": [5]}
+{"doc_id": 9225908, "boundaries": [9]}
+{"doc_id": 9240712, "boundaries": [4, 12, 16]}
+{"doc_id": 9247096, "boundaries": [5, 11, 17, 23]}
+{"doc_id": 9374354, "boundaries": [9]}
+{"doc_id": 9384401, "boundaries": [4, 8, 10]}
+{"doc_id": 9422148, "boundaries": [3]}
+{"doc_id": 9471812, "boundaries": [6]}
+{"doc_id": 9547161, "boundaries": [5]}
+{"doc_id": 9559737, "boundaries": [3, 10, 19]}
+{"doc_id": 9590407, "boundaries": [5]}
+{"doc_id": 9613688, "boundaries": [3, 8, 12]}
+{"doc_id": 9632350, "boundaries": [3, 7, 11]}
+{"doc_id": 9651551, "boundaries": [3, 8]}
+{"doc_id": 9675788, "boundaries": [5]}
+{"doc_id": 9691276, "boundaries": [3]}
+{"doc_id": 9728592, "boundaries": [7]}
+{"doc_id": 9759695, "boundaries": [5, 11, 21]}
+{"doc_id": 9823850, "boundaries": [3, 10]}
+{"doc_id": 9981777, "boundaries": [19, 24, 33, 40]}
+{"doc_id": 9993252, "boundaries": [4, 15, 22, 26, 32, 39]}
+{"doc_id": 9994929, "boundaries": [4, 10]}
+{"doc_id": 9997271, "boundaries": [5]}
+{"doc_id": 10015065, "boundaries": [6]}
+{"doc_id": 10107597, "boundaries": [3, 5, 7, 9]}
+{"doc_id": 10209795, "boundaries": [7, 11]}
+{"doc_id": 10261481, "boundaries": [6, 13]}
+{"doc_id": 10342496, "boundaries": [4]}
+{"doc_id": 10344307, "boundaries": [3, 8, 15, 24, 28]}
+{"doc_id": 10429990, "boundaries": [5, 9]}
+{"doc_id": 10490910, "boundaries": [5, 15]}
+{"doc_id": 10616634, "boundaries": [3, 8]}
+{"doc_id": 10637415, "boundaries": [8]}
+{"doc_id": 10684459, "boundaries": [3]}
+{"doc_id": 10739082, "boundaries": [4, 7]}
+{"doc_id": 10778122, "boundaries": [5, 9, 14]}
+{"doc_id": 10790932, "boundaries": [12, 16, 21]}
+{"doc_id": 10817356, "boundaries": [4, 14]}
+{"doc_id": 10823448, "boundaries": [7]}
+{"doc_id": 10830460, "boundaries": [8]}
+{"doc_id": 10949174, "boundaries": [6]}
+{"doc_id": 11141438, "boundaries": [7, 12, 17]}
+{"doc_id": 11160859, "boundaries": [6, 15, 19]}
+{"doc_id": 11168802, "boundaries": [6, 14, 18, 25, 32, 38, 44, 57, 64, 68, 79, 83]}
+{"doc_id": 11250054, "boundaries": [7]}
+{"doc_id": 11257566, "boundaries": [6]}
+{"doc_id": 11345653, "boundaries": [5]}
+{"doc_id": 11461860, "boundaries": [5, 8, 13, 24, 28, 36, 41, 47, 53, 59]}
+{"doc_id": 11558478, "boundaries": [4]}
+{"doc_id": 11654754, "boundaries": [8, 14]}
+{"doc_id": 11680405, "boundaries": [6]}
+{"doc_id": 11796827, "boundaries": [3, 14]}
+{"doc_id": 11842297, "boundaries": [7, 13]}
+{"doc_id": 11876055, "boundaries": [3]}
+{"doc_id": 11896199, "boundaries": [3]}
+{"doc_id": 11937545, "boundaries": [3]}
+{"doc_id": 11937937, "boundaries": [3, 10]}
+{"doc_id": 11938767, "boundaries": [4, 11]}
+{"doc_id": 12148193, "boundaries": [4, 10]}
+{"doc_id": 12236366, "boundaries": [6]}
+{"doc_id": 12245923, "boundaries": [3, 11, 18, 24]}
+{"doc_id": 12254716, "boundaries": [3]}
+{"doc_id": 12266051, "boundaries": [5]}
+{"doc_id": 12287365, "boundaries": [3, 12]}
+{"doc_id": 12291379, "boundaries": [3, 8]}
+{"doc_id": 12320795, "boundaries": [7, 15, 21, 26, 36, 43, 56, 62, 67, 73, 77, 83, 90, 96]}
+{"doc_id": 12429011, "boundaries": [3, 9, 18, 20, 24]}
+{"doc_id": 12445877, "boundaries": [6, 14]}
+{"doc_id": 12491222, "boundaries": [3]}
+{"doc_id": 12491469, "boundaries": [3]}
+{"doc_id": 12527061, "boundaries": [3, 6]}
+{"doc_id": 12542102, "boundaries": [6]}
+{"doc_id": 12557017, "boundaries": [3]}
+{"doc_id": 12605857, "boundaries": [3]}
+{"doc_id": 12634029, "boundaries": [3, 6]}
+{"doc_id": 12642194, "boundaries": [4, 8, 12, 17]}
+{"doc_id": 12697612, "boundaries": [5]}
+{"doc_id": 12720481, "boundaries": [8]}
+{"doc_id": 12807436, "boundaries": [3, 9, 14]}
+{"doc_id": 12838014, "boundaries": [7]}
+{"doc_id": 12848302, "boundaries": [7, 12, 22, 27]}
+{"doc_id": 12868138, "boundaries": [6]}
+{"doc_id": 12929508, "boundaries": [3]}
+{"doc_id": 13042641, "boundaries": [4]}
+{"doc_id": 13071851, "boundaries": [4, 8]}
+{"doc_id": 13172792, "boundaries": [5]}
+{"doc_id": 13230658, "boundaries": [8]}
+{"doc_id": 13330046, "boundaries": []}
+{"doc_id": 13332421, "boundaries": [5]}
+{"doc_id": 13387547, "boundaries": [5]}
+{"doc_id": 13397144, "boundaries": [6, 12]}
+{"doc_id": 13398707, "boundaries": [9]}
+{"doc_id": 13430709, "boundaries": [3, 8]}
+{"doc_id": 13438288, "boundaries": [5, 10]}
+{"doc_id": 13467503, "boundaries": [4, 10, 17]}
+{"doc_id": 13477276, "boundaries": [6, 12]}
+{"doc_id": 13754417, "boundaries": [5, 12]}
+{"doc_id": 13760174, "boundaries": [4]}
+{"doc_id": 13797019, "boundaries": [8, 12, 18, 27]}
+{"doc_id": 13884766, "boundaries": [3, 9]}
+{"doc_id": 13948911, "boundaries": [5, 11, 16]}
+{"doc_id": 13986671, "boundaries": [4, 8, 10]}
+{"doc_id": 14003237, "boundaries": [3, 10, 16]}
+{"doc_id": 14009950, "boundaries": [3, 8, 14, 19, 23, 27, 31, 35, 39]}
+{"doc_id": 14091187, "boundaries": [5]}
+{"doc_id": 14105559, "boundaries": [3, 12, 21]}
+{"doc_id": 14124773, "boundaries": [3, 12, 19, 32]}
+{"doc_id": 14183339, "boundaries": [5, 14]}
+{"doc_id": 14313855, "boundaries": [7]}
+{"doc_id": 14387330, "boundaries": [3, 5]}
+{"doc_id": 14413476, "boundaries": [4]}
+{"doc_id": 14421056, "boundaries": [4]}
+{"doc_id": 14506836, "boundaries": [3]}
+{"doc_id": 14686504, "boundaries": [9, 19, 27]}
+{"doc_id": 14687917, "boundaries": [5, 10]}
+{"doc_id": 14697130, "boundaries": [3, 10]}
+{"doc_id": 14861017, "boundaries": [8]}
+{"doc_id": 14893969, "boundaries": [6, 10, 20]}
+{"doc_id": 14904622, "boundaries": [6, 10]}
+{"doc_id": 15060172, "boundaries": [3, 7]}
+{"doc_id": 15219868, "boundaries": [6]}
+{"doc_id": 15340830, "boundaries": [4, 9]}
+{"doc_id": 15376170, "boundaries": [3, 11]}
+{"doc_id": 15465751, "boundaries": [7]}
+{"doc_id": 15497918, "boundaries": [9, 13, 21, 27, 37, 44]}
+{"doc_id": 15499452, "boundaries": [6]}
+{"doc_id": 15595259, "boundaries": [8]}
+{"doc_id": 15622077, "boundaries": [3, 10]}
+{"doc_id": 15725241, "boundaries": [4]}
+{"doc_id": 15840319, "boundaries": [5, 11, 18, 22, 30]}
+{"doc_id": 15864939, "boundaries": [6]}
+{"doc_id": 15946902, "boundaries": [6]}
+{"doc_id": 16026655, "boundaries": [6, 10, 13]}
+{"doc_id": 16086955, "boundaries": [6]}
+{"doc_id": 16267289, "boundaries": [7, 10]}
+{"doc_id": 16314428, "boundaries": [3, 10]}
+{"doc_id": 16557875, "boundaries": [6, 12, 14]}
+{"doc_id": 16650839, "boundaries": [7, 13]}
+{"doc_id": 16770605, "boundaries": [6]}
+{"doc_id": 16824609, "boundaries": [6]}
+{"doc_id": 16984662, "boundaries": [6]}
+{"doc_id": 17160947, "boundaries": [7, 11]}
+{"doc_id": 17249471, "boundaries": [10]}
+{"doc_id": 17257079, "boundaries": [10, 18]}
+{"doc_id": 17296496, "boundaries": [16, 26, 35]}
+{"doc_id": 17332273, "boundaries": [3, 11]}
+{"doc_id": 17428541, "boundaries": [4, 9]}
+{"doc_id": 17603449, "boundaries": [6, 10]}
+{"doc_id": 17968237, "boundaries": [8]}
+{"doc_id": 17971007, "boundaries": [3, 13]}
+{"doc_id": 18005042, "boundaries": [3, 13]}
+{"doc_id": 18098842, "boundaries": [3, 14]}
+{"doc_id": 18121674, "boundaries": [3, 10, 16, 22, 28]}
+{"doc_id": 18183850, "boundaries": [9, 14, 20, 29, 35]}
+{"doc_id": 18288894, "boundaries": [3]}
+{"doc_id": 18432824, "boundaries": [7]}
+{"doc_id": 18501783, "boundaries": [3]}
+{"doc_id": 18518511, "boundaries": []}
+{"doc_id": 18559200, "boundaries": [3, 11, 15, 20]}
+{"doc_id": 18598282, "boundaries": [7, 11]}
+{"doc_id": 18626714, "boundaries": [3]}
+{"doc_id": 18695602, "boundaries": [4]}
+{"doc_id": 18696706, "boundaries": [3]}
+{"doc_id": 18710214, "boundaries": [7]}
+{"doc_id": 18712692, "boundaries": [3, 5, 7]}
+{"doc_id": 18717920, "boundaries": [4, 8, 15, 19]}
+{"doc_id": 18762790, "boundaries": [9, 16]}
+{"doc_id": 18797966, "boundaries": [4, 8]}
+{"doc_id": 18950658, "boundaries": [6, 13, 17, 22, 28, 42]}
+{"doc_id": 19086687, "boundaries": [4, 7]}
+{"doc_id": 19198427, "boundaries": [3]}
+{"doc_id": 19286656, "boundaries": [3, 7, 9, 17, 24, 37]}
+{"doc_id": 19309742, "boundaries": [3]}
+{"doc_id": 19381958, "boundaries": [3, 10, 17, 25, 29]}
+{"doc_id": 19619419, "boundaries": [3, 9]}
+{"doc_id": 19719159, "boundaries": [3, 7, 11]}
+{"doc_id": 19864419, "boundaries": [3, 8, 13, 21]}
+{"doc_id": 19940062, "boundaries": [3, 9, 13, 18]}
+{"doc_id": 20038345, "boundaries": [6]}
+{"doc_id": 20116019, "boundaries": [3, 10]}
+{"doc_id": 20124797, "boundaries": [3]}
+{"doc_id": 20255023, "boundaries": [5]}
+{"doc_id": 20609566, "boundaries": [6]}
+{"doc_id": 20645394, "boundaries": [6, 12, 21, 26, 32]}
+{"doc_id": 20741828, "boundaries": [5, 10]}
+{"doc_id": 20776698, "boundaries": [7, 16]}
+{"doc_id": 20834278, "boundaries": [5, 11]}
+{"doc_id": 20865664, "boundaries": [3, 7]}
+{"doc_id": 20890907, "boundaries": [5, 14, 24, 29, 36, 42]}
+{"doc_id": 20949899, "boundaries": [8]}
+{"doc_id": 20963973, "boundaries": []}
+{"doc_id": 20978694, "boundaries": [3, 8]}
+{"doc_id": 21050439, "boundaries": [5, 7, 11, 15]}
+{"doc_id": 21133193, "boundaries": [5, 11, 14, 19, 27]}
+{"doc_id": 21270041, "boundaries": [6]}
+{"doc_id": 21309248, "boundaries": [5, 14]}
+{"doc_id": 21323216, "boundaries": [12, 20, 25, 35]}
+{"doc_id": 21346982, "boundaries": [8, 17, 28, 34, 42, 48, 56]}
+{"doc_id": 21383385, "boundaries": [3]}
+{"doc_id": 21542332, "boundaries": [4]}
+{"doc_id": 21553573, "boundaries": [6, 14]}
+{"doc_id": 21564408, "boundaries": []}
+{"doc_id": 21697911, "boundaries": [8]}
+{"doc_id": 21771695, "boundaries": [8, 15]}
+{"doc_id": 21781207, "boundaries": [5]}
+{"doc_id": 21834553, "boundaries": [8, 13]}
+{"doc_id": 21873003, "boundaries": [5, 10]}
+{"doc_id": 21919642, "boundaries": [5, 10]}
+{"doc_id": 22049651, "boundaries": [7, 13]}
+{"doc_id": 22075817, "boundaries": [3]}
+{"doc_id": 22142761, "boundaries": [11]}
+{"doc_id": 22165880, "boundaries": [4]}
+{"doc_id": 22212276, "boundaries": [6, 15, 29, 41, 47]}
+{"doc_id": 22224315, "boundaries": [8, 15]}
+{"doc_id": 22303949, "boundaries": [3, 8]}
+{"doc_id": 22446588, "boundaries": [5, 13]}
+{"doc_id": 22456241, "boundaries": [4]}
+{"doc_id": 22467798, "boundaries": [5]}
+{"doc_id": 22547614, "boundaries": [5, 10, 16]}
+{"doc_id": 22638880, "boundaries": [6, 12]}
+{"doc_id": 22656181, "boundaries": [3, 10]}
+{"doc_id": 22657053, "boundaries": [3]}
+{"doc_id": 22764364, "boundaries": [6]}
+{"doc_id": 22803665, "boundaries": [7]}
+{"doc_id": 22815884, "boundaries": [12]}
+{"doc_id": 22818386, "boundaries": [3]}
+{"doc_id": 22847685, "boundaries": [3, 10, 14]}
+{"doc_id": 22913032, "boundaries": [10, 19, 28, 33]}
+{"doc_id": 23013992, "boundaries": [3]}
+{"doc_id": 23085069, "boundaries": [6, 10]}
+{"doc_id": 23170822, "boundaries": [12]}
+{"doc_id": 23323083, "boundaries": [3]}
+{"doc_id": 23431835, "boundaries": [3]}
+{"doc_id": 23502341, "boundaries": [6, 16, 20]}
+{"doc_id": 23567823, "boundaries": [3, 10, 18, 30]}
+{"doc_id": 23573057, "boundaries": [3, 8, 19, 23, 26, 31]}
+{"doc_id": 23607463, "boundaries": [6, 11, 19, 22]}
+{"doc_id": 23721182, "boundaries": [3]}
+{"doc_id": 23830310, "boundaries": [3, 8]}
+{"doc_id": 23877623, "boundaries": [4, 8, 15]}
+{"doc_id": 23887624, "boundaries": [6, 14]}
+{"doc_id": 23910037, "boundaries": [6]}
+{"doc_id": 23917012, "boundaries": [3, 9]}
+{"doc_id": 23936365, "boundaries": [4, 9]}
+{"doc_id": 23996893, "boundaries": [3]}
+{"doc_id": 24086555, "boundaries": [5]}
+{"doc_id": 24298792, "boundaries": [6, 10]}
+{"doc_id": 24368540, "boundaries": [8, 12, 19]}
+{"doc_id": 24420316, "boundaries": [3]}
+{"doc_id": 24559176, "boundaries": [3, 9]}
+{"doc_id": 24624239, "boundaries": [8]}
+{"doc_id": 24646437, "boundaries": [3]}
+{"doc_id": 24684874, "boundaries": [3, 11]}
+{"doc_id": 24702692, "boundaries": [7, 10, 17, 26, 29, 34, 38]}
+{"doc_id": 24730930, "boundaries": [5, 7]}
+{"doc_id": 24769072, "boundaries": [4]}
+{"doc_id": 24787834, "boundaries": [4, 8]}
+{"doc_id": 25094218, "boundaries": [5, 9]}
+{"doc_id": 25102361, "boundaries": [6, 10]}
+{"doc_id": 25103025, "boundaries": [9, 13, 23, 27, 36, 44]}
+{"doc_id": 25275972, "boundaries": [4]}
+{"doc_id": 25359182, "boundaries": [3]}
+{"doc_id": 25421307, "boundaries": [9]}
+{"doc_id": 25437536, "boundaries": [7]}
+{"doc_id": 25473593, "boundaries": [3, 7]}
+{"doc_id": 25555872, "boundaries": [7, 12]}
+{"doc_id": 25606080, "boundaries": [8, 12, 20, 28]}
+{"doc_id": 25666201, "boundaries": [6]}
+{"doc_id": 25688571, "boundaries": []}
+{"doc_id": 25725242, "boundaries": [7, 13, 26, 33, 41, 53, 62]}
+{"doc_id": 25750666, "boundaries": [3]}
+{"doc_id": 25827667, "boundaries": [6]}
+{"doc_id": 25935140, "boundaries": [3, 10, 14]}
+{"doc_id": 25970483, "boundaries": [6, 10]}
+{"doc_id": 25973759, "boundaries": [3]}
+{"doc_id": 26044155, "boundaries": [6, 14, 19]}
+{"doc_id": 26152045, "boundaries": [4]}
+{"doc_id": 26177810, "boundaries": [3]}
+{"doc_id": 26208127, "boundaries": [5]}
+{"doc_id": 26309217, "boundaries": [7]}
+{"doc_id": 26370397, "boundaries": [3, 7]}
+{"doc_id": 26424021, "boundaries": [5]}
+{"doc_id": 26431361, "boundaries": [5]}
+{"doc_id": 26542550, "boundaries": [5]}
+{"doc_id": 26557327, "boundaries": [5]}
+{"doc_id": 26616842, "boundaries": [5]}
+{"doc_id": 26775658, "boundaries": [3, 8]}
+{"doc_id": 26788548, "boundaries": [5, 12, 21, 25]}
+{"doc_id": 26807275, "boundaries": [3, 9, 16, 20, 24, 32]}
+{"doc_id": 26936958, "boundaries": [8]}
+{"doc_id": 26951370, "boundaries": [9, 22, 32, 41, 48, 53, 58, 60, 63]}
+{"doc_id": 27020073, "boundaries": [3, 9]}
+{"doc_id": 27094070, "boundaries": [8]}
+{"doc_id": 27099785, "boundaries": [6, 11]}
+{"doc_id": 27128274, "boundaries": [6]}
+{"doc_id": 27255280, "boundaries": [3]}
+{"doc_id": 27505179, "boundaries": [5, 11, 16, 26, 30, 42, 49, 58, 65, 71]}
+{"doc_id": 27505855, "boundaries": [12, 17]}
+{"doc_id": 27523790, "boundaries": [8, 11, 15, 21]}
+{"doc_id": 27612074, "boundaries": []}
+{"doc_id": 27667728, "boundaries": [14]}
+{"doc_id": 27696606, "boundaries": [3, 7]}
+{"doc_id": 27722792, "boundaries": [4, 10]}
+{"doc_id": 27730850, "boundaries": [3]}
+{"doc_id": 27741196, "boundaries": [3, 12]}
+{"doc_id": 27744922, "boundaries": [4, 8]}
+{"doc_id": 27773738, "boundaries": [5]}
+{"doc_id": 27810638, "boundaries": [3, 7]}
+{"doc_id": 27906885, "boundaries": []}
+{"doc_id": 27961204, "boundaries": [6, 13, 17, 25]}
+{"doc_id": 28044548, "boundaries": [6]}
+{"doc_id": 28140589, "boundaries": [4]}
+{"doc_id": 28168498, "boundaries": [6]}
+{"doc_id": 28236254, "boundaries": [3, 7, 13]}
+{"doc_id": 28276182, "boundaries": [9]}
+{"doc_id": 28332711, "boundaries": [3]}
+{"doc_id": 28412338, "boundaries": [5]}
+{"doc_id": 28449048, "boundaries": [4, 12]}
+{"doc_id": 28492224, "boundaries": [6, 16, 25, 28, 36]}
+{"doc_id": 28561783, "boundaries": [3]}
+{"doc_id": 28608194, "boundaries": [3]}
+{"doc_id": 28811329, "boundaries": [3, 7]}
+{"doc_id": 28818087, "boundaries": [6]}
+{"doc_id": 28847838, "boundaries": [3, 6, 14, 18, 22, 36]}
+{"doc_id": 28873632, "boundaries": [5]}
+{"doc_id": 28929485, "boundaries": [6, 11]}
+{"doc_id": 28971980, "boundaries": [9, 17]}
+{"doc_id": 28983907, "boundaries": [5]}
+{"doc_id": 29002971, "boundaries": [7, 11]}
+{"doc_id": 29056942, "boundaries": [3, 7, 11, 16, 23]}
+{"doc_id": 29056985, "boundaries": [7]}
+{"doc_id": 29148699, "boundaries": [3]}
+{"doc_id": 29267051, "boundaries": [7, 11]}
+{"doc_id": 29271242, "boundaries": [5]}
+{"doc_id": 29272570, "boundaries": []}
+{"doc_id": 29372006, "boundaries": [4, 8, 15]}
+{"doc_id": 29404109, "boundaries": [5]}
+{"doc_id": 29558489, "boundaries": [3, 10]}
+{"doc_id": 29736140, "boundaries": [3, 15, 22, 31]}
+{"doc_id": 29745279, "boundaries": [3, 5, 7]}
+{"doc_id": 29865122, "boundaries": [3, 9]}
+{"doc_id": 29874973, "boundaries": [6, 16]}
+{"doc_id": 30081804, "boundaries": [5, 8, 14, 20]}
+{"doc_id": 30176398, "boundaries": [6, 9, 17, 21, 24, 34, 40, 46]}
+{"doc_id": 30253531, "boundaries": [9]}
+{"doc_id": 30325046, "boundaries": [5]}
+{"doc_id": 30337137, "boundaries": [7]}
+{"doc_id": 30405308, "boundaries": [6, 10, 18]}
+{"doc_id": 30409643, "boundaries": [7]}
+{"doc_id": 30469336, "boundaries": [6]}
+{"doc_id": 30578992, "boundaries": [3]}
+{"doc_id": 30663474, "boundaries": [7]}
+{"doc_id": 30684602, "boundaries": [8]}
+{"doc_id": 30790325, "boundaries": [3, 13, 19]}
+{"doc_id": 30860749, "boundaries": [6, 12]}
+{"doc_id": 30862311, "boundaries": [3, 8]}
+{"doc_id": 30865720, "boundaries": [8, 11]}
+{"doc_id": 30972042, "boundaries": [5]}
+{"doc_id": 30983553, "boundaries": [6, 9]}
+{"doc_id": 30989956, "boundaries": [3, 9]}
+{"doc_id": 31002996, "boundaries": [11, 17, 26, 35, 40]}
+{"doc_id": 31141534, "boundaries": [3, 9]}
+{"doc_id": 31362062, "boundaries": [8]}
+{"doc_id": 31439968, "boundaries": [3, 8]}
+{"doc_id": 31589178, "boundaries": [3, 10, 13]}
+{"doc_id": 31599077, "boundaries": [5]}
+{"doc_id": 31657034, "boundaries": [8, 13]}
+{"doc_id": 31769633, "boundaries": [3, 11]}
+{"doc_id": 31786277, "boundaries": [6, 11]}
+{"doc_id": 31786517, "boundaries": [8]}
+{"doc_id": 31902629, "boundaries": [6]}
+{"doc_id": 31904450, "boundaries": [3, 10]}
+{"doc_id": 31932436, "boundaries": [6]}
+{"doc_id": 31932808, "boundaries": [7]}
+{"doc_id": 31966901, "boundaries": [3, 8, 13, 16]}
+{"doc_id": 31990317, "boundaries": [4, 10, 12]}
+{"doc_id": 32088045, "boundaries": [7]}
+{"doc_id": 32155490, "boundaries": [4]}
+{"doc_id": 32253938, "boundaries": [5]}
+{"doc_id": 32321823, "boundaries": [3]}
+{"doc_id": 32486702, "boundaries": [3, 5]}
+{"doc_id": 32622748, "boundaries": [3, 8, 12]}
+{"doc_id": 32664798, "boundaries": [5, 13, 20, 25, 32, 34, 36]}
+{"doc_id": 32808718, "boundaries": [6, 10]}
+{"doc_id": 32818151, "boundaries": [10, 13]}
+{"doc_id": 32922523, "boundaries": [7]}
+{"doc_id": 33023201, "boundaries": [3]}
+{"doc_id": 33036152, "boundaries": [4]}
+{"doc_id": 33136885, "boundaries": [9, 16]}
+{"doc_id": 33247070, "boundaries": [6]}
+{"doc_id": 33290701, "boundaries": [8]}
+{"doc_id": 33393523, "boundaries": [5, 13]}
+{"doc_id": 33470667, "boundaries": [5, 9, 16, 18]}
+{"doc_id": 33515794, "boundaries": [3, 14, 19, 27]}
+{"doc_id": 33586566, "boundaries": [4, 8]}
+{"doc_id": 33622703, "boundaries": [13, 20, 35, 41, 54]}
+{"doc_id": 33628109, "boundaries": [3, 6]}
+{"doc_id": 33666867, "boundaries": [5, 9, 15, 19, 25]}
+{"doc_id": 33707787, "boundaries": [8, 12, 17, 22, 26, 34]}
+{"doc_id": 33711126, "boundaries": [3, 8, 13, 18]}
+{"doc_id": 33813312, "boundaries": [12]}
+{"doc_id": 33900869, "boundaries": [5]}
+{"doc_id": 33959232, "boundaries": [6, 13]}
+{"doc_id": 33959696, "boundaries": [3]}
+{"doc_id": 34090275, "boundaries": [3, 8]}
+{"doc_id": 34135251, "boundaries": [12, 22]}
+{"doc_id": 34139114, "boundaries": [5]}
+{"doc_id": 34320389, "boundaries": [3, 9]}
+{"doc_id": 34349791, "boundaries": [3, 7]}
+{"doc_id": 34526059, "boundaries": [3, 7]}
+{"doc_id": 34865122, "boundaries": [6]}
+{"doc_id": 34889838, "boundaries": [3, 8, 12, 15, 24, 29, 34]}
+{"doc_id": 34957810, "boundaries": [5, 10, 15]}
+{"doc_id": 34960488, "boundaries": [6, 13]}
+{"doc_id": 35040574, "boundaries": [3, 14]}
+{"doc_id": 35225957, "boundaries": [6, 12, 19]}
+{"doc_id": 35410386, "boundaries": [4]}
+{"doc_id": 35488306, "boundaries": [3, 8, 14, 21]}
+{"doc_id": 35502207, "boundaries": [6]}
+{"doc_id": 35589949, "boundaries": [3, 5]}
+{"doc_id": 35632342, "boundaries": [6, 13, 22]}
+{"doc_id": 35671336, "boundaries": [10]}
+{"doc_id": 35737082, "boundaries": [3, 7, 11]}
+{"doc_id": 35807039, "boundaries": [4]}
+{"doc_id": 35860213, "boundaries": [3, 8]}
+{"doc_id": 36029345, "boundaries": [3, 13]}
+{"doc_id": 36092130, "boundaries": [3, 8, 14]}
+{"doc_id": 36393976, "boundaries": [6]}
+{"doc_id": 36477369, "boundaries": [3, 11]}
+{"doc_id": 36618032, "boundaries": [10]}
+{"doc_id": 36796310, "boundaries": [7]}
+{"doc_id": 36817859, "boundaries": [6, 13, 24, 32]}
+{"doc_id": 36852247, "boundaries": [7]}
+{"doc_id": 36907880, "boundaries": [3, 7]}
+{"doc_id": 36966467, "boundaries": [6, 10]}
+{"doc_id": 37040226, "boundaries": [3, 8, 14]}
+{"doc_id": 37159435, "boundaries": [4]}
+{"doc_id": 37254052, "boundaries": [4]}
+{"doc_id": 37285069, "boundaries": [6]}
+{"doc_id": 37339927, "boundaries": [10]}
+{"doc_id": 37403505, "boundaries": [6, 10, 16]}
+{"doc_id": 37414238, "boundaries": [8]}
+{"doc_id": 37421987, "boundaries": [13]}
+{"doc_id": 37587832, "boundaries": [5]}
+{"doc_id": 37753951, "boundaries": [4, 9]}
+{"doc_id": 37977104, "boundaries": []}
+{"doc_id": 38000249, "boundaries": [3, 5]}
+{"doc_id": 38059749, "boundaries": [8]}
+{"doc_id": 38158894, "boundaries": [5]}
+{"doc_id": 38201198, "boundaries": [4, 10, 17, 23]}
+{"doc_id": 38235610, "boundaries": [6]}
+{"doc_id": 38307536, "boundaries": []}
+{"doc_id": 38311367, "boundaries": [8, 20]}
+{"doc_id": 38368572, "boundaries": [7]}
+{"doc_id": 38407148, "boundaries": [6, 9, 19]}
+{"doc_id": 38430709, "boundaries": [5, 12]}
+{"doc_id": 38564309, "boundaries": [3, 10, 17]}
+{"doc_id": 38668477, "boundaries": [7, 14, 19, 25, 35, 40]}
+{"doc_id": 38712660, "boundaries": [6]}
+{"doc_id": 38898666, "boundaries": [11, 16]}
+{"doc_id": 38923427, "boundaries": [3]}
+{"doc_id": 38927681, "boundaries": [4, 10]}
+{"doc_id": 38995842, "boundaries": [8]}
+{"doc_id": 39133031, "boundaries": [3]}
+{"doc_id": 39164368, "boundaries": [5]}
+{"doc_id": 39244492, "boundaries": [8]}
+{"doc_id": 39256545, "boundaries": [3, 6]}
+{"doc_id": 39331915, "boundaries": [3, 9, 13]}
+{"doc_id": 39332041, "boundaries": [3, 7, 9]}
+{"doc_id": 39333054, "boundaries": [4, 13, 21]}
+{"doc_id": 39354991, "boundaries": [6]}
+{"doc_id": 39370572, "boundaries": [7]}
+{"doc_id": 39393624, "boundaries": [6, 11]}
+{"doc_id": 39397236, "boundaries": [6, 11, 17, 23, 29, 35, 43, 48]}
+{"doc_id": 39476755, "boundaries": [7]}
+{"doc_id": 39506373, "boundaries": [3, 5]}
+{"doc_id": 39536402, "boundaries": [3, 9]}
+{"doc_id": 39610252, "boundaries": [6]}
+{"doc_id": 39642763, "boundaries": []}
+{"doc_id": 39766679, "boundaries": [3]}
+{"doc_id": 40123846, "boundaries": [6, 8]}
+{"doc_id": 40131108, "boundaries": [3, 9]}
+{"doc_id": 40159297, "boundaries": [6, 12, 15, 23, 30]}
+{"doc_id": 40179580, "boundaries": [4]}
+{"doc_id": 40221213, "boundaries": [4]}
+{"doc_id": 40420123, "boundaries": [7, 13]}
+{"doc_id": 40659965, "boundaries": [4]}
+{"doc_id": 40714009, "boundaries": [8, 13]}
+{"doc_id": 40729744, "boundaries": [8, 15]}
+{"doc_id": 40846897, "boundaries": [4]}
+{"doc_id": 40882191, "boundaries": [3, 11, 17]}
+{"doc_id": 40928476, "boundaries": [3, 8, 14, 23, 27]}
+{"doc_id": 41019900, "boundaries": [4, 12, 25, 29, 35, 39, 44, 51, 58, 63, 66, 79]}
+{"doc_id": 41055311, "boundaries": [8]}
+{"doc_id": 41082435, "boundaries": []}
+{"doc_id": 41104261, "boundaries": [6, 10, 16, 19, 25]}
+{"doc_id": 41139555, "boundaries": [9]}
+{"doc_id": 41157164, "boundaries": [11, 14]}
+{"doc_id": 41225926, "boundaries": [7]}
+{"doc_id": 41298538, "boundaries": []}
+{"doc_id": 41326894, "boundaries": [7, 12, 17]}
+{"doc_id": 41404051, "boundaries": [9, 13, 17]}
+{"doc_id": 41418231, "boundaries": [8, 15]}
+{"doc_id": 41467229, "boundaries": [6]}
+{"doc_id": 41468987, "boundaries": []}
+{"doc_id": 41513299, "boundaries": [3, 8, 13]}
+{"doc_id": 41548016, "boundaries": [9, 15]}
+{"doc_id": 41594249, "boundaries": [3]}
+{"doc_id": 41657798, "boundaries": [3, 8, 13]}
+{"doc_id": 41660686, "boundaries": [3, 5, 7, 11, 13, 17]}
+{"doc_id": 41752258, "boundaries": [6, 8]}
+{"doc_id": 41777406, "boundaries": [7, 11, 16]}
+{"doc_id": 41856558, "boundaries": [3, 7, 16, 20, 27]}
+{"doc_id": 41934740, "boundaries": [4, 7]}
+{"doc_id": 42102966, "boundaries": [3, 11, 14, 22, 27]}
+{"doc_id": 42108164, "boundaries": [5, 14]}
+{"doc_id": 42351132, "boundaries": [6, 15]}
+{"doc_id": 42380866, "boundaries": [8, 10, 12]}
+{"doc_id": 42388219, "boundaries": [3, 13]}
+{"doc_id": 42426640, "boundaries": [3]}
+{"doc_id": 42530621, "boundaries": [8, 13]}
+{"doc_id": 42591013, "boundaries": [3, 8, 15]}
+{"doc_id": 42653939, "boundaries": [3, 10, 14, 21, 25]}
+{"doc_id": 42681022, "boundaries": [3]}
+{"doc_id": 42713065, "boundaries": [4, 8, 12, 17, 21, 26]}
+{"doc_id": 42844989, "boundaries": [3, 8, 14, 17]}
+{"doc_id": 42861329, "boundaries": [3, 9, 14, 16]}
+{"doc_id": 42926921, "boundaries": [5]}
+{"doc_id": 42953786, "boundaries": [5]}
+{"doc_id": 43098291, "boundaries": [3, 12, 20, 27]}
+{"doc_id": 43112114, "boundaries": [4]}
+{"doc_id": 43112976, "boundaries": [4, 10, 15]}
+{"doc_id": 43139783, "boundaries": [5, 11, 16, 21]}
+{"doc_id": 43216210, "boundaries": [3, 7]}
+{"doc_id": 43218859, "boundaries": [3]}
+{"doc_id": 43232347, "boundaries": [8, 14]}
+{"doc_id": 43479474, "boundaries": []}
+{"doc_id": 43519503, "boundaries": [5, 10]}
+{"doc_id": 43595034, "boundaries": [7, 14, 18, 26, 33, 42]}
+{"doc_id": 43673551, "boundaries": [3, 8, 11]}
+{"doc_id": 43695534, "boundaries": [3, 8]}
+{"doc_id": 43857811, "boundaries": [7]}
+{"doc_id": 43895577, "boundaries": [5, 13, 17, 25]}
+{"doc_id": 43962284, "boundaries": [14]}
+{"doc_id": 43962528, "boundaries": [8, 16]}
+{"doc_id": 43965661, "boundaries": [7, 12, 15, 19]}
+{"doc_id": 43997255, "boundaries": [3]}
+{"doc_id": 44025464, "boundaries": [4, 12, 15, 21, 27, 33, 37]}
+{"doc_id": 44389218, "boundaries": [3, 11, 15]}
+{"doc_id": 44458572, "boundaries": [8]}
+{"doc_id": 44779505, "boundaries": [6, 11]}
+{"doc_id": 44888600, "boundaries": [6, 11, 19]}
+{"doc_id": 44969610, "boundaries": [6, 10]}
+{"doc_id": 45284512, "boundaries": [4, 9]}
+{"doc_id": 45400650, "boundaries": [3]}
+{"doc_id": 45420215, "boundaries": [3, 9, 11, 13]}
+{"doc_id": 45615845, "boundaries": [9]}
+{"doc_id": 45669226, "boundaries": [3, 9]}
+{"doc_id": 46180662, "boundaries": [6, 10]}
+{"doc_id": 46326803, "boundaries": [7, 10, 19]}
+{"doc_id": 46550108, "boundaries": [4, 11]}
+{"doc_id": 46550275, "boundaries": [5, 12, 25, 29, 44, 47, 55, 63, 74, 79]}
+{"doc_id": 46569553, "boundaries": [3, 11]}
+{"doc_id": 46598608, "boundaries": []}
+{"doc_id": 46605280, "boundaries": [7]}
+{"doc_id": 46608916, "boundaries": [3, 5, 12]}
+{"doc_id": 46671012, "boundaries": [7]}
+{"doc_id": 46754041, "boundaries": [4, 10]}
+{"doc_id": 46795616, "boundaries": [6]}
+{"doc_id": 46810317, "boundaries": [3, 6]}
+{"doc_id": 46829858, "boundaries": [4, 11]}
+{"doc_id": 46965360, "boundaries": [4, 10]}
+{"doc_id": 46999226, "boundaries": [4, 10]}
+{"doc_id": 47116845, "boundaries": [5, 14, 21, 27]}
+{"doc_id": 47127424, "boundaries": [3]}
+{"doc_id": 47154187, "boundaries": [5]}
+{"doc_id": 47171210, "boundaries": [5, 10]}
+{"doc_id": 47265279, "boundaries": [6]}
+{"doc_id": 47286183, "boundaries": [3, 9, 14, 18]}
+{"doc_id": 47329596, "boundaries": [6]}
+{"doc_id": 47360999, "boundaries": [7]}
+{"doc_id": 47365593, "boundaries": [3, 7]}
+{"doc_id": 47403538, "boundaries": [4]}
+{"doc_id": 47428446, "boundaries": [5]}
+{"doc_id": 47451340, "boundaries": [3, 7, 11]}
+{"doc_id": 47669477, "boundaries": [3, 6]}
+{"doc_id": 47698928, "boundaries": []}
+{"doc_id": 47722979, "boundaries": [3, 9]}
+{"doc_id": 47736078, "boundaries": [5]}
+{"doc_id": 47756506, "boundaries": [6]}
+{"doc_id": 47796313, "boundaries": [6, 12, 20, 29, 34]}
+{"doc_id": 47839950, "boundaries": [5]}
+{"doc_id": 47840375, "boundaries": [6, 12, 15, 18]}
+{"doc_id": 47946742, "boundaries": [7]}
+{"doc_id": 48121100, "boundaries": [3, 8, 16]}
+{"doc_id": 48345889, "boundaries": [3, 10]}
+{"doc_id": 48378864, "boundaries": [6]}
+{"doc_id": 48381914, "boundaries": [10, 16]}
+{"doc_id": 48445265, "boundaries": [3, 7]}
+{"doc_id": 48447961, "boundaries": [6, 11]}
+{"doc_id": 48523312, "boundaries": [5]}
+{"doc_id": 48663724, "boundaries": [6, 12]}
+{"doc_id": 48724433, "boundaries": [3]}
+{"doc_id": 48995802, "boundaries": [14]}
+{"doc_id": 48997502, "boundaries": [3, 9, 16]}
+{"doc_id": 49091139, "boundaries": [5]}
+{"doc_id": 49202319, "boundaries": [4]}
+{"doc_id": 49308401, "boundaries": [4]}
+{"doc_id": 49428339, "boundaries": [3, 7]}
+{"doc_id": 49445688, "boundaries": [7]}
+{"doc_id": 49597159, "boundaries": [3]}
+{"doc_id": 49846969, "boundaries": [3]}
+{"doc_id": 49906720, "boundaries": [7, 14]}
+{"doc_id": 49929625, "boundaries": [7]}
+{"doc_id": 50248365, "boundaries": [3]}
+{"doc_id": 50446420, "boundaries": [6, 13, 19, 22, 33]}
+{"doc_id": 50583006, "boundaries": [3]}
+{"doc_id": 50638272, "boundaries": [3, 8, 12]}
+{"doc_id": 50650015, "boundaries": [6]}
+{"doc_id": 50781182, "boundaries": [12]}
+{"doc_id": 50795686, "boundaries": [3, 9, 12]}
+{"doc_id": 50907054, "boundaries": [3]}
+{"doc_id": 50916304, "boundaries": [5, 15]}
+{"doc_id": 50965182, "boundaries": [5, 9, 14]}
+{"doc_id": 51033687, "boundaries": [3]}
+{"doc_id": 51071079, "boundaries": [7, 15]}
+{"doc_id": 51109032, "boundaries": [3, 11, 13]}
+{"doc_id": 51166774, "boundaries": [3, 13, 18]}
+{"doc_id": 51172839, "boundaries": [5, 9, 17]}
+{"doc_id": 51364561, "boundaries": [7, 11]}
+{"doc_id": 51467619, "boundaries": [8, 18, 25]}
+{"doc_id": 51543878, "boundaries": [4]}
+{"doc_id": 51585932, "boundaries": []}
+{"doc_id": 51608212, "boundaries": [4]}
+{"doc_id": 51646693, "boundaries": [3, 7]}
+{"doc_id": 51682417, "boundaries": [5]}
+{"doc_id": 51784353, "boundaries": [5]}
+{"doc_id": 51932910, "boundaries": [3, 10]}
+{"doc_id": 52147790, "boundaries": [6, 11, 16]}
+{"doc_id": 52255459, "boundaries": [7, 12, 20]}
+{"doc_id": 52401221, "boundaries": [3]}
+{"doc_id": 52531121, "boundaries": [4, 12, 16]}
+{"doc_id": 52556595, "boundaries": [8]}
+{"doc_id": 52847045, "boundaries": [6]}
+{"doc_id": 52966888, "boundaries": [8]}
+{"doc_id": 53014543, "boundaries": [3, 9]}
+{"doc_id": 53046631, "boundaries": [6]}
+{"doc_id": 53174380, "boundaries": [5, 8]}
+{"doc_id": 53228067, "boundaries": [3, 7]}
+{"doc_id": 53257124, "boundaries": [4, 13, 20]}
+{"doc_id": 53291363, "boundaries": [4]}
+{"doc_id": 53459333, "boundaries": [3, 10, 14]}
+{"doc_id": 53554237, "boundaries": [3, 7]}
+{"doc_id": 53576321, "boundaries": [7, 13, 21, 27]}
+{"doc_id": 53629859, "boundaries": [3]}
+{"doc_id": 53642368, "boundaries": [6, 9, 15]}
+{"doc_id": 53680300, "boundaries": [7]}
+{"doc_id": 53694150, "boundaries": [6]}
+{"doc_id": 53751353, "boundaries": [5, 9]}
+{"doc_id": 53804056, "boundaries": [7]}
+{"doc_id": 53995199, "boundaries": [4, 13, 29]}
+{"doc_id": 54095858, "boundaries": [8]}
+{"doc_id": 54102805, "boundaries": [5, 12]}
+{"doc_id": 54191445, "boundaries": [4, 10]}
+{"doc_id": 54263740, "boundaries": [5, 9, 18, 26, 32, 38, 46, 53, 57, 62, 70, 79, 84]}
+{"doc_id": 54358724, "boundaries": [3, 8]}
+{"doc_id": 54365805, "boundaries": [5]}
+{"doc_id": 54445761, "boundaries": [4]}
+{"doc_id": 54512700, "boundaries": [3, 8, 13, 18]}
+{"doc_id": 54624237, "boundaries": [3, 10, 12]}
+{"doc_id": 54671187, "boundaries": [3]}
+{"doc_id": 54724053, "boundaries": [5, 11, 14, 24, 33, 51]}
+{"doc_id": 54837750, "boundaries": [4]}
+{"doc_id": 54982887, "boundaries": [5, 13]}
+{"doc_id": 54987663, "boundaries": [4, 13, 22]}
+{"doc_id": 55476108, "boundaries": [3]}
+{"doc_id": 55482186, "boundaries": [3, 13]}
+{"doc_id": 55915973, "boundaries": [6]}
+{"doc_id": 55919558, "boundaries": [3, 10]}
+{"doc_id": 55947446, "boundaries": [4]}
+{"doc_id": 56009777, "boundaries": [4, 10]}
+{"doc_id": 56208469, "boundaries": [7, 11, 19]}
+{"doc_id": 56466164, "boundaries": [6]}
+{"doc_id": 56538168, "boundaries": [4]}
+{"doc_id": 56825008, "boundaries": [3, 10]}
+{"doc_id": 56907361, "boundaries": [6]}
+{"doc_id": 57136399, "boundaries": [6, 14, 30, 40, 49, 57]}
+{"doc_id": 57234073, "boundaries": [8]}
+{"doc_id": 57358746, "boundaries": [6]}
+{"doc_id": 57372394, "boundaries": [4]}
+{"doc_id": 57400637, "boundaries": [5]}
+{"doc_id": 57465177, "boundaries": [4]}
+{"doc_id": 57481727, "boundaries": [5]}
+{"doc_id": 57620229, "boundaries": [7]}
+{"doc_id": 57699945, "boundaries": [7, 11, 14, 16, 24]}
+{"doc_id": 57965841, "boundaries": [3, 8]}
+{"doc_id": 58218148, "boundaries": [8]}
+{"doc_id": 58621134, "boundaries": [5, 16]}
+{"doc_id": 58638769, "boundaries": [5, 8]}
+{"doc_id": 58713804, "boundaries": [3, 10, 19, 26, 31, 43, 52, 59]}
+{"doc_id": 58959724, "boundaries": [14, 20, 26, 33, 38, 42, 51, 60, 65, 68, 77, 84, 88, 97, 101, 109, 119, 126, 133, 141, 145, 154, 160, 165, 169, 176]}
+{"doc_id": 59074562, "boundaries": [8, 17]}
+{"doc_id": 59085885, "boundaries": []}
+{"doc_id": 59115763, "boundaries": [3, 9]}
+{"doc_id": 59505224, "boundaries": [3]}
+{"doc_id": 59621783, "boundaries": [6, 12]}
+{"doc_id": 59638935, "boundaries": [4, 14, 22]}
+{"doc_id": 59727645, "boundaries": [3, 14, 22, 28]}
+{"doc_id": 59739076, "boundaries": [6]}
+{"doc_id": 59760839, "boundaries": [4]}
+{"doc_id": 59808531, "boundaries": [3, 10, 17, 22, 29]}
+{"doc_id": 59818981, "boundaries": [6]}
+{"doc_id": 59919309, "boundaries": [5, 11]}
+{"doc_id": 60067603, "boundaries": [13, 23, 33, 40, 46, 55]}
+{"doc_id": 60271186, "boundaries": [3, 7]}
+{"doc_id": 60396010, "boundaries": [3]}
+{"doc_id": 60409997, "boundaries": [8, 14]}
+{"doc_id": 60413181, "boundaries": [6, 13, 20]}
+{"doc_id": 60501579, "boundaries": [7]}
+{"doc_id": 60657673, "boundaries": [5, 7, 11, 19]}
+{"doc_id": 60744845, "boundaries": [5]}
+{"doc_id": 60749103, "boundaries": [6]}
+{"doc_id": 60751995, "boundaries": [3]}
+{"doc_id": 60774007, "boundaries": [3]}
+{"doc_id": 60912357, "boundaries": [5, 10]}
+{"doc_id": 60935878, "boundaries": [6]}
+{"doc_id": 61058980, "boundaries": [7, 13]}
+{"doc_id": 61072975, "boundaries": [5, 8, 15, 18]}
+{"doc_id": 61152301, "boundaries": [6]}
+{"doc_id": 61203038, "boundaries": [8]}
+{"doc_id": 61255683, "boundaries": [10, 13, 15, 21]}
+{"doc_id": 61284095, "boundaries": [5]}
+{"doc_id": 61505803, "boundaries": [5]}
+{"doc_id": 61570335, "boundaries": [3, 7]}
+{"doc_id": 61709755, "boundaries": [9]}
+{"doc_id": 61812839, "boundaries": [4, 8]}
+{"doc_id": 62283779, "boundaries": [7]}
+{"doc_id": 62379461, "boundaries": [5]}
+{"doc_id": 62417194, "boundaries": [3, 7]}
+{"doc_id": 62446196, "boundaries": [3, 12, 15, 23, 31, 43, 54, 58, 70, 75, 79, 84, 89, 94]}
+{"doc_id": 62579704, "boundaries": [3, 7]}
+{"doc_id": 62714509, "boundaries": [3, 9, 13]}
+{"doc_id": 62976711, "boundaries": [5]}
+{"doc_id": 63006760, "boundaries": [5, 12, 16, 29, 34]}
+{"doc_id": 63006892, "boundaries": [3, 10, 19, 25]}
+{"doc_id": 63014647, "boundaries": [3, 8]}
+{"doc_id": 63053088, "boundaries": [3]}
+{"doc_id": 63068592, "boundaries": [3, 8, 14]}
+{"doc_id": 63207513, "boundaries": [3, 9, 11]}
+{"doc_id": 63229745, "boundaries": [3, 11]}
+{"doc_id": 63271204, "boundaries": [5]}
+{"doc_id": 63272431, "boundaries": [5]}
+{"doc_id": 63485414, "boundaries": [8]}
+{"doc_id": 63525701, "boundaries": [8, 17]}
+{"doc_id": 63638562, "boundaries": [8]}
+{"doc_id": 63669810, "boundaries": [9, 17, 24]}
+{"doc_id": 63700901, "boundaries": [3, 7]}
+{"doc_id": 63734037, "boundaries": [5, 12]}
+{"doc_id": 63827034, "boundaries": [4]}
+{"doc_id": 63981005, "boundaries": [4]}
+{"doc_id": 64169172, "boundaries": [7, 10, 20, 28, 33, 40, 48]}
+{"doc_id": 64284062, "boundaries": [8, 14, 19]}
+{"doc_id": 64293483, "boundaries": [6, 12]}
+{"doc_id": 64412690, "boundaries": [3, 11]}
+{"doc_id": 64467211, "boundaries": [6]}
+{"doc_id": 64658610, "boundaries": [7]}
+{"doc_id": 64660695, "boundaries": [3, 10, 16]}
+{"doc_id": 65150256, "boundaries": [4]}
+{"doc_id": 65302021, "boundaries": [3, 10]}
+{"doc_id": 65340433, "boundaries": [5, 12, 17]}
+{"doc_id": 65496658, "boundaries": [6, 12, 20]}
+{"doc_id": 65537949, "boundaries": [5]}
+{"doc_id": 65578956, "boundaries": [7]}
+{"doc_id": 65627576, "boundaries": [7, 10, 14]}
+{"doc_id": 65665259, "boundaries": [5, 14]}
+{"doc_id": 65697385, "boundaries": [3, 9]}
+{"doc_id": 65788993, "boundaries": [3, 10, 14]}
+{"doc_id": 65796449, "boundaries": [3, 6, 8]}
+{"doc_id": 65832208, "boundaries": [4, 8]}
+{"doc_id": 65887801, "boundaries": [3, 8]}
+{"doc_id": 65932420, "boundaries": [3]}
+{"doc_id": 66026508, "boundaries": []}
+{"doc_id": 66070655, "boundaries": [9, 13]}
+{"doc_id": 66086658, "boundaries": [6, 17, 21, 28, 32, 40]}
+{"doc_id": 66111884, "boundaries": [5, 9, 13, 19]}
+{"doc_id": 66196546, "boundaries": [7]}
+{"doc_id": 66241859, "boundaries": [5, 10]}
+{"doc_id": 66361625, "boundaries": [5, 7]}
+{"doc_id": 66440486, "boundaries": [7, 10]}
+{"doc_id": 66581938, "boundaries": [6]}
+{"doc_id": 66780953, "boundaries": [3, 8]}
+{"doc_id": 67075626, "boundaries": [3, 12]}
+{"doc_id": 67307546, "boundaries": [3]}
+{"doc_id": 67487077, "boundaries": [4]}
+{"doc_id": 67648120, "boundaries": [4]}
+{"doc_id": 67750384, "boundaries": [5, 9]}
+{"doc_id": 67796879, "boundaries": [4]}
+{"doc_id": 67811985, "boundaries": [4, 10, 18, 23, 34, 45, 54]}
+{"doc_id": 67889122, "boundaries": [4]}
+{"doc_id": 68031920, "boundaries": [4]}
+{"doc_id": 68086274, "boundaries": [4]}
+{"doc_id": 68243449, "boundaries": [3]}
+{"doc_id": 68266805, "boundaries": [8]}
+{"doc_id": 68470706, "boundaries": [4, 9, 17, 26, 32, 38, 44, 53, 58]}
+{"doc_id": 68493831, "boundaries": [4, 8, 18]}
+{"doc_id": 68702502, "boundaries": [5]}
+{"doc_id": 68785042, "boundaries": [3, 7]}
+{"doc_id": 69057186, "boundaries": [6]}
+{"doc_id": 69195283, "boundaries": [8, 16]}
+{"doc_id": 69352077, "boundaries": [8, 15]}
+{"doc_id": 69363914, "boundaries": [3, 7, 11]}
+{"doc_id": 69439743, "boundaries": [8]}
+{"doc_id": 69501612, "boundaries": [7, 14]}
+{"doc_id": 69913615, "boundaries": [5, 10]}
+{"doc_id": 69983402, "boundaries": [6, 10, 12, 17]}
+{"doc_id": 70005046, "boundaries": [4, 8]}
+{"doc_id": 70018713, "boundaries": [5]}
+{"doc_id": 70094481, "boundaries": [5]}
+{"doc_id": 70131327, "boundaries": [6, 11, 17]}
+{"doc_id": 70245554, "boundaries": [4, 6, 8]}
+{"doc_id": 70251407, "boundaries": [7]}
+{"doc_id": 70297215, "boundaries": [5, 14]}
+{"doc_id": 70303536, "boundaries": []}
+{"doc_id": 70310671, "boundaries": [3, 8, 14]}
+{"doc_id": 70453233, "boundaries": [4]}
+{"doc_id": 70459271, "boundaries": [5]}
+{"doc_id": 70467673, "boundaries": [5, 12]}
+{"doc_id": 70511058, "boundaries": [3, 9, 15, 25, 30, 36]}
+{"doc_id": 70597716, "boundaries": [3, 10, 15]}
+{"doc_id": 70641181, "boundaries": [7, 16, 20, 29]}
+{"doc_id": 70730416, "boundaries": [3, 8]}
+{"doc_id": 70785721, "boundaries": [4, 10, 12]}
+{"doc_id": 70854553, "boundaries": [3]}
+{"doc_id": 70946940, "boundaries": [4]}
+{"doc_id": 71272974, "boundaries": [6, 10]}
+{"doc_id": 71282309, "boundaries": [4, 6, 14]}
+{"doc_id": 71283305, "boundaries": [6, 15, 19, 24]}
+{"doc_id": 71435635, "boundaries": [3]}
+{"doc_id": 71538342, "boundaries": [4]}
+{"doc_id": 71662113, "boundaries": [3, 5]}
+{"doc_id": 71754445, "boundaries": [9]}
+{"doc_id": 72061585, "boundaries": [4]}
+{"doc_id": 72151030, "boundaries": [5]}
+{"doc_id": 72289990, "boundaries": [3]}
+{"doc_id": 72342068, "boundaries": [3, 8]}
+{"doc_id": 72465040, "boundaries": [5, 10]}
+{"doc_id": 72677671, "boundaries": [3, 7, 12]}
+{"doc_id": 72779351, "boundaries": [8, 12, 18, 25]}
+{"doc_id": 72889913, "boundaries": [7, 12]}
+{"doc_id": 73044274, "boundaries": [6]}
+{"doc_id": 73103546, "boundaries": [4]}
+{"doc_id": 73289449, "boundaries": [4, 9]}
+{"doc_id": 73466083, "boundaries": [4, 9]}
+{"doc_id": 73654999, "boundaries": [9]}
+{"doc_id": 73672575, "boundaries": [7]}
+{"doc_id": 73683044, "boundaries": [3]}
+{"doc_id": 73754779, "boundaries": [6, 13, 20, 24, 31, 45]}
+{"doc_id": 73811638, "boundaries": [3, 15, 26, 35, 45, 52, 55, 66]}
+{"doc_id": 73862995, "boundaries": [4, 12, 18]}
+{"doc_id": 73873753, "boundaries": [5]}
+{"doc_id": 74006877, "boundaries": [3, 7, 15, 22, 27, 33]}
+{"doc_id": 74250116, "boundaries": [3, 7]}
+{"doc_id": 74459122, "boundaries": [4, 6, 8, 16]}
+{"doc_id": 74467563, "boundaries": [4]}
+{"doc_id": 74572042, "boundaries": []}
+{"doc_id": 74654973, "boundaries": [3, 8]}
+{"doc_id": 74661832, "boundaries": [3, 10]}
+{"doc_id": 74796226, "boundaries": [3, 8]}
+{"doc_id": 74920981, "boundaries": [8, 16]}
+{"doc_id": 75076978, "boundaries": [5, 15, 21, 27, 30, 35, 43, 48]}
+{"doc_id": 75120556, "boundaries": [3, 8]}
+{"doc_id": 75166116, "boundaries": [3, 6]}
+{"doc_id": 75179326, "boundaries": [3]}
+{"doc_id": 75187130, "boundaries": [3, 6]}
+{"doc_id": 75255728, "boundaries": [3, 7]}
+{"doc_id": 75311533, "boundaries": [6]}
+{"doc_id": 75472489, "boundaries": [4]}
+{"doc_id": 75934724, "boundaries": [7]}
+{"doc_id": 75983609, "boundaries": [3]}
+{"doc_id": 76099798, "boundaries": [3, 10, 21]}
+{"doc_id": 76125137, "boundaries": []}
+{"doc_id": 76185419, "boundaries": [3, 8, 14]}
+{"doc_id": 76349429, "boundaries": [6]}
+{"doc_id": 76369932, "boundaries": [3, 9, 19, 23]}
+{"doc_id": 76409241, "boundaries": [6]}
+{"doc_id": 76556729, "boundaries": [5]}
+{"doc_id": 76838538, "boundaries": [6, 15]}
+{"doc_id": 76852865, "boundaries": [4]}
+{"doc_id": 76930196, "boundaries": [5, 11, 19]}
+{"doc_id": 77038229, "boundaries": [6]}
+{"doc_id": 77068599, "boundaries": [7, 16]}
+{"doc_id": 77202920, "boundaries": [7]}
+{"doc_id": 77281783, "boundaries": [3, 8]}
+{"doc_id": 77290264, "boundaries": [6]}
+{"doc_id": 77418097, "boundaries": [5, 9, 17]}
+{"doc_id": 77468580, "boundaries": [5, 16]}
+{"doc_id": 77608987, "boundaries": [3, 6, 10]}
+{"doc_id": 77773189, "boundaries": [3]}
+{"doc_id": 77792622, "boundaries": [5]}
+{"doc_id": 77814690, "boundaries": [6]}
+{"doc_id": 77947818, "boundaries": [3, 8]}
+{"doc_id": 77989418, "boundaries": [3, 6]}
+{"doc_id": 77993674, "boundaries": [5, 8]}
+{"doc_id": 77995735, "boundaries": [7]}
+{"doc_id": 78559752, "boundaries": [6, 11, 16]}
+{"doc_id": 78695286, "boundaries": [3, 9]}
+{"doc_id": 78744271, "boundaries": [3, 7]}
+{"doc_id": 78839462, "boundaries": [3]}
+{"doc_id": 78897933, "boundaries": [6]}
+{"doc_id": 79213060, "boundaries": [3, 12]}
+{"doc_id": 79238106, "boundaries": [8]}
+{"doc_id": 79298248, "boundaries": [7]}
+{"doc_id": 79473456, "boundaries": [5]}
+{"doc_id": 79571532, "boundaries": [4, 9]}
+{"doc_id": 79643889, "boundaries": [4, 9]}
+{"doc_id": 79706843, "boundaries": [3, 8]}
+{"doc_id": 79807868, "boundaries": [8, 14]}
+{"doc_id": 79826097, "boundaries": [7, 15, 22]}
+{"doc_id": 79925459, "boundaries": [6, 16]}
+{"doc_id": 80033134, "boundaries": [5, 9]}
+{"doc_id": 80053607, "boundaries": [8, 14]}
+{"doc_id": 80065365, "boundaries": [7, 15, 21]}
+{"doc_id": 80127115, "boundaries": [3, 5]}
+{"doc_id": 80165133, "boundaries": [4, 8, 14]}
+{"doc_id": 80193906, "boundaries": [5, 13]}
+{"doc_id": 80224484, "boundaries": [4, 8]}
+{"doc_id": 80297168, "boundaries": [3, 11, 18, 27]}
+{"doc_id": 80426534, "boundaries": [3, 13]}
+{"doc_id": 80446686, "boundaries": [3, 7]}
+{"doc_id": 80474159, "boundaries": [6, 11]}
+{"doc_id": 80606398, "boundaries": [3, 10]}
+{"doc_id": 80622862, "boundaries": [16]}
+{"doc_id": 80634109, "boundaries": [4, 10]}
+{"doc_id": 80914509, "boundaries": [5, 13, 17, 25]}
+{"doc_id": 81092105, "boundaries": [4]}
+{"doc_id": 81129356, "boundaries": [7]}
+{"doc_id": 81212011, "boundaries": [6]}
+{"doc_id": 81350548, "boundaries": [7, 12]}
+{"doc_id": 81387354, "boundaries": [6, 14]}
+{"doc_id": 81420787, "boundaries": [5]}
+{"doc_id": 81573431, "boundaries": [6]}
+{"doc_id": 81673747, "boundaries": [4, 8]}
+{"doc_id": 81811374, "boundaries": [5]}
+{"doc_id": 81959689, "boundaries": [3]}
+{"doc_id": 82122088, "boundaries": [5, 8, 14]}
+{"doc_id": 82411286, "boundaries": [4]}
+{"doc_id": 82418021, "boundaries": [9]}
+{"doc_id": 82778050, "boundaries": [4]}
+{"doc_id": 82795232, "boundaries": [4, 8]}
+{"doc_id": 82815094, "boundaries": [6]}
+{"doc_id": 82935509, "boundaries": [4]}
+{"doc_id": 82945782, "boundaries": [4, 10]}
+{"doc_id": 83044615, "boundaries": [6]}
+{"doc_id": 83079924, "boundaries": []}
+{"doc_id": 83125117, "boundaries": [7]}
+{"doc_id": 83264025, "boundaries": [6, 12, 20, 27]}
+{"doc_id": 83345712, "boundaries": [5, 12, 15, 21, 30]}
+{"doc_id": 83404081, "boundaries": [3]}
+{"doc_id": 83561031, "boundaries": [6, 10]}
+{"doc_id": 83798453, "boundaries": [3]}
+{"doc_id": 84002850, "boundaries": [5]}
+{"doc_id": 84093415, "boundaries": [5, 11]}
+{"doc_id": 84096455, "boundaries": [9, 17]}
+{"doc_id": 84101889, "boundaries": [3]}
+{"doc_id": 84138590, "boundaries": [9, 12, 17, 24, 27]}
+{"doc_id": 84144618, "boundaries": [9, 16]}
+{"doc_id": 84183948, "boundaries": [5]}
+{"doc_id": 84485960, "boundaries": [10]}
+{"doc_id": 84577841, "boundaries": [3]}
+{"doc_id": 84591122, "boundaries": [3, 11, 16, 24, 32]}
+{"doc_id": 84612092, "boundaries": [6, 14]}
+{"doc_id": 84716832, "boundaries": [3, 10]}
+{"doc_id": 84734197, "boundaries": [7]}
+{"doc_id": 84749036, "boundaries": [3, 11]}
+{"doc_id": 84835886, "boundaries": [4]}
+{"doc_id": 84946289, "boundaries": [3, 7, 12]}

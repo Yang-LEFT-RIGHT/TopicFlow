@@ -1,0 +1,17 @@
+{
+ "ours": {
+  "ari_before": 0.6127,
+  "ari_after": 0.1647,
+  "f1_before": 0.738,
+  "f1_after": 0.506
+ },
+ "order_free": {
+  "ari_before": 0.1034,
+  "ari_after": 0.1034,
+  "f1_before": 0.4465,
+  "f1_after": 0.4465
+ },
+ "beta": 18.5,
+ "n_docs": 2000,
+ "peff": 2.0
+}

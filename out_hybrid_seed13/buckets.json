@@ -1,0 +1,332 @@
+[
+  {
+    "bucket": 1,
+    "n_docs": 1936,
+    "terms": [
+      {
+        "term": "born",
+        "doc_ratio": 0.148
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.132
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.088
+      },
+      {
+        "term": "age",
+        "doc_ratio": 0.052
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.04
+      },
+      {
+        "term": "moved",
+        "doc_ratio": 0.035
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.033
+      },
+      {
+        "term": "college",
+        "doc_ratio": 0.026
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "named",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "mean",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "education",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "began",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "river",
+        "doc_ratio": 0.013
+      }
+    ]
+  },
+  {
+    "bucket": 2,
+    "n_docs": 1526,
+    "terms": [
+      {
+        "term": "began",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "known",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "written",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "name",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "father",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "season",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "university",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "lost",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.014
+      }
+    ]
+  },
+  {
+    "bucket": 3,
+    "n_docs": 1569,
+    "terms": [
+      {
+        "term": "population",
+        "doc_ratio": 0.031
+      },
+      {
+        "term": "age",
+        "doc_ratio": 0.021
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "war",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "median",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "party",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "vote",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "written",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "began",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "record",
+        "doc_ratio": 0.011
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.01
+      }
+    ]
+  },
+  {
+    "bucket": 4,
+    "n_docs": 1716,
+    "terms": [
+      {
+        "term": "died",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "population",
+        "doc_ratio": 0.019
+      },
+      {
+        "term": "election",
+        "doc_ratio": 0.018
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "vote",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "won",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "production",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "form",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "world",
+        "doc_ratio": 0.012
+      },
+      {
+        "term": "education",
+        "doc_ratio": 0.011
+      }
+    ]
+  },
+  {
+    "bucket": 5,
+    "n_docs": 2584,
+    "terms": [
+      {
+        "term": "died",
+        "doc_ratio": 0.042
+      },
+      {
+        "term": "award",
+        "doc_ratio": 0.036
+      },
+      {
+        "term": "film",
+        "doc_ratio": 0.029
+      },
+      {
+        "term": "school",
+        "doc_ratio": 0.022
+      },
+      {
+        "term": "daughter",
+        "doc_ratio": 0.02
+      },
+      {
+        "term": "gave",
+        "doc_ratio": 0.017
+      },
+      {
+        "term": "named",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "death",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "road",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "wrote",
+        "doc_ratio": 0.016
+      },
+      {
+        "term": "children",
+        "doc_ratio": 0.015
+      },
+      {
+        "term": "book",
+        "doc_ratio": 0.014
+      },
+      {
+        "term": "best",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "station",
+        "doc_ratio": 0.013
+      },
+      {
+        "term": "wife",
+        "doc_ratio": 0.013
+      }
+    ]
+  }
+]

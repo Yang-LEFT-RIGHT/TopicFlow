@@ -1,0 +1,54 @@
+{
+ "n_docs": 2000,
+ "B": 5000,
+ "metrics": {
+  "f1": {
+   "ours_mean": 0.738,
+   "baseline_mean": 0.7452,
+   "diff_ours_minus_base": {
+    "mean": -0.0072,
+    "ci95": [
+     -0.0119,
+     -0.0026
+    ],
+    "p_two_sided": 0.0012
+   }
+  },
+  "pk": {
+   "ours_mean": 0.346,
+   "baseline_mean": 0.3668,
+   "diff_ours_minus_base": {
+    "mean": -0.0208,
+    "ci95": [
+     -0.0266,
+     -0.0153
+    ],
+    "p_two_sided": 0.0
+   }
+  },
+  "windowdiff": {
+   "ours_mean": 0.3765,
+   "baseline_mean": 0.4085,
+   "diff_ours_minus_base": {
+    "mean": -0.0321,
+    "ci95": [
+     -0.0392,
+     -0.0252
+    ],
+    "p_two_sided": 0.0
+   }
+  },
+  "ari": {
+   "ours_mean": 0.6127,
+   "baseline_mean": 0.5973,
+   "diff_ours_minus_base": {
+    "mean": 0.0154,
+    "ci95": [
+     0.0096,
+     0.0213
+    ],
+    "p_two_sided": 0.0
+   }
+  }
+ }
+}
