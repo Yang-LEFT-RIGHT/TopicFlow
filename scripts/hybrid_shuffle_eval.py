@@ -104,7 +104,8 @@ def main():
             if 2 <= b <= n:
                 dd[b - 1] = 1.0
         segs_shuf = decode.dp_segment(logp, dd, penalty=args.peff + 1.0, alpha=1.0)
-        lab_shuf = decode.labels_from_segments(segs_shuf, n)
+        lab_shuf = decode.stage_ids_from_segments(segs_shuf, n)
+        # 按乱序解码的阶段编号映射回原文，不能在恢复原序后重新分段。
         lab_back = np.empty(n, dtype=int)
         lab_back[perm] = lab_shuf
         acc["ours"]["ari"].append(metrics.ari(lab_back, gold_lab))

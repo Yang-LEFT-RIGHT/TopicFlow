@@ -73,7 +73,7 @@ def eval_run(run_name, docs, segs, doc_ids, slices, X):
             logp = np.log(np.clip(post[s:e], 1e-12, 1))
             segs_dp = decode.dp_segment(logp, None, penalty=10.0, alpha=0.0)
         nstage.append(len(segs_dp))
-        lab = decode.labels_from_segments(segs_dp, n_d)
+        lab = decode.stage_ids_from_segments(segs_dp, n_d)
         gold_b = metrics.gold_boundaries(d["gold_sections"])
         pred_b = [i + 1 for i in range(1, n_d) if lab[i] != lab[i - 1]]
         f1s.append(metrics.boundary_f1(pred_b, gold_b, n_d))

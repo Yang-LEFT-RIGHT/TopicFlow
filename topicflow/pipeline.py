@@ -483,13 +483,13 @@ def run_shuffle(X, S, T, C, docs, per_doc, doc_ids, doc_slices, k, lam,
             segs_shuf = decode.dp_segment(
                 logp, d, penalty=(peff if peff is not None else config.HYBRID_PEFF) + 1.0,
                 alpha=1.0)
-            lab_shuf = decode.labels_from_segments(segs_shuf, n)
+            lab_shuf = decode.stage_ids_from_segments(segs_shuf, n)
         elif config.DECODER == "dp":
             segs_shuf = decode.decode_doc(post_shuf, X[s:e][perm], 0, n,
                                           penalty=config.DP_PENALTY,
                                           alpha=config.DP_ALPHA,
                                           prior=config.BOUNDARY_PRIOR)
-            lab_shuf = decode.labels_from_segments(segs_shuf, n)
+            lab_shuf = decode.stage_ids_from_segments(segs_shuf, n)
         else:
             st_shuf = staging.runs(post_shuf.argmax(axis=1).tolist())
             md = staging.min_duration(n, config.MIN_DUR_RATIO)
@@ -498,6 +498,7 @@ def run_shuffle(X, S, T, C, docs, per_doc, doc_ids, doc_slices, k, lam,
                 st_shuf = staging.merge_by_words(st_shuf, terms_by_label,
                                                  config.MERGE_JACCARD)
             lab_shuf = _stage_labels(st_shuf, n)
+        # 按乱序解码的阶段编号映射回原文，不能在恢复原序后重新分段。
         lab_back = np.empty(n, dtype=int)
         lab_back[perm] = lab_shuf
 
