@@ -12,7 +12,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from topicflow import metrics, score as scoring, stages as staging  # noqa: E402
+from topicflow import decode, metrics, score as scoring, stages as staging  # noqa: E402
 from topicflow.text import hit_rate, normalize, tokens  # noqa: E402
 
 
@@ -160,6 +160,36 @@ def test_stage_lift_and_top_terms():
     # 第一段 alpha 突出，第二段 gamma 突出
     assert "alpha" in out[0]["top_terms"], out[0]["top_terms"]
     assert "gamma" in out[1]["top_terms"], out[1]["top_terms"]
+
+
+def test_recurring_topic_keeps_distinct_stages():
+    segs = [(0, 1, 12), (2, 3, 6), (4, 5, 12)]
+    gold = np.array([0, 0, 1, 1, 2, 2])
+    pred = decode.stage_ids_from_segments(segs, 6)
+    np.testing.assert_array_equal(pred, gold)
+    _eq(metrics.ari(pred, gold), 1.0)
+    topics = decode.labels_from_segments(segs, 6)
+    np.testing.assert_array_equal(topics, [12, 12, 6, 6, 12, 12])
+    _eq(metrics.ari(topics, gold), 4 / 9)
+
+
+def test_shuffled_stage_ids_follow_units():
+    from unittest.mock import patch
+    from topicflow import pipeline
+
+    stages = [{"start": 1, "end": 2}, {"start": 3, "end": 3}, {"start": 4, "end": 4}]
+    segs = [(0, 1, 4), (2, 2, 7), (3, 3, 4)]
+    with patch.object(np.random, "default_rng") as rng, \
+            patch.object(decode, "dp_segment", return_value=segs):
+        rng.return_value.permutation.return_value = np.array([2, 0, 3, 1])
+        result = pipeline.run_shuffle(
+            X=None, S=np.zeros((4, 8)), T=np.full((8, 8), 1 / 8), C=None,
+            docs={1: {"gold_sections": stages}}, per_doc={1: {"stages": stages}},
+            doc_ids=[1], doc_slices=[(0, 4)], k=8, lam=0,
+            hybrid=True, zs_shuf={1: [3, 4]})
+    # 同阶段的两个单元在原文中不再相邻，仍须共享编号。
+    expected = metrics.ari(np.array([0, 2, 0, 1]), np.array([0, 0, 1, 2]))
+    _eq(result["ours"]["ari_after"], round(expected, 4))
 
 
 def test_tokens_english_stopword_and_stem():

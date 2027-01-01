@@ -99,8 +99,16 @@ def decode_doc(post, X, s, e, penalty=10.0, alpha=0.0, prior="raw"):
     return dp_segment(logp, d, penalty=penalty, alpha=alpha)
 
 
+def stage_ids_from_segments(segs, n):
+    """分段评测用连续阶段编号。同一主题再次出现时，仍是新的阶段。"""
+    lab = np.zeros(n, dtype=int)
+    for i, (a, b, _topic_id) in enumerate(segs):
+        lab[a:b + 1] = i
+    return lab
+
+
 def labels_from_segments(segs, n):
-    """[(start0, end0, label)] -> 逐段标签数组。"""
+    """[(start0, end0, label)] -> 逐单元主题编号，允许跨阶段复用。"""
     lab = np.zeros(n, dtype=int)
     for a, b, c in segs:
         lab[a:b + 1] = c

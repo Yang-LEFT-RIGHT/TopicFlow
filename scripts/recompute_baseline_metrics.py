@@ -60,7 +60,7 @@ def main():
         sg = decode.decode_doc(post, X, s, e, penalty=args.pen, alpha=args.alpha,
                                prior="depth")
         nst.append(len(sg))
-        lab = decode.labels_from_segments(sg, n)
+        lab = decode.stage_ids_from_segments(sg, n)
         gb = metrics.gold_boundaries(d["gold_sections"])
         pb = [i + 1 for i in range(1, n) if lab[i] != lab[i - 1]]
         f1s.append(metrics.boundary_f1(pb, gb, n))
